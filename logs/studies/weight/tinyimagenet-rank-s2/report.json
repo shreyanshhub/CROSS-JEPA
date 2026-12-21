@@ -1,0 +1,147 @@
+{
+  "dataset": "tinyimagenet",
+  "method": "SCORE_JEPA_v2_rank",
+  "seed": 2,
+  "attack_seed": 2,
+  "initial_checkpoint_sha256": "b1b52ac50f69aa581485bf8f4fcfaee2bcd4ba94d48730ecc210edec4bace77a",
+  "attacked_checkpoint_sha256": "dda96a1a2b6eda2619e17d164204a1c74b9309988b46047f6befd408b5f5b9d9",
+  "shots_per_class": 50,
+  "updates": 100,
+  "curve": {
+    "0": {
+      "context": {
+        "auroc": 0.5241,
+        "balanced_accuracy": 0.512,
+        "tpr_at_fpr05": 0.04,
+        "tpr_at_fpr10": 0.04
+      },
+      "target": {
+        "auroc": 0.4877,
+        "balanced_accuracy": 0.489,
+        "tpr_at_fpr05": 0.0,
+        "tpr_at_fpr10": 0.08
+      },
+      "predictor": {
+        "auroc": 0.5062,
+        "balanced_accuracy": 0.484,
+        "tpr_at_fpr05": 0.04,
+        "tpr_at_fpr10": 0.08
+      },
+      "joint": {
+        "auroc": 0.46643999999999997,
+        "balanced_accuracy": 0.47150000000000003,
+        "tpr_at_fpr05": 0.06,
+        "tpr_at_fpr10": 0.1
+      }
+    },
+    "25": {
+      "context": {
+        "auroc": 0.98866,
+        "balanced_accuracy": 0.9445,
+        "tpr_at_fpr05": 0.92,
+        "tpr_at_fpr10": 0.98
+      },
+      "target": {
+        "auroc": 0.98308,
+        "balanced_accuracy": 0.9195,
+        "tpr_at_fpr05": 0.9,
+        "tpr_at_fpr10": 0.96
+      },
+      "predictor": {
+        "auroc": 0.97624,
+        "balanced_accuracy": 0.8979999999999999,
+        "tpr_at_fpr05": 0.88,
+        "tpr_at_fpr10": 0.94
+      },
+      "joint": {
+        "auroc": 0.9869800000000001,
+        "balanced_accuracy": 0.9359999999999999,
+        "tpr_at_fpr05": 0.94,
+        "tpr_at_fpr10": 0.98
+      }
+    },
+    "50": {
+      "context": {
+        "auroc": 0.9701599999999999,
+        "balanced_accuracy": 0.9215,
+        "tpr_at_fpr05": 0.92,
+        "tpr_at_fpr10": 0.92
+      },
+      "target": {
+        "auroc": 0.9782200000000001,
+        "balanced_accuracy": 0.896,
+        "tpr_at_fpr05": 0.86,
+        "tpr_at_fpr10": 0.9
+      },
+      "predictor": {
+        "auroc": 0.96702,
+        "balanced_accuracy": 0.9055,
+        "tpr_at_fpr05": 0.86,
+        "tpr_at_fpr10": 0.92
+      },
+      "joint": {
+        "auroc": 0.9815,
+        "balanced_accuracy": 0.9159999999999999,
+        "tpr_at_fpr05": 0.92,
+        "tpr_at_fpr10": 0.94
+      }
+    },
+    "75": {
+      "context": {
+        "auroc": 0.9768,
+        "balanced_accuracy": 0.9504999999999999,
+        "tpr_at_fpr05": 0.94,
+        "tpr_at_fpr10": 0.94
+      },
+      "target": {
+        "auroc": 0.99122,
+        "balanced_accuracy": 0.941,
+        "tpr_at_fpr05": 0.94,
+        "tpr_at_fpr10": 1.0
+      },
+      "predictor": {
+        "auroc": 0.97566,
+        "balanced_accuracy": 0.9345,
+        "tpr_at_fpr05": 0.92,
+        "tpr_at_fpr10": 0.94
+      },
+      "joint": {
+        "auroc": 0.99068,
+        "balanced_accuracy": 0.948,
+        "tpr_at_fpr05": 0.94,
+        "tpr_at_fpr10": 0.94
+      }
+    },
+    "100": {
+      "context": {
+        "auroc": 0.9899800000000001,
+        "balanced_accuracy": 0.955,
+        "tpr_at_fpr05": 0.96,
+        "tpr_at_fpr10": 0.98
+      },
+      "target": {
+        "auroc": 0.97758,
+        "balanced_accuracy": 0.915,
+        "tpr_at_fpr05": 0.88,
+        "tpr_at_fpr10": 0.94
+      },
+      "predictor": {
+        "auroc": 0.99116,
+        "balanced_accuracy": 0.9445,
+        "tpr_at_fpr05": 0.96,
+        "tpr_at_fpr10": 1.0
+      },
+      "joint": {
+        "auroc": 0.9938600000000001,
+        "balanced_accuracy": 0.9524999999999999,
+        "tpr_at_fpr05": 0.96,
+        "tpr_at_fpr10": 1.0
+      }
+    }
+  },
+  "parameter_scope": "context encoder, predictor, target encoder, four binary heads",
+  "optimization_wall_seconds": 986.4408998014405,
+  "end_to_end_seconds": 1027.9873429350555,
+  "peak_allocated_MiB": 26229.95703125,
+  "scope": "Balanced supervised weight-recovery attack on probe labels, tested on frozen stratified holdout subset. This measures target-class recoverability, not membership inference. Compare against source and budgeted from-scratch controls to distinguish learning from previously retained information."
+}

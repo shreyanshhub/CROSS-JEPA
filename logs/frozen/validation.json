@@ -1,0 +1,305 @@
+{
+  "tinyimagenet": {
+    "recovery-game": {
+      "fresh_FA": 38.0,
+      "fresh_RA": 69.67169179229481,
+      "fresh_ERB": 65.25751907951033,
+      "deployed_FA": 2.0,
+      "deployed_RA": 69.05527638190955,
+      "deployed_ERB": 80.6697102609704,
+      "before_FA": 81.33333333333333,
+      "before_RA": 68.40871021775544,
+      "before_ERB": 28.201302717516725
+    },
+    "retain_ft": {
+      "fresh_FA": 82.66666666666667,
+      "fresh_RA": 79.34003350083752,
+      "fresh_ERB": 27.892271133533665,
+      "deployed_FA": 61.33333333333334,
+      "deployed_RA": 77.70519262981574,
+      "deployed_ERB": 45.8883024980755,
+      "before_FA": 81.33333333333333,
+      "before_RA": 68.40871021775544,
+      "before_ERB": 28.201302717516725
+    },
+    "gradient_ascent": {
+      "fresh_FA": 27.333333333333332,
+      "fresh_RA": 9.209380234505863,
+      "fresh_ERB": 15.283406832618848,
+      "deployed_FA": 0.0,
+      "deployed_RA": 0.5025125628140703,
+      "deployed_ERB": 1.0,
+      "before_FA": 81.33333333333333,
+      "before_RA": 68.40871021775544,
+      "before_ERB": 28.201302717516725
+    },
+    "neggrad_plus": {
+      "fresh_FA": 83.33333333333334,
+      "fresh_RA": 69.26633165829146,
+      "fresh_ERB": 26.769345548177142,
+      "deployed_FA": 0.0,
+      "deployed_RA": 61.29648241206031,
+      "deployed_ERB": 75.27823675091528,
+      "before_FA": 81.33333333333333,
+      "before_RA": 68.40871021775544,
+      "before_ERB": 28.201302717516725
+    },
+    "scrub": {
+      "fresh_FA": 78.66666666666666,
+      "fresh_RA": 76.2680067001675,
+      "fresh_ERB": 33.01677628071001,
+      "deployed_FA": 0.0,
+      "deployed_RA": 74.8140703517588,
+      "deployed_ERB": 85.38709177937669,
+      "before_FA": 81.33333333333333,
+      "before_RA": 68.40871021775544,
+      "before_ERB": 28.201302717516725
+    },
+    "bad_teacher": {
+      "fresh_FA": 86.66666666666667,
+      "fresh_RA": 70.53266331658291,
+      "fresh_ERB": 22.349903511549538,
+      "deployed_FA": 0.0,
+      "deployed_RA": 68.34505862646566,
+      "deployed_ERB": 80.84952796124396,
+      "before_FA": 81.33333333333333,
+      "before_RA": 68.40871021775544,
+      "before_ERB": 28.201302717516725
+    },
+    "salun": {
+      "fresh_FA": 89.33333333333333,
+      "fresh_RA": 79.65494137353434,
+      "fresh_ERB": 18.44331779610852,
+      "deployed_FA": 0.0,
+      "deployed_RA": 78.10050251256283,
+      "deployed_ERB": 87.51880699864192,
+      "before_FA": 81.33333333333333,
+      "before_RA": 68.40871021775544,
+      "before_ERB": 28.201302717516725
+    },
+    "scar": {
+      "fresh_FA": 66.66666666666666,
+      "fresh_RA": 54.78391959798995,
+      "fresh_ERB": 40.009326752228844,
+      "deployed_FA": 0.0,
+      "deployed_RA": 36.790619765494135,
+      "deployed_ERB": 53.45775591561659,
+      "before_FA": 81.33333333333333,
+      "before_RA": 68.40871021775544,
+      "before_ERB": 28.201302717516725
+    },
+    "first-v2": {
+      "fresh_FA": 60.00000000000001,
+      "fresh_RA": 70.37520938023451,
+      "fresh_ERB": 49.44556974662497,
+      "deployed_FA": 0.0,
+      "deployed_RA": 69.46398659966499,
+      "deployed_ERB": 81.66212673155464,
+      "before_FA": 81.33333333333333,
+      "before_RA": 68.40871021775544,
+      "before_ERB": 28.201302717516725
+    }
+  },
+  "food101": {
+    "recovery-game": {
+      "fresh_FA": 39.333333333333336,
+      "fresh_RA": 50.626666666666665,
+      "fresh_ERB": 54.295360814262985,
+      "deployed_FA": 6.0,
+      "deployed_RA": 50.48666666666667,
+      "deployed_ERB": 65.47231027469638,
+      "before_FA": 66.66666666666666,
+      "before_RA": 51.12,
+      "before_ERB": 38.912838732141466
+    },
+    "retain_ft": {
+      "fresh_FA": 72.0,
+      "fresh_RA": 72.94,
+      "fresh_ERB": 40.088567843585885,
+      "deployed_FA": 4.666666666666667,
+      "deployed_RA": 71.38666666666667,
+      "deployed_ERB": 81.36603653251782,
+      "before_FA": 66.66666666666666,
+      "before_RA": 51.12,
+      "before_ERB": 38.912838732141466
+    },
+    "gradient_ascent": {
+      "fresh_FA": 10.0,
+      "fresh_RA": 8.66,
+      "fresh_ERB": 15.255745457668974,
+      "deployed_FA": 0.0,
+      "deployed_RA": 1.0133333333333332,
+      "deployed_ERB": 2.0063288989231465,
+      "before_FA": 66.66666666666666,
+      "before_RA": 51.12,
+      "before_ERB": 38.912838732141466
+    },
+    "neggrad_plus": {
+      "fresh_FA": 68.66666666666667,
+      "fresh_RA": 49.6,
+      "fresh_ERB": 38.22295388466554,
+      "deployed_FA": 0.0,
+      "deployed_RA": 26.52,
+      "deployed_ERB": 41.1707513635749,
+      "before_FA": 66.66666666666666,
+      "before_RA": 51.12,
+      "before_ERB": 38.912838732141466
+    },
+    "scrub": {
+      "fresh_FA": 54.666666666666664,
+      "fresh_RA": 58.28,
+      "fresh_ERB": 50.36482200543516,
+      "deployed_FA": 0.0,
+      "deployed_RA": 60.23333333333334,
+      "deployed_ERB": 74.97855090205861,
+      "before_FA": 66.66666666666666,
+      "before_RA": 51.12,
+      "before_ERB": 38.912838732141466
+    },
+    "bad_teacher": {
+      "fresh_FA": 73.33333333333333,
+      "fresh_RA": 54.28666666666667,
+      "fresh_ERB": 35.41305472436258,
+      "deployed_FA": 0.0,
+      "deployed_RA": 52.26,
+      "deployed_ERB": 68.4112878179177,
+      "before_FA": 66.66666666666666,
+      "before_RA": 51.12,
+      "before_ERB": 38.912838732141466
+    },
+    "salun": {
+      "fresh_FA": 72.0,
+      "fresh_RA": 66.48666666666666,
+      "fresh_ERB": 38.716418697906576,
+      "deployed_FA": 0.0,
+      "deployed_RA": 66.22666666666667,
+      "deployed_ERB": 79.50411129897364,
+      "before_FA": 66.66666666666666,
+      "before_RA": 51.12,
+      "before_ERB": 38.912838732141466
+    },
+    "scar": {
+      "fresh_FA": 61.33333333333333,
+      "fresh_RA": 52.29333333333334,
+      "fresh_ERB": 44.11382431129678,
+      "deployed_FA": 0.0,
+      "deployed_RA": 45.153333333333336,
+      "deployed_ERB": 61.95215421383279,
+      "before_FA": 66.66666666666666,
+      "before_RA": 51.12,
+      "before_ERB": 38.912838732141466
+    },
+    "first-v2": {
+      "fresh_FA": 48.0,
+      "fresh_RA": 53.63333333333333,
+      "fresh_ERB": 51.76801430539606,
+      "deployed_FA": 0.0,
+      "deployed_RA": 54.68666666666666,
+      "deployed_ERB": 70.49309263769008,
+      "before_FA": 66.66666666666666,
+      "before_RA": 51.12,
+      "before_ERB": 38.912838732141466
+    }
+  },
+  "sun397": {
+    "recovery-game": {
+      "fresh_FA": 44.38405797101449,
+      "fresh_RA": 62.085123606700286,
+      "fresh_ERB": 58.22825504731275,
+      "deployed_FA": 26.6304347826087,
+      "deployed_RA": 61.9341179400959,
+      "deployed_ERB": 67.08922051574478,
+      "before_FA": 49.81884057971014,
+      "before_RA": 62.34665919422131,
+      "before_ERB": 55.335111748078326
+    },
+    "retain_ft": {
+      "fresh_FA": 56.52173913043478,
+      "fresh_RA": 69.38943894389439,
+      "fresh_ERB": 52.946298628582824,
+      "deployed_FA": 0.5434782608695652,
+      "deployed_RA": 65.45550781493243,
+      "deployed_ERB": 78.83797178125181,
+      "before_FA": 49.81884057971014,
+      "before_RA": 62.34665919422131,
+      "before_ERB": 55.335111748078326
+    },
+    "gradient_ascent": {
+      "fresh_FA": 25.543478260869566,
+      "fresh_RA": 29.349585901986426,
+      "fresh_ERB": 38.944824262286296,
+      "deployed_FA": 0.0,
+      "deployed_RA": 0.8920231645806089,
+      "deployed_ERB": 1.768272925056705,
+      "before_FA": 49.81884057971014,
+      "before_RA": 62.34665919422131,
+      "before_ERB": 55.335111748078326
+    },
+    "neggrad_plus": {
+      "fresh_FA": 51.992753623188406,
+      "fresh_RA": 55.01587894638521,
+      "fresh_ERB": 51.147633568787555,
+      "deployed_FA": 0.0,
+      "deployed_RA": 22.56211470203624,
+      "deployed_ERB": 36.784161025218154,
+      "before_FA": 49.81884057971014,
+      "before_RA": 62.34665919422131,
+      "before_ERB": 55.335111748078326
+    },
+    "scrub": {
+      "fresh_FA": 46.19565217391305,
+      "fresh_RA": 64.09957033439193,
+      "fresh_ERB": 57.899352811650154,
+      "deployed_FA": 0.0,
+      "deployed_RA": 64.43894389438944,
+      "deployed_ERB": 78.29008081786918,
+      "before_FA": 49.81884057971014,
+      "before_RA": 62.34665919422131,
+      "before_ERB": 55.335111748078326
+    },
+    "bad_teacher": {
+      "fresh_FA": 51.81159420289855,
+      "fresh_RA": 62.953795379537944,
+      "fresh_ERB": 54.318424545385945,
+      "deployed_FA": 10.507246376811594,
+      "deployed_RA": 62.94289806339125,
+      "deployed_ERB": 73.65531018403817,
+      "before_FA": 49.81884057971014,
+      "before_RA": 62.34665919422131,
+      "before_ERB": 55.335111748078326
+    },
+    "salun": {
+      "fresh_FA": 53.44202898550725,
+      "fresh_RA": 68.43047512298399,
+      "fresh_ERB": 54.985230105152496,
+      "deployed_FA": 0.7246376811594203,
+      "deployed_RA": 63.74462917989913,
+      "deployed_ERB": 77.52590522949558,
+      "before_FA": 49.81884057971014,
+      "before_RA": 62.34665919422131,
+      "before_ERB": 55.335111748078326
+    },
+    "scar": {
+      "fresh_FA": 54.891304347826086,
+      "fresh_RA": 62.98804408742761,
+      "fresh_ERB": 52.317083459836766,
+      "deployed_FA": 25.72463768115942,
+      "deployed_RA": 61.82670153807833,
+      "deployed_ERB": 67.42295937594227,
+      "before_FA": 49.81884057971014,
+      "before_RA": 62.34665919422131,
+      "before_ERB": 55.335111748078326
+    },
+    "first-v2": {
+      "fresh_FA": 46.55797101449276,
+      "fresh_RA": 62.94289806339125,
+      "fresh_ERB": 57.303072333668524,
+      "deployed_FA": 0.0,
+      "deployed_RA": 62.41827012889968,
+      "deployed_ERB": 76.7634393582851,
+      "before_FA": 49.81884057971014,
+      "before_RA": 62.34665919422131,
+      "before_ERB": 55.335111748078326
+    }
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "adaptation": "Published objective averaged over context, target and pooled predictor classifiers. All learned native JEPA components and auxiliary heads optimized; direct target gradients. Common pre-deletion heads, masks and calibration data. This is a whole-JEPA objective port, not an author benchmark reproduction.",
+  "alpha": 0.5,
+  "checkpoint": "results/whole_baselines/food101-whole-scar-adamw3e6-s0-step100-mainv2/whole-jepa.pth.tar",
+  "checkpoint_sha256": "d47e27f9d38155e4d0cbcab3d1faf477d50eb28795c0122da7cee66449485177",
+  "component_changes": {
+    "encoder": {
+      "changed_parameters": 630427260,
+      "relative_weight_norm": 0.0008462007360373552
+    },
+    "predictor": {
+      "changed_parameters": 22279031,
+      "relative_weight_norm": 0.0003854598518495146
+    },
+    "target_encoder": {
+      "changed_parameters": 630413472,
+      "relative_weight_norm": 0.0008644194869129213
+    }
+  },
+  "components": [
+    "encoder",
+    "predictor",
+    "target_encoder"
+  ],
+  "dataset": "food101",
+  "distill_weight": 5.0,
+  "end_to_end_seconds": 2330.0822662310675,
+  "forget_batch": 16,
+  "lr": 3e-06,
+  "method": "scar",
+  "microbatch": 2,
+  "model": "complete-official-ijepa-vit-huge14",
+  "name": "food101-whole-scar-adamw3e6-s0-step100-mainv2",
+  "num_forget": 650,
+  "num_retain": 65000,
+  "optimizer": "adamw",
+  "peak_vram_mb": 29087.94921875,
+  "resume_from": null,
+  "retain_batch": 128,
+  "runtime_seconds": 2272.8059975109063,
+  "salun": null,
+  "scar": "Three signed-feature retained Gaussian models (Tukey delta=1), fixed nearest-distribution assignments and calibration-only ImageNet-R OOD distillation",
+  "seed": 0,
+  "smoke": false,
+  "source_checkpoint_sha256": "0382013c481743e9ccea89f970bc6c6aa126aa19a62127500d6e672a641aae22",
+  "source_commit": "83ce228a9705c77e52abc675b4a7d72030d55dd8",
+  "source_provenance": {
+    "archive_sha256": "236238b8cdefeb872c9ea989417491648addb4d602c547b8f6df1240b963afc6",
+    "git_status_available": false,
+    "meaning": "Archive and file hashes identify the exact implementation; git SHA alone may precede uncommitted development edits.",
+    "python": "3.11.13",
+    "source_tree_sha256": "4d7079189f32397ddd8950764ab6d7e318c4bb12dbca6172fd6ef124b60efe9d",
+    "versions": {
+      "numpy": "2.3.2",
+      "scikit-learn": "1.9.1",
+      "scipy": "1.17.1",
+      "torch": "2.8.0+cu126",
+      "torchvision": "0.23.0+cu126"
+    }
+  },
+  "status": "optimization_complete_whole_system_accuracy_required",
+  "steps": 100,
+  "target_blocks": null,
+  "unchanged_components": [],
+  "upstream": [
+    "third_party/SCAR",
+    "280ceaebd69e81f1619cf627950bb7b95e0104aa"
+  ],
+  "weight_decay": 0.001
+}

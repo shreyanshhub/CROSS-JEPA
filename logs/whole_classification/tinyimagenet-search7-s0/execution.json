@@ -1,0 +1,23 @@
+{
+  "command": [
+    "bash",
+    "gpu.sh",
+    "1",
+    "cpt_jepa.whole_classification",
+    "--dataset",
+    "tinyimagenet",
+    "--seed",
+    "0",
+    "--method",
+    "SCORE_JEPA_v2_rank",
+    "--name",
+    "tinyimagenet-search7-s0",
+    "--partition",
+    "validation",
+    "--checkpoint",
+    "results/v2/tinyimagenet-search7-s0/whole-jepa.pth.tar"
+  ],
+  "elapsed": 341.0114722251892,
+  "gpu": 1,
+  "start": 1797706647.6237745
+}

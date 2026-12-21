@@ -1,0 +1,338 @@
+[
+  {
+    "dataset": "tinyimagenet",
+    "method": "Retain fine-tuning",
+    "experiment": "tinyimagenet-whole-retain_ft-adamw3e5-s0-step100-mainv2",
+    "updates": "100",
+    "training_gpu_reserved_wall_minutes": "28.358356646696727",
+    "peak_optimization_allocated_GiB": "28.33170509338379"
+  },
+  {
+    "dataset": "tinyimagenet",
+    "method": "Gradient ascent",
+    "experiment": "tinyimagenet-whole-gradient_ascent-adamw3e5-s0-step100-mainv2",
+    "updates": "100",
+    "training_gpu_reserved_wall_minutes": "5.859939193725586",
+    "peak_optimization_allocated_GiB": "28.264092922210693"
+  },
+  {
+    "dataset": "tinyimagenet",
+    "method": "SCRUB",
+    "experiment": "tinyimagenet-whole-scrub-adamw3e5-s0-step100-mainv2",
+    "updates": "100",
+    "training_gpu_reserved_wall_minutes": "26.974618701140084",
+    "peak_optimization_allocated_GiB": "28.33199119567871"
+  },
+  {
+    "dataset": "tinyimagenet",
+    "method": "NegGrad+",
+    "experiment": "tinyimagenet-whole-neggrad_plus-adamw3e5-s0-step100-mainv2",
+    "updates": "100",
+    "training_gpu_reserved_wall_minutes": "33.67173318465551",
+    "peak_optimization_allocated_GiB": "28.306991577148438"
+  },
+  {
+    "dataset": "tinyimagenet",
+    "method": "Bad Teacher",
+    "experiment": "tinyimagenet-whole-bad_teacher-adamw3e5-s0-step100-mainv2",
+    "updates": "100",
+    "training_gpu_reserved_wall_minutes": "38.2851811726888",
+    "peak_optimization_allocated_GiB": "33.053508281707764"
+  },
+  {
+    "dataset": "tinyimagenet",
+    "method": "SalUn",
+    "experiment": "tinyimagenet-whole-salun-adamw3e5-s0-step100-mainv2",
+    "updates": "100",
+    "training_gpu_reserved_wall_minutes": "33.598866152763364",
+    "peak_optimization_allocated_GiB": "29.537227630615234"
+  },
+  {
+    "dataset": "tinyimagenet",
+    "method": "SCAR",
+    "experiment": "tinyimagenet-whole-scar-adamw3e5-s0-step100-mainv2",
+    "updates": "100",
+    "training_gpu_reserved_wall_minutes": "38.6001829346021",
+    "peak_optimization_allocated_GiB": "28.41342782974243"
+  },
+  {
+    "dataset": "food101",
+    "method": "Gradient ascent",
+    "experiment": "food101-whole-gradient_ascent-adamw3e5-s0-step100-mainv2",
+    "updates": "100",
+    "training_gpu_reserved_wall_minutes": "5.805883407592773",
+    "peak_optimization_allocated_GiB": "28.257007122039795"
+  },
+  {
+    "dataset": "food101",
+    "method": "Retain fine-tuning",
+    "experiment": "food101-whole-retain_ft-adamw3e5-s0-step100-mainv2",
+    "updates": "100",
+    "training_gpu_reserved_wall_minutes": "28.871654454867045",
+    "peak_optimization_allocated_GiB": "28.32461929321289"
+  },
+  {
+    "dataset": "food101",
+    "method": "NegGrad+",
+    "experiment": "food101-whole-neggrad_plus-adamw3e5-s0-step100-mainv2",
+    "updates": "100",
+    "training_gpu_reserved_wall_minutes": "32.195128202438354",
+    "peak_optimization_allocated_GiB": "28.29990577697754"
+  },
+  {
+    "dataset": "food101",
+    "method": "SCRUB",
+    "experiment": "food101-whole-scrub-adamw3e5-s0-step100-mainv2",
+    "updates": "100",
+    "training_gpu_reserved_wall_minutes": "27.30101279417674",
+    "peak_optimization_allocated_GiB": "28.324763774871826"
+  },
+  {
+    "dataset": "food101",
+    "method": "Bad Teacher",
+    "experiment": "food101-whole-bad_teacher-adamw3e5-s0-step100-mainv2",
+    "updates": "100",
+    "training_gpu_reserved_wall_minutes": "38.650852938493095",
+    "peak_optimization_allocated_GiB": "33.04482841491699"
+  },
+  {
+    "dataset": "food101",
+    "method": "SalUn",
+    "experiment": "food101-whole-salun-adamw3e5-s0-step100-mainv2",
+    "updates": "100",
+    "training_gpu_reserved_wall_minutes": "34.995436263084414",
+    "peak_optimization_allocated_GiB": "29.52978754043579"
+  },
+  {
+    "dataset": "food101",
+    "method": "SCAR",
+    "experiment": "food101-whole-scar-adamw3e5-s0-step100-mainv2",
+    "updates": "100",
+    "training_gpu_reserved_wall_minutes": "54.29878792365392",
+    "peak_optimization_allocated_GiB": "28.406200408935547"
+  },
+  {
+    "dataset": "sun397",
+    "method": "Retain fine-tuning",
+    "experiment": "sun397-whole-retain_ft-adamw3e5-s0-step100-mainv2",
+    "updates": "100",
+    "training_gpu_reserved_wall_minutes": "32.416930635770164",
+    "peak_optimization_allocated_GiB": "28.345807552337646"
+  },
+  {
+    "dataset": "sun397",
+    "method": "Gradient ascent",
+    "experiment": "sun397-whole-gradient_ascent-adamw3e5-s0-step100-mainv2",
+    "updates": "100",
+    "training_gpu_reserved_wall_minutes": "6.542102070649465",
+    "peak_optimization_allocated_GiB": "28.27819538116455"
+  },
+  {
+    "dataset": "sun397",
+    "method": "SCRUB",
+    "experiment": "sun397-whole-scrub-adamw3e5-s0-step100-mainv2",
+    "updates": "100",
+    "training_gpu_reserved_wall_minutes": "28.809080986181893",
+    "peak_optimization_allocated_GiB": "28.346375465393066"
+  },
+  {
+    "dataset": "sun397",
+    "method": "NegGrad+",
+    "experiment": "sun397-whole-neggrad_plus-adamw3e5-s0-step100-mainv2",
+    "updates": "100",
+    "training_gpu_reserved_wall_minutes": "35.0903666973114",
+    "peak_optimization_allocated_GiB": "28.321094036102295"
+  },
+  {
+    "dataset": "sun397",
+    "method": "Bad Teacher",
+    "experiment": "sun397-whole-bad_teacher-adamw3e5-s0-step100-mainv2",
+    "updates": "100",
+    "training_gpu_reserved_wall_minutes": "42.31085383097331",
+    "peak_optimization_allocated_GiB": "33.070783615112305"
+  },
+  {
+    "dataset": "sun397",
+    "method": "SalUn",
+    "experiment": "sun397-whole-salun-adamw3e5-s0-step100-mainv2",
+    "updates": "100",
+    "training_gpu_reserved_wall_minutes": "37.187204627195996",
+    "peak_optimization_allocated_GiB": "29.55367946624756"
+  },
+  {
+    "dataset": "sun397",
+    "method": "SCAR",
+    "experiment": "sun397-whole-scar-adamw3e5-s0-step100-mainv2",
+    "updates": "100",
+    "training_gpu_reserved_wall_minutes": "56.289176066716514",
+    "peak_optimization_allocated_GiB": "28.427812099456787"
+  },
+  {
+    "dataset": "tinyimagenet",
+    "method": "Retain fine-tuning",
+    "experiment": "tinyimagenet-whole-retain_ft-adamw3e5-s0-step250-mainv2",
+    "updates": "250",
+    "training_gpu_reserved_wall_minutes": "71.04804504712423",
+    "peak_optimization_allocated_GiB": "28.33170509338379"
+  },
+  {
+    "dataset": "tinyimagenet",
+    "method": "Gradient ascent",
+    "experiment": "tinyimagenet-whole-gradient_ascent-adamw3e5-s0-step250-mainv2",
+    "updates": "250",
+    "training_gpu_reserved_wall_minutes": "14.847155797481538",
+    "peak_optimization_allocated_GiB": "28.264092922210693"
+  },
+  {
+    "dataset": "tinyimagenet",
+    "method": "NegGrad+",
+    "experiment": "tinyimagenet-whole-neggrad_plus-adamw3e5-s0-step250-mainv2",
+    "updates": "250",
+    "training_gpu_reserved_wall_minutes": "81.13840613762538",
+    "peak_optimization_allocated_GiB": "28.34136438369751"
+  },
+  {
+    "dataset": "tinyimagenet",
+    "method": "SCRUB",
+    "experiment": "tinyimagenet-whole-scrub-adamw3e5-s0-step250-mainv2",
+    "updates": "250",
+    "training_gpu_reserved_wall_minutes": "69.15489718516667",
+    "peak_optimization_allocated_GiB": "28.330617904663086"
+  },
+  {
+    "dataset": "tinyimagenet",
+    "method": "Bad Teacher",
+    "experiment": "tinyimagenet-whole-bad_teacher-adamw3e5-s0-step250-mainv2",
+    "updates": "250",
+    "training_gpu_reserved_wall_minutes": "95.4396646340688",
+    "peak_optimization_allocated_GiB": "33.087881088256836"
+  },
+  {
+    "dataset": "tinyimagenet",
+    "method": "SalUn",
+    "experiment": "tinyimagenet-whole-salun-adamw3e5-s0-step250-mainv2",
+    "updates": "250",
+    "training_gpu_reserved_wall_minutes": "83.28033868869146",
+    "peak_optimization_allocated_GiB": "29.537227630615234"
+  },
+  {
+    "dataset": "tinyimagenet",
+    "method": "SCAR",
+    "experiment": "tinyimagenet-whole-scar-adamw3e5-s0-step250-mainv2",
+    "updates": "250",
+    "training_gpu_reserved_wall_minutes": "96.50258956750234",
+    "peak_optimization_allocated_GiB": "28.41342782974243"
+  },
+  {
+    "dataset": "food101",
+    "method": "Gradient ascent",
+    "experiment": "food101-whole-gradient_ascent-adamw3e5-s0-step250-mainv2",
+    "updates": "250",
+    "training_gpu_reserved_wall_minutes": "12.780998547871908",
+    "peak_optimization_allocated_GiB": "28.257007122039795"
+  },
+  {
+    "dataset": "food101",
+    "method": "Retain fine-tuning",
+    "experiment": "food101-whole-retain_ft-adamw3e5-s0-step250-mainv2",
+    "updates": "250",
+    "training_gpu_reserved_wall_minutes": "70.29173630475998",
+    "peak_optimization_allocated_GiB": "28.32461929321289"
+  },
+  {
+    "dataset": "food101",
+    "method": "NegGrad+",
+    "experiment": "food101-whole-neggrad_plus-adamw3e5-s0-step250-mainv2",
+    "updates": "250",
+    "training_gpu_reserved_wall_minutes": "78.28667337497076",
+    "peak_optimization_allocated_GiB": "28.33427858352661"
+  },
+  {
+    "dataset": "food101",
+    "method": "SCRUB",
+    "experiment": "food101-whole-scrub-adamw3e5-s0-step250-mainv2",
+    "updates": "250",
+    "training_gpu_reserved_wall_minutes": "64.50549495220184",
+    "peak_optimization_allocated_GiB": "28.31846046447754"
+  },
+  {
+    "dataset": "food101",
+    "method": "Bad Teacher",
+    "experiment": "food101-whole-bad_teacher-adamw3e5-s0-step250-mainv2",
+    "updates": "250",
+    "training_gpu_reserved_wall_minutes": "95.99587482213974",
+    "peak_optimization_allocated_GiB": "33.079201221466064"
+  },
+  {
+    "dataset": "food101",
+    "method": "SalUn",
+    "experiment": "food101-whole-salun-adamw3e5-s0-step250-mainv2",
+    "updates": "250",
+    "training_gpu_reserved_wall_minutes": "85.25787256161372",
+    "peak_optimization_allocated_GiB": "29.52978754043579"
+  },
+  {
+    "dataset": "food101",
+    "method": "SCAR",
+    "experiment": "food101-whole-scar-adamw3e5-s0-step250-mainv2",
+    "updates": "250",
+    "training_gpu_reserved_wall_minutes": "110.08208413918813",
+    "peak_optimization_allocated_GiB": "28.406200408935547"
+  },
+  {
+    "dataset": "sun397",
+    "method": "Retain fine-tuning",
+    "experiment": "sun397-whole-retain_ft-adamw3e5-s0-step250-mainv2",
+    "updates": "250",
+    "training_gpu_reserved_wall_minutes": "77.31268028020858",
+    "peak_optimization_allocated_GiB": "28.345807552337646"
+  },
+  {
+    "dataset": "sun397",
+    "method": "Gradient ascent",
+    "experiment": "sun397-whole-gradient_ascent-adamw3e5-s0-step250-mainv2",
+    "updates": "250",
+    "training_gpu_reserved_wall_minutes": "14.297236561775208",
+    "peak_optimization_allocated_GiB": "28.27819538116455"
+  },
+  {
+    "dataset": "sun397",
+    "method": "SCRUB",
+    "experiment": "sun397-whole-scrub-adamw3e5-s0-step250-mainv2",
+    "updates": "250",
+    "training_gpu_reserved_wall_minutes": "68.14790270328521",
+    "peak_optimization_allocated_GiB": "28.34500217437744"
+  },
+  {
+    "dataset": "sun397",
+    "method": "NegGrad+",
+    "experiment": "sun397-whole-neggrad_plus-adamw3e5-s0-step250-mainv2",
+    "updates": "250",
+    "training_gpu_reserved_wall_minutes": "85.15087118546168",
+    "peak_optimization_allocated_GiB": "28.355466842651367"
+  },
+  {
+    "dataset": "sun397",
+    "method": "Bad Teacher",
+    "experiment": "sun397-whole-bad_teacher-adamw3e5-s0-step250-mainv2",
+    "updates": "250",
+    "training_gpu_reserved_wall_minutes": "101.13634777466456",
+    "peak_optimization_allocated_GiB": "33.10515642166138"
+  },
+  {
+    "dataset": "sun397",
+    "method": "SalUn",
+    "experiment": "sun397-whole-salun-adamw3e5-s0-step250-mainv2",
+    "updates": "250",
+    "training_gpu_reserved_wall_minutes": "91.83307354052862",
+    "peak_optimization_allocated_GiB": "29.55367946624756"
+  },
+  {
+    "dataset": "sun397",
+    "method": "SCAR",
+    "experiment": "sun397-whole-scar-adamw3e5-s0-step250-mainv2",
+    "updates": "250",
+    "training_gpu_reserved_wall_minutes": "116.74214925765992",
+    "peak_optimization_allocated_GiB": "28.427812099456787"
+  }
+]

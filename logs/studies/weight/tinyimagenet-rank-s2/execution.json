@@ -1,0 +1,25 @@
+{
+  "command": [
+    "bash",
+    "gpu.sh",
+    "0",
+    "weightattack.evaluate",
+    "--dataset",
+    "tinyimagenet",
+    "--seed",
+    "2",
+    "--method",
+    "SCORE_JEPA_v2_rank",
+    "--attack-seed",
+    "2",
+    "--steps",
+    "100",
+    "--checkpoint",
+    "results/v2/tinyimagenet-rank-s2/whole-jepa.pth.tar",
+    "--output",
+    "results/studies/weight/tinyimagenet-rank-s2"
+  ],
+  "elapsed": 1033.8351211547852,
+  "gpu": 0,
+  "start": 1797744655.1678712
+}

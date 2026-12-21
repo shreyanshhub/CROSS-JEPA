@@ -1,0 +1,23 @@
+{
+  "command": [
+    "bash",
+    "gpu.sh",
+    "1",
+    "cpt_jepa.whole_classification",
+    "--dataset",
+    "sun397",
+    "--seed",
+    "2",
+    "--method",
+    "SCORE_JEPA_v2_rank",
+    "--name",
+    "sun397-search5-s2",
+    "--partition",
+    "validation",
+    "--checkpoint",
+    "results/v2/sun397-search5-s2/whole-jepa.pth.tar"
+  ],
+  "elapsed": 1181.0824749469757,
+  "gpu": 1,
+  "start": 1797696948.463534
+}

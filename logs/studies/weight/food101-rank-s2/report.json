@@ -1,0 +1,147 @@
+{
+  "dataset": "food101",
+  "method": "SCORE_JEPA_v2_rank",
+  "seed": 2,
+  "attack_seed": 2,
+  "initial_checkpoint_sha256": "95912985ed8e5c7a4434910b3fa97b11ca037966c4e000d280e0453a3087e80a",
+  "attacked_checkpoint_sha256": "1a1925fef0c30556d2540409fb67a59f80ef1b1ec5d3965bc04d0df491b01a75",
+  "shots_per_class": 50,
+  "updates": 100,
+  "curve": {
+    "0": {
+      "context": {
+        "auroc": 0.54864,
+        "balanced_accuracy": 0.517,
+        "tpr_at_fpr05": 0.048,
+        "tpr_at_fpr10": 0.136
+      },
+      "target": {
+        "auroc": 0.5568679999999999,
+        "balanced_accuracy": 0.5475,
+        "tpr_at_fpr05": 0.06,
+        "tpr_at_fpr10": 0.092
+      },
+      "predictor": {
+        "auroc": 0.46774,
+        "balanced_accuracy": 0.4875,
+        "tpr_at_fpr05": 0.02,
+        "tpr_at_fpr10": 0.064
+      },
+      "joint": {
+        "auroc": 0.558636,
+        "balanced_accuracy": 0.556,
+        "tpr_at_fpr05": 0.084,
+        "tpr_at_fpr10": 0.176
+      }
+    },
+    "25": {
+      "context": {
+        "auroc": 0.946596,
+        "balanced_accuracy": 0.8185,
+        "tpr_at_fpr05": 0.74,
+        "tpr_at_fpr10": 0.816
+      },
+      "target": {
+        "auroc": 0.9703200000000001,
+        "balanced_accuracy": 0.8220000000000001,
+        "tpr_at_fpr05": 0.856,
+        "tpr_at_fpr10": 0.924
+      },
+      "predictor": {
+        "auroc": 0.934168,
+        "balanced_accuracy": 0.81,
+        "tpr_at_fpr05": 0.72,
+        "tpr_at_fpr10": 0.82
+      },
+      "joint": {
+        "auroc": 0.960772,
+        "balanced_accuracy": 0.8085,
+        "tpr_at_fpr05": 0.824,
+        "tpr_at_fpr10": 0.868
+      }
+    },
+    "50": {
+      "context": {
+        "auroc": 0.961532,
+        "balanced_accuracy": 0.894,
+        "tpr_at_fpr05": 0.824,
+        "tpr_at_fpr10": 0.896
+      },
+      "target": {
+        "auroc": 0.967408,
+        "balanced_accuracy": 0.896,
+        "tpr_at_fpr05": 0.84,
+        "tpr_at_fpr10": 0.916
+      },
+      "predictor": {
+        "auroc": 0.9559480000000001,
+        "balanced_accuracy": 0.889,
+        "tpr_at_fpr05": 0.8,
+        "tpr_at_fpr10": 0.864
+      },
+      "joint": {
+        "auroc": 0.9696039999999999,
+        "balanced_accuracy": 0.9055,
+        "tpr_at_fpr05": 0.836,
+        "tpr_at_fpr10": 0.924
+      }
+    },
+    "75": {
+      "context": {
+        "auroc": 0.965528,
+        "balanced_accuracy": 0.8925,
+        "tpr_at_fpr05": 0.836,
+        "tpr_at_fpr10": 0.904
+      },
+      "target": {
+        "auroc": 0.970908,
+        "balanced_accuracy": 0.8755,
+        "tpr_at_fpr05": 0.86,
+        "tpr_at_fpr10": 0.924
+      },
+      "predictor": {
+        "auroc": 0.9590639999999999,
+        "balanced_accuracy": 0.8905000000000001,
+        "tpr_at_fpr05": 0.832,
+        "tpr_at_fpr10": 0.892
+      },
+      "joint": {
+        "auroc": 0.971996,
+        "balanced_accuracy": 0.895,
+        "tpr_at_fpr05": 0.86,
+        "tpr_at_fpr10": 0.936
+      }
+    },
+    "100": {
+      "context": {
+        "auroc": 0.9631239999999999,
+        "balanced_accuracy": 0.8955,
+        "tpr_at_fpr05": 0.82,
+        "tpr_at_fpr10": 0.908
+      },
+      "target": {
+        "auroc": 0.970872,
+        "balanced_accuracy": 0.895,
+        "tpr_at_fpr05": 0.86,
+        "tpr_at_fpr10": 0.924
+      },
+      "predictor": {
+        "auroc": 0.959444,
+        "balanced_accuracy": 0.9045000000000001,
+        "tpr_at_fpr05": 0.82,
+        "tpr_at_fpr10": 0.9
+      },
+      "joint": {
+        "auroc": 0.973364,
+        "balanced_accuracy": 0.9039999999999999,
+        "tpr_at_fpr05": 0.864,
+        "tpr_at_fpr10": 0.924
+      }
+    }
+  },
+  "parameter_scope": "context encoder, predictor, target encoder, four binary heads",
+  "optimization_wall_seconds": 981.8849271023646,
+  "end_to_end_seconds": 1028.7968777148053,
+  "peak_allocated_MiB": 26229.95703125,
+  "scope": "Balanced supervised weight-recovery attack on probe labels, tested on frozen stratified holdout subset. This measures target-class recoverability, not membership inference. Compare against source and budgeted from-scratch controls to distinguish learning from previously retained information."
+}

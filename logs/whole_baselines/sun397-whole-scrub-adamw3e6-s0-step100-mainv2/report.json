@@ -1,0 +1,70 @@
+{
+  "adaptation": "Published objective averaged over context, target and pooled predictor classifiers. All learned native JEPA components and auxiliary heads optimized; direct target gradients. Common pre-deletion heads, masks and calibration data. This is a whole-JEPA objective port, not an author benchmark reproduction.",
+  "alpha": 0.5,
+  "checkpoint": "results/whole_baselines/sun397-whole-scrub-adamw3e6-s0-step100-mainv2/whole-jepa.pth.tar",
+  "checkpoint_sha256": "33406c65f50bbf19c3919f2787aac96215aa8918fc416b1d773d3bda068902e7",
+  "component_changes": {
+    "encoder": {
+      "changed_parameters": 630426817,
+      "relative_weight_norm": 0.0009522191639006093
+    },
+    "predictor": {
+      "changed_parameters": 22279138,
+      "relative_weight_norm": 0.0005530604077445693
+    },
+    "target_encoder": {
+      "changed_parameters": 630404514,
+      "relative_weight_norm": 0.0009552824381715245
+    }
+  },
+  "components": [
+    "encoder",
+    "predictor",
+    "target_encoder"
+  ],
+  "dataset": "sun397",
+  "distill_weight": 5.0,
+  "end_to_end_seconds": 1716.3943394818343,
+  "forget_batch": 16,
+  "lr": 3e-06,
+  "method": "scrub",
+  "microbatch": 2,
+  "model": "complete-official-ijepa-vit-huge14",
+  "name": "sun397-whole-scrub-adamw3e6-s0-step100-mainv2",
+  "num_forget": 368,
+  "num_retain": 43596,
+  "optimizer": "adamw",
+  "peak_vram_mb": 29026.6884765625,
+  "resume_from": null,
+  "retain_batch": 128,
+  "runtime_seconds": 1660.7673067837022,
+  "salun": null,
+  "scar": null,
+  "seed": 0,
+  "smoke": false,
+  "source_checkpoint_sha256": "0382013c481743e9ccea89f970bc6c6aa126aa19a62127500d6e672a641aae22",
+  "source_commit": "83ce228a9705c77e52abc675b4a7d72030d55dd8",
+  "source_provenance": {
+    "archive_sha256": "c4b6f81c7afb0d5d31a3290a1654d494c60f0f4dbff01af9f091c452b343f802",
+    "git_status_available": false,
+    "meaning": "Archive and file hashes identify the exact implementation; git SHA alone may precede uncommitted development edits.",
+    "python": "3.11.13",
+    "source_tree_sha256": "23e798099e6c387aeba50d60011735f87d585ded37e71a1477c998f1f0c8048b",
+    "versions": {
+      "numpy": "2.3.2",
+      "scikit-learn": "1.9.1",
+      "scipy": "1.17.1",
+      "torch": "2.8.0+cu126",
+      "torchvision": "0.23.0+cu126"
+    }
+  },
+  "status": "optimization_complete_whole_system_accuracy_required",
+  "steps": 100,
+  "target_blocks": null,
+  "unchanged_components": [],
+  "upstream": [
+    "third_party/SCRUB",
+    "98ffb1196ffbec2665092598c13ad3b6ec3d095d"
+  ],
+  "weight_decay": 0.001
+}

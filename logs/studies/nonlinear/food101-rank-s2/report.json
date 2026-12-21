@@ -1,0 +1,94 @@
+{
+  "dataset": "food101",
+  "method": "SCORE_JEPA_v2_rank",
+  "seed": 2,
+  "checkpoint_sha256": "95912985ed8e5c7a4434910b3fa97b11ca037966c4e000d280e0453a3087e80a",
+  "attacks": {
+    "context": {
+      "auroc": 0.54699216,
+      "balanced_accuracy": 0.52764,
+      "selection_auroc": 0.6776,
+      "alpha": 0.001,
+      "selection_candidates": [
+        [
+          0.6776,
+          0.001
+        ],
+        [
+          0.6774769230769231,
+          0.1
+        ]
+      ],
+      "training_class_counts": [
+        50,
+        50
+      ],
+      "iterations": 12
+    },
+    "target": {
+      "auroc": 0.6399912,
+      "balanced_accuracy": 0.59834,
+      "selection_auroc": 0.4908923076923077,
+      "alpha": 0.001,
+      "selection_candidates": [
+        [
+          0.4908923076923077,
+          0.001
+        ],
+        [
+          0.4907692307692308,
+          0.1
+        ]
+      ],
+      "training_class_counts": [
+        50,
+        50
+      ],
+      "iterations": 18
+    },
+    "predictor": {
+      "auroc": 0.57657872,
+      "balanced_accuracy": 0.5524800000000001,
+      "selection_auroc": 0.42689230769230774,
+      "alpha": 0.1,
+      "selection_candidates": [
+        [
+          0.42664615384615384,
+          0.001
+        ],
+        [
+          0.42689230769230774,
+          0.1
+        ]
+      ],
+      "training_class_counts": [
+        50,
+        50
+      ],
+      "iterations": 13
+    },
+    "joint": {
+      "auroc": 0.65525136,
+      "balanced_accuracy": 0.60392,
+      "selection_auroc": 0.6467076923076923,
+      "alpha": 0.001,
+      "selection_candidates": [
+        [
+          0.6467076923076923,
+          0.001
+        ],
+        [
+          0.6462769230769231,
+          0.1
+        ]
+      ],
+      "training_class_counts": [
+        50,
+        50
+      ],
+      "iterations": 14
+    }
+  },
+  "runtime_seconds": 5.647437810897827,
+  "scope": "Binary forgotten-vs-retained nonlinear probe, balanced probe training, probe-only hyperparameter selection, holdout evaluation; AUROC is class information recovery, not membership inference or multiclass accuracy."
+}

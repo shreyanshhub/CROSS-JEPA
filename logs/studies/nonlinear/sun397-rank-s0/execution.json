@@ -1,0 +1,25 @@
+{
+  "command": [
+    "bash",
+    "gpu.sh",
+    "0",
+    "attack_jepa.evaluate",
+    "--dataset",
+    "sun397",
+    "--seed",
+    "0",
+    "--method",
+    "SCORE_JEPA_v2_rank",
+    "--probe",
+    "results/studies/unseen/sun397-rank-s0/cache-probe",
+    "--holdout",
+    "results/studies/unseen/sun397-rank-s0/cache-holdout",
+    "--receipt",
+    "results/studies/unseen/sun397-rank-s0/report.json",
+    "--output",
+    "results/studies/nonlinear/sun397-rank-s0"
+  ],
+  "elapsed": 9.286213159561157,
+  "gpu": 0,
+  "start": 1797739324.7001784
+}

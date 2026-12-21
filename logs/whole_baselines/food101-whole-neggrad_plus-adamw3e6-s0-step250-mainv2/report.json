@@ -1,0 +1,68 @@
+{
+  "adaptation": "Published objective averaged over context, target and pooled predictor classifiers. All learned native JEPA components and auxiliary heads optimized; direct target gradients. Common pre-deletion heads, masks and calibration data. This is a whole-JEPA objective port, not an author benchmark reproduction.",
+  "alpha": 0.5,
+  "checkpoint": "results/whole_baselines/food101-whole-neggrad_plus-adamw3e6-s0-step250-mainv2/whole-jepa.pth.tar",
+  "checkpoint_every": 100,
+  "checkpoint_sha256": "ece5269dc56def2be4eac8937c1e9046e6d62f77cbc496211f6892d5416eba09",
+  "component_changes": {
+    "encoder": {
+      "changed_parameters": 630324818,
+      "relative_weight_norm": 0.002491300661096207
+    },
+    "predictor": {
+      "changed_parameters": 22279363,
+      "relative_weight_norm": 0.002386668754668296
+    },
+    "target_encoder": {
+      "changed_parameters": 630044501,
+      "relative_weight_norm": 0.002505690098604082
+    }
+  },
+  "components": [
+    "encoder",
+    "predictor",
+    "target_encoder"
+  ],
+  "dataset": "food101",
+  "distill_weight": 5.0,
+  "end_to_end_seconds": 2771.0092819929123,
+  "forget_batch": 16,
+  "lr": 3e-06,
+  "method": "neggrad_plus",
+  "microbatch": 2,
+  "model": "complete-official-ijepa-vit-huge14",
+  "name": "food101-whole-neggrad_plus-adamw3e6-s0-step250-mainv2",
+  "num_forget": 650,
+  "num_retain": 65000,
+  "optimizer": "adamw",
+  "peak_vram_mb": 29014.30126953125,
+  "resume_from": "results/whole_baselines/food101-whole-neggrad_plus-adamw3e6-s0-step100-mainv2/training-resume.pth.tar",
+  "retain_batch": 128,
+  "runtime_seconds": 4541.525973427575,
+  "salun": null,
+  "scar": null,
+  "seed": 0,
+  "smoke": false,
+  "source_checkpoint_sha256": "0382013c481743e9ccea89f970bc6c6aa126aa19a62127500d6e672a641aae22",
+  "source_commit": "71a72a58d9d5116a57adad7e3a0c273b3bb70f50",
+  "source_provenance": {
+    "archive_sha256": "8187d4cf2b8aa3d32bd2ba881a1d8ba3d607dc98bd49d96edd2f1219f9d491ec",
+    "git_status_available": false,
+    "meaning": "Archive and file hashes identify the exact implementation; git SHA alone may precede uncommitted development edits.",
+    "python": "3.11.13",
+    "source_tree_sha256": "0a5fe98d6536045116546bf7b780f7e047c4d874090bab2dc8e149ba8f7d7863",
+    "versions": {
+      "numpy": "2.3.2",
+      "scikit-learn": "1.9.1",
+      "scipy": "1.17.1",
+      "torch": "2.8.0+cu126",
+      "torchvision": "0.23.0+cu126"
+    }
+  },
+  "status": "optimization_complete_whole_system_accuracy_required",
+  "steps": 250,
+  "target_blocks": null,
+  "unchanged_components": [],
+  "upstream": null,
+  "weight_decay": 0.001
+}

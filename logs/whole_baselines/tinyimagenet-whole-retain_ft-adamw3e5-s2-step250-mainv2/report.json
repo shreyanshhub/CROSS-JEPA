@@ -1,0 +1,68 @@
+{
+  "adaptation": "Published objective averaged over context, target and pooled predictor classifiers. All learned native JEPA components and auxiliary heads optimized; direct target gradients. Common pre-deletion heads, masks and calibration data. This is a whole-JEPA objective port, not an author benchmark reproduction.",
+  "alpha": 0.5,
+  "checkpoint": "results/whole_baselines/tinyimagenet-whole-retain_ft-adamw3e5-s2-step250-mainv2/whole-jepa.pth.tar",
+  "checkpoint_every": 100,
+  "checkpoint_sha256": "40ab49c533b679c5362324f20a3e8c6acc6fcfb14cfd7ab881f14058833b3eb7",
+  "component_changes": {
+    "encoder": {
+      "changed_parameters": 630434134,
+      "relative_weight_norm": 0.012318583124401976
+    },
+    "predictor": {
+      "changed_parameters": 22279397,
+      "relative_weight_norm": 0.005891243998412164
+    },
+    "target_encoder": {
+      "changed_parameters": 630434086,
+      "relative_weight_norm": 0.012217955578570706
+    }
+  },
+  "components": [
+    "encoder",
+    "predictor",
+    "target_encoder"
+  ],
+  "dataset": "tinyimagenet",
+  "distill_weight": 5.0,
+  "end_to_end_seconds": 4019.5870577311143,
+  "forget_batch": 16,
+  "lr": 3e-05,
+  "method": "retain_ft",
+  "microbatch": 2,
+  "model": "complete-official-ijepa-vit-huge14",
+  "name": "tinyimagenet-whole-retain_ft-adamw3e5-s2-step250-mainv2",
+  "num_forget": 400,
+  "num_retain": 79600,
+  "optimizer": "adamw",
+  "peak_vram_mb": 29011.666015625,
+  "resume_from": null,
+  "retain_batch": 128,
+  "runtime_seconds": 3963.6141842599027,
+  "salun": null,
+  "scar": null,
+  "seed": 2,
+  "smoke": false,
+  "source_checkpoint_sha256": "0382013c481743e9ccea89f970bc6c6aa126aa19a62127500d6e672a641aae22",
+  "source_commit": "71a72a58d9d5116a57adad7e3a0c273b3bb70f50",
+  "source_provenance": {
+    "archive_sha256": "1527c6a5466826d47ab37531695c8e2c6c46b139b86b6fc4f842841d6029c8f1",
+    "git_status_available": false,
+    "meaning": "Archive and file hashes identify the exact implementation; git SHA alone may precede uncommitted development edits.",
+    "python": "3.11.13",
+    "source_tree_sha256": "f367010d2d1c8c7141e9ad7beba0235b698df21837ef8f6da8aaee75c83999bb",
+    "versions": {
+      "numpy": "2.3.2",
+      "scikit-learn": "1.9.1",
+      "scipy": "1.17.1",
+      "torch": "2.8.0+cu126",
+      "torchvision": "0.23.0+cu126"
+    }
+  },
+  "status": "optimization_complete_whole_system_accuracy_required",
+  "steps": 250,
+  "target_blocks": null,
+  "unchanged_components": [],
+  "upstream": null,
+  "weight_decay": 0.001
+}

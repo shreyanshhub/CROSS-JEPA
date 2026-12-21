@@ -1,0 +1,71 @@
+{
+  "adaptation": "Published objective averaged over context, target and pooled predictor classifiers. All learned native JEPA components and auxiliary heads optimized; direct target gradients. Common pre-deletion heads, masks and calibration data. This is a whole-JEPA objective port, not an author benchmark reproduction.",
+  "alpha": 0.5,
+  "checkpoint": "results/whole_baselines/tinyimagenet-whole-scrub-adamw3e5-s2-step100-mainv2/whole-jepa.pth.tar",
+  "checkpoint_every": 100,
+  "checkpoint_sha256": "e842bdf1b4200da85bb83dce61d1ed81c17af664029c78d704ffeede139c4d58",
+  "component_changes": {
+    "encoder": {
+      "changed_parameters": 630433793,
+      "relative_weight_norm": 0.00786044428934634
+    },
+    "predictor": {
+      "changed_parameters": 22279388,
+      "relative_weight_norm": 0.004047737643905691
+    },
+    "target_encoder": {
+      "changed_parameters": 630433735,
+      "relative_weight_norm": 0.00811869880651682
+    }
+  },
+  "components": [
+    "encoder",
+    "predictor",
+    "target_encoder"
+  ],
+  "dataset": "tinyimagenet",
+  "distill_weight": 5.0,
+  "end_to_end_seconds": 1622.716725670267,
+  "forget_batch": 16,
+  "lr": 3e-05,
+  "method": "scrub",
+  "microbatch": 2,
+  "model": "complete-official-ijepa-vit-huge14",
+  "name": "tinyimagenet-whole-scrub-adamw3e5-s2-step100-mainv2",
+  "num_forget": 400,
+  "num_retain": 79600,
+  "optimizer": "adamw",
+  "peak_vram_mb": 29013.642578125,
+  "resume_from": null,
+  "retain_batch": 128,
+  "runtime_seconds": 1566.4666221211664,
+  "salun": null,
+  "scar": null,
+  "seed": 2,
+  "smoke": false,
+  "source_checkpoint_sha256": "0382013c481743e9ccea89f970bc6c6aa126aa19a62127500d6e672a641aae22",
+  "source_commit": "71a72a58d9d5116a57adad7e3a0c273b3bb70f50",
+  "source_provenance": {
+    "archive_sha256": "81f43221dac3ffd673ec8cb7b060a56558fec04d05f76ee6aeb980edbebfa993",
+    "git_status_available": false,
+    "meaning": "Archive and file hashes identify the exact implementation; git SHA alone may precede uncommitted development edits.",
+    "python": "3.11.13",
+    "source_tree_sha256": "f367010d2d1c8c7141e9ad7beba0235b698df21837ef8f6da8aaee75c83999bb",
+    "versions": {
+      "numpy": "2.3.2",
+      "scikit-learn": "1.9.1",
+      "scipy": "1.17.1",
+      "torch": "2.8.0+cu126",
+      "torchvision": "0.23.0+cu126"
+    }
+  },
+  "status": "optimization_complete_whole_system_accuracy_required",
+  "steps": 100,
+  "target_blocks": null,
+  "unchanged_components": [],
+  "upstream": [
+    "third_party/SCRUB",
+    "98ffb1196ffbec2665092598c13ad3b6ec3d095d"
+  ],
+  "weight_decay": 0.001
+}

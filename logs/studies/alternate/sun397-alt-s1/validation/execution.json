@@ -1,0 +1,27 @@
+{
+  "command": [
+    "bash",
+    "gpu.sh",
+    "0",
+    "altsource.evaluate",
+    "--dataset",
+    "sun397",
+    "--seed",
+    "1",
+    "--method",
+    "SCORE_JEPA_v2_rank",
+    "--checkpoint",
+    "results/studies/alternate/sun397-alt-s1/whole-jepa.pth.tar",
+    "--source-checkpoint",
+    "/alt/checkpoints/IN22K-vit.h.14-900e.pth.tar",
+    "--source-dir",
+    "/alt/results/source-sun397",
+    "--output",
+    "results/studies/alternate/sun397-alt-s1",
+    "--partition",
+    "validation"
+  ],
+  "elapsed": 1241.5615282058716,
+  "gpu": 0,
+  "start": 1797760171.7709997
+}

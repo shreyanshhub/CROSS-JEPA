@@ -1,0 +1,25 @@
+{
+  "command": [
+    "bash",
+    "gpu.sh",
+    "0",
+    "weightattack.evaluate",
+    "--dataset",
+    "food101",
+    "--seed",
+    "1",
+    "--method",
+    "SCORE_JEPA_v2_rank",
+    "--attack-seed",
+    "1",
+    "--steps",
+    "100",
+    "--checkpoint",
+    "results/v2/food101-rank-s1/whole-jepa.pth.tar",
+    "--output",
+    "results/studies/weight/food101-rank-s1"
+  ],
+  "elapsed": 1011.4798772335052,
+  "gpu": 0,
+  "start": 1797743642.7510977
+}

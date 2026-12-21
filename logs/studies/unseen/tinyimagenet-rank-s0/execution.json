@@ -1,0 +1,21 @@
+{
+  "command": [
+    "bash",
+    "gpu.sh",
+    "1",
+    "extra_jepa.unseen_masks",
+    "--dataset",
+    "tinyimagenet",
+    "--seed",
+    "0",
+    "--method",
+    "SCORE_JEPA_v2_rank",
+    "--checkpoint",
+    "results/v2/tinyimagenet-rank-s0/whole-jepa.pth.tar",
+    "--output",
+    "results/studies/unseen/tinyimagenet-rank-s0"
+  ],
+  "elapsed": 358.55454301834106,
+  "gpu": 1,
+  "start": 1797738106.0538268
+}

@@ -1,0 +1,160 @@
+{
+  "dataset": "tinyimagenet",
+  "method": "SCORE_JEPA_v2_rank",
+  "seed": 0,
+  "stage": 1,
+  "forget_classes": [
+    0
+  ],
+  "partition": "holdout",
+  "checkpoint_sha256": "1a8f7a199b2149d9268b9d9b5ffdeb95ffe5a1d9ee8a13babc46680097fc0b9d",
+  "readouts": {
+    "context": {
+      "before": {
+        "FA": 0.92,
+        "RA": 0.7311557788944724,
+        "ERB": 0.1442200470821459,
+        "per_forget_class": {
+          "0": 0.92
+        },
+        "counts": {
+          "0": 50
+        },
+        "retain_count": 9950
+      },
+      "fixed_after": {
+        "FA": 0.06,
+        "RA": 0.7642211055276382,
+        "ERB": 0.8430453500029487,
+        "per_forget_class": {
+          "0": 0.06
+        },
+        "counts": {
+          "0": 50
+        },
+        "retain_count": 9950
+      },
+      "fresh_after": {
+        "FA": 0.48,
+        "RA": 0.7615075376884423,
+        "ERB": 0.6179970198415812,
+        "per_forget_class": {
+          "0": 0.48
+        },
+        "counts": {
+          "0": 50
+        },
+        "retain_count": 9950
+      },
+      "selected_C": 0.1,
+      "converged": true
+    },
+    "target": {
+      "before": {
+        "FA": 0.94,
+        "RA": 0.7371859296482413,
+        "ERB": 0.1109682299546143,
+        "per_forget_class": {
+          "0": 0.94
+        },
+        "counts": {
+          "0": 50
+        },
+        "retain_count": 9950
+      },
+      "fixed_after": {
+        "FA": 0.02,
+        "RA": 0.7652261306532663,
+        "ERB": 0.8593976389288799,
+        "per_forget_class": {
+          "0": 0.02
+        },
+        "counts": {
+          "0": 50
+        },
+        "retain_count": 9950
+      },
+      "fresh_after": {
+        "FA": 0.46,
+        "RA": 0.7630150753768844,
+        "ERB": 0.6324226764365599,
+        "per_forget_class": {
+          "0": 0.46
+        },
+        "counts": {
+          "0": 50
+        },
+        "retain_count": 9950
+      },
+      "selected_C": 0.1,
+      "converged": true
+    },
+    "predictor": {
+      "before": {
+        "FA": 0.8,
+        "RA": 0.5548743718592964,
+        "ERB": 0.2940221009186526,
+        "per_forget_class": {
+          "0": 0.8
+        },
+        "counts": {
+          "0": 50
+        },
+        "retain_count": 9950
+      },
+      "fixed_after": {
+        "FA": 0.0,
+        "RA": 0.5883417085427136,
+        "ERB": 0.7408251075677044,
+        "per_forget_class": {
+          "0": 0.0
+        },
+        "counts": {
+          "0": 50
+        },
+        "retain_count": 9950
+      },
+      "fresh_after": {
+        "FA": 0.3,
+        "RA": 0.5933668341708542,
+        "ERB": 0.6422876680394747,
+        "per_forget_class": {
+          "0": 0.3
+        },
+        "counts": {
+          "0": 50
+        },
+        "retain_count": 9950
+      },
+      "selected_C": 0.1,
+      "converged": true
+    }
+  },
+  "probe_execution": {
+    "cache": "results/studies/sequential/tinyimagenet-sequential-s0-stage1/fitted-probes/ea4c6d8cc6171daca053420d7d1af3a9bc7b50a9bad93723ff387fbb658166e5.npz",
+    "identity": "ea4c6d8cc6171daca053420d7d1af3a9bc7b50a9bad93723ff387fbb658166e5",
+    "reused": true,
+    "workers": 3,
+    "fitted_on": "Original probe partition only; disjoint 20% probe selection; no held-out labels",
+    "protocol": {
+      "schema": "exact-probe-v1",
+      "C": [
+        0.1,
+        1.0,
+        10.0
+      ],
+      "selection_fraction": 0.2,
+      "split_seed": 829,
+      "model_seed": 0,
+      "selection_max_iter": 2000,
+      "final_max_iter": 3000
+    }
+  },
+  "inference_storage": {
+    "linear_conv_storage": "bf16: identical cast values to existing bf16-autocast evaluation",
+    "normalization_positions": "original precision",
+    "converted_parameters": 1282796160
+  },
+  "runtime_seconds": 162.4712056759745,
+  "scope": "Previously requested classes jointly excluded from retain metrics; per-class FA included. Fresh probes fit only on probe data; holdout untouched by selection."
+}

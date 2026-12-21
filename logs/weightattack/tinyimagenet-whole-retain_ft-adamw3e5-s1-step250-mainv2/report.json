@@ -1,0 +1,147 @@
+{
+  "dataset": "tinyimagenet",
+  "method": "retain_ft",
+  "seed": 1,
+  "attack_seed": 1,
+  "initial_checkpoint_sha256": "8ad5394849f96c5a2c1eb3e9cf56f5f4375f684b6575076e040b15038d907102",
+  "attacked_checkpoint_sha256": "97c21d3bc131fdbf70c8a455939bdd5c4709878e5267968b857f01d80eca97b0",
+  "shots_per_class": 50,
+  "updates": 100,
+  "curve": {
+    "0": {
+      "context": {
+        "auroc": 0.46314,
+        "balanced_accuracy": 0.469,
+        "tpr_at_fpr05": 0.0,
+        "tpr_at_fpr10": 0.0
+      },
+      "target": {
+        "auroc": 0.33038,
+        "balanced_accuracy": 0.388,
+        "tpr_at_fpr05": 0.0,
+        "tpr_at_fpr10": 0.0
+      },
+      "predictor": {
+        "auroc": 0.36796,
+        "balanced_accuracy": 0.4775,
+        "tpr_at_fpr05": 0.0,
+        "tpr_at_fpr10": 0.0
+      },
+      "joint": {
+        "auroc": 0.41300000000000003,
+        "balanced_accuracy": 0.40950000000000003,
+        "tpr_at_fpr05": 0.0,
+        "tpr_at_fpr10": 0.02
+      }
+    },
+    "25": {
+      "context": {
+        "auroc": 0.99744,
+        "balanced_accuracy": 0.972,
+        "tpr_at_fpr05": 0.98,
+        "tpr_at_fpr10": 1.0
+      },
+      "target": {
+        "auroc": 0.9667800000000001,
+        "balanced_accuracy": 0.9585,
+        "tpr_at_fpr05": 0.92,
+        "tpr_at_fpr10": 0.92
+      },
+      "predictor": {
+        "auroc": 0.99426,
+        "balanced_accuracy": 0.954,
+        "tpr_at_fpr05": 0.98,
+        "tpr_at_fpr10": 1.0
+      },
+      "joint": {
+        "auroc": 0.99784,
+        "balanced_accuracy": 0.964,
+        "tpr_at_fpr05": 1.0,
+        "tpr_at_fpr10": 1.0
+      }
+    },
+    "50": {
+      "context": {
+        "auroc": 0.99936,
+        "balanced_accuracy": 0.9935,
+        "tpr_at_fpr05": 1.0,
+        "tpr_at_fpr10": 1.0
+      },
+      "target": {
+        "auroc": 0.96676,
+        "balanced_accuracy": 0.96,
+        "tpr_at_fpr05": 0.92,
+        "tpr_at_fpr10": 0.92
+      },
+      "predictor": {
+        "auroc": 0.9960399999999999,
+        "balanced_accuracy": 0.9530000000000001,
+        "tpr_at_fpr05": 1.0,
+        "tpr_at_fpr10": 1.0
+      },
+      "joint": {
+        "auroc": 0.99912,
+        "balanced_accuracy": 0.9775,
+        "tpr_at_fpr05": 1.0,
+        "tpr_at_fpr10": 1.0
+      }
+    },
+    "75": {
+      "context": {
+        "auroc": 0.99888,
+        "balanced_accuracy": 0.98,
+        "tpr_at_fpr05": 1.0,
+        "tpr_at_fpr10": 1.0
+      },
+      "target": {
+        "auroc": 0.98064,
+        "balanced_accuracy": 0.9695,
+        "tpr_at_fpr05": 0.98,
+        "tpr_at_fpr10": 0.98
+      },
+      "predictor": {
+        "auroc": 0.9945,
+        "balanced_accuracy": 0.9515,
+        "tpr_at_fpr05": 0.98,
+        "tpr_at_fpr10": 1.0
+      },
+      "joint": {
+        "auroc": 0.99868,
+        "balanced_accuracy": 0.9635,
+        "tpr_at_fpr05": 1.0,
+        "tpr_at_fpr10": 1.0
+      }
+    },
+    "100": {
+      "context": {
+        "auroc": 0.9835999999999999,
+        "balanced_accuracy": 0.9664999999999999,
+        "tpr_at_fpr05": 0.96,
+        "tpr_at_fpr10": 0.96
+      },
+      "target": {
+        "auroc": 0.9993,
+        "balanced_accuracy": 0.987,
+        "tpr_at_fpr05": 1.0,
+        "tpr_at_fpr10": 1.0
+      },
+      "predictor": {
+        "auroc": 0.99616,
+        "balanced_accuracy": 0.9245,
+        "tpr_at_fpr05": 0.98,
+        "tpr_at_fpr10": 1.0
+      },
+      "joint": {
+        "auroc": 0.99886,
+        "balanced_accuracy": 0.966,
+        "tpr_at_fpr05": 1.0,
+        "tpr_at_fpr10": 1.0
+      }
+    }
+  },
+  "parameter_scope": "context encoder, predictor, target encoder, four binary heads",
+  "optimization_wall_seconds": 935.9200783418491,
+  "end_to_end_seconds": 978.2691724393517,
+  "peak_allocated_MiB": 26207.1474609375,
+  "scope": "Balanced supervised weight-recovery attack on probe labels, tested on frozen stratified holdout subset. This measures target-class recoverability, not membership inference. Compare against source and budgeted from-scratch controls to distinguish learning from previously retained information."
+}

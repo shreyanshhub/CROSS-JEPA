@@ -1,0 +1,91 @@
+{
+  "ce": 0.19,
+  "checkpoint": "results/v2/sun397-search4-s0/whole-jepa.pth.tar",
+  "checkpoint_every": 0,
+  "checkpoint_sha256": "b32803f55de5ad3561b7b01d9c85332a61bd4c643384898361cf9825c59b2350",
+  "component_changes": {
+    "encoder": {
+      "changed_parameters": 630429872,
+      "relative_weight_norm": 0.0012702788362461204
+    },
+    "predictor": {
+      "changed_parameters": 22279206,
+      "relative_weight_norm": 0.0006991780381456793
+    },
+    "target_encoder": {
+      "changed_parameters": 630423117,
+      "relative_weight_norm": 0.0014313323726968725
+    }
+  },
+  "components": [
+    "encoder",
+    "predictor",
+    "target_encoder"
+  ],
+  "dataset": "sun397",
+  "end_to_end_seconds": 1742.9199932496995,
+  "exclude_classes": "0",
+  "excluded_retain_classes": [
+    0
+  ],
+  "forget_classes": [
+    0
+  ],
+  "hard_attacks": false,
+  "initial_checkpoint": "original",
+  "last_component_gradient_norms": {
+    "encoder": 7.513861179351807,
+    "predictor": 9.433067321777344,
+    "target_encoder": 4.625694274902344
+  },
+  "lr": 3.25e-06,
+  "margin": 0.02,
+  "match": 0.12,
+  "microbatch": 2,
+  "name": "sun397-search4-s0",
+  "novelty": "unverified",
+  "num_forget": 368,
+  "num_retain": 43596,
+  "optimization_runtime_seconds": 1687.277266824618,
+  "optimizer": "AdamW foreach=False; fp32 trainable weights and states",
+  "output": "results/v2/sun397-search4-s0",
+  "peak_vram_mb": 27993.51025390625,
+  "query_forget": 12,
+  "query_retain": 40,
+  "rank_weight": 1.6,
+  "recover": 0.04,
+  "reference": "Frozen source triplet used only during training; bf16 linear/conv storage with fp32 normalization/positions matches bf16-autocast reference",
+  "released_components": "Edited context encoder, edited latent predictor, independently edited target encoder; no original teacher/encoder in release",
+  "resume_from": null,
+  "retain_logit_weight": 0.3,
+  "retain_weight": 10.0,
+  "scientific_scope": "Transfer concept erasure from official ImageNet-pretrained I-JEPA; no target-dataset encoder training-data deletion claim",
+  "seed": 0,
+  "smoke": false,
+  "source_checkpoint_sha256": "0382013c481743e9ccea89f970bc6c6aa126aa19a62127500d6e672a641aae22",
+  "source_classifier_access": "Common pre-deletion classifiers, fitted only on source-probe data, available to all methods",
+  "source_commit": "778f79fef09df1fb8d97e34ca03af43f2367436b",
+  "source_heads": null,
+  "source_provenance": {
+    "archive_sha256": "0f2294da0a3cea5c9443a7d7dfd6ecb7cc29b1a83dec47988851574b167f8c09",
+    "git_status_available": false,
+    "meaning": "Archive and file hashes identify the exact implementation; git SHA alone may precede uncommitted development edits.",
+    "python": "3.11.13",
+    "source_tree_sha256": "8a37dd540cb43d874a825ac3c5e3724368c3ea321cbeb46b6bae94604075f1ae",
+    "versions": {
+      "numpy": "2.3.2",
+      "scikit-learn": "1.9.1",
+      "scipy": "1.17.1",
+      "torch": "2.8.0+cu126",
+      "torchvision": "0.23.0+cu126"
+    }
+  },
+  "stage_initialization": "artifacts/checkpoints/pristine/IN1K-vit.h.14-300e.pth.tar",
+  "stage_initialization_sha256": "0382013c481743e9ccea89f970bc6c6aa126aa19a62127500d6e672a641aae22",
+  "status": "complete_optimization_whole_system_accuracy_required",
+  "steps": 140,
+  "support_forget": 12,
+  "support_retain": 40,
+  "target_blocks": null,
+  "wide_attacks": false
+}

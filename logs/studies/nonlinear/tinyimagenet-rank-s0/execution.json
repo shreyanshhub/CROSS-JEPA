@@ -1,0 +1,25 @@
+{
+  "command": [
+    "bash",
+    "gpu.sh",
+    "1",
+    "attack_jepa.evaluate",
+    "--dataset",
+    "tinyimagenet",
+    "--seed",
+    "0",
+    "--method",
+    "SCORE_JEPA_v2_rank",
+    "--probe",
+    "results/studies/unseen/tinyimagenet-rank-s0/cache-probe",
+    "--holdout",
+    "results/studies/unseen/tinyimagenet-rank-s0/cache-holdout",
+    "--receipt",
+    "results/studies/unseen/tinyimagenet-rank-s0/report.json",
+    "--output",
+    "results/studies/nonlinear/tinyimagenet-rank-s0"
+  ],
+  "elapsed": 5.518360614776611,
+  "gpu": 1,
+  "start": 1797738464.6317413
+}

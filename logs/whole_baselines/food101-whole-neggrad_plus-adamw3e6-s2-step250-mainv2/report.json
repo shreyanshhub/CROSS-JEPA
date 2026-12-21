@@ -1,0 +1,68 @@
+{
+  "adaptation": "Published objective averaged over context, target and pooled predictor classifiers. All learned native JEPA components and auxiliary heads optimized; direct target gradients. Common pre-deletion heads, masks and calibration data. This is a whole-JEPA objective port, not an author benchmark reproduction.",
+  "alpha": 0.5,
+  "checkpoint": "results/whole_baselines/food101-whole-neggrad_plus-adamw3e6-s2-step250-mainv2/whole-jepa.pth.tar",
+  "checkpoint_every": 100,
+  "checkpoint_sha256": "28b64e94552092adf6e78afc53e61ad4b5233d7b5c3198db059f28dd5fa9acaa",
+  "component_changes": {
+    "encoder": {
+      "changed_parameters": 630310512,
+      "relative_weight_norm": 0.0025398017874640115
+    },
+    "predictor": {
+      "changed_parameters": 22279349,
+      "relative_weight_norm": 0.00239262834707163
+    },
+    "target_encoder": {
+      "changed_parameters": 630096508,
+      "relative_weight_norm": 0.002560603167835284
+    }
+  },
+  "components": [
+    "encoder",
+    "predictor",
+    "target_encoder"
+  ],
+  "dataset": "food101",
+  "distill_weight": 5.0,
+  "end_to_end_seconds": 4597.299294610973,
+  "forget_batch": 16,
+  "lr": 3e-06,
+  "method": "neggrad_plus",
+  "microbatch": 2,
+  "model": "complete-official-ijepa-vit-huge14",
+  "name": "food101-whole-neggrad_plus-adamw3e6-s2-step250-mainv2",
+  "num_forget": 650,
+  "num_retain": 65000,
+  "optimizer": "adamw",
+  "peak_vram_mb": 29014.30126953125,
+  "resume_from": null,
+  "retain_batch": 128,
+  "runtime_seconds": 4542.901384855621,
+  "salun": null,
+  "scar": null,
+  "seed": 2,
+  "smoke": false,
+  "source_checkpoint_sha256": "0382013c481743e9ccea89f970bc6c6aa126aa19a62127500d6e672a641aae22",
+  "source_commit": "71a72a58d9d5116a57adad7e3a0c273b3bb70f50",
+  "source_provenance": {
+    "archive_sha256": "1ed7ec1c5d511bd15766ee65e7018012d26c36b3c34922a137b30b8bd1ed8ffb",
+    "git_status_available": false,
+    "meaning": "Archive and file hashes identify the exact implementation; git SHA alone may precede uncommitted development edits.",
+    "python": "3.11.13",
+    "source_tree_sha256": "0a5fe98d6536045116546bf7b780f7e047c4d874090bab2dc8e149ba8f7d7863",
+    "versions": {
+      "numpy": "2.3.2",
+      "scikit-learn": "1.9.1",
+      "scipy": "1.17.1",
+      "torch": "2.8.0+cu126",
+      "torchvision": "0.23.0+cu126"
+    }
+  },
+  "status": "optimization_complete_whole_system_accuracy_required",
+  "steps": 250,
+  "target_blocks": null,
+  "unchanged_components": [],
+  "upstream": null,
+  "weight_decay": 0.001
+}

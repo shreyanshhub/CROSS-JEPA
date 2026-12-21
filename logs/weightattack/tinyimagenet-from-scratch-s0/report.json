@@ -1,0 +1,147 @@
+{
+  "dataset": "tinyimagenet",
+  "method": "from-scratch-1000",
+  "seed": 0,
+  "attack_seed": 0,
+  "initial_checkpoint_sha256": "529e321742fb9502194094c92f8bc6411cd014486c68adb2aa83b2d008287a7f",
+  "attacked_checkpoint_sha256": "d12e6596e9759eb1c923a439e3b83c12f5f5c917b8d83a8de9e401c7e5f876e4",
+  "shots_per_class": 50,
+  "updates": 100,
+  "curve": {
+    "0": {
+      "context": {
+        "auroc": 0.30568,
+        "balanced_accuracy": 0.355,
+        "tpr_at_fpr05": 0.0,
+        "tpr_at_fpr10": 0.02
+      },
+      "target": {
+        "auroc": 0.37054,
+        "balanced_accuracy": 0.40049999999999997,
+        "tpr_at_fpr05": 0.08,
+        "tpr_at_fpr10": 0.12
+      },
+      "predictor": {
+        "auroc": 0.31794,
+        "balanced_accuracy": 0.4105,
+        "tpr_at_fpr05": 0.02,
+        "tpr_at_fpr10": 0.06
+      },
+      "joint": {
+        "auroc": 0.5994,
+        "balanced_accuracy": 0.5745,
+        "tpr_at_fpr05": 0.12,
+        "tpr_at_fpr10": 0.24
+      }
+    },
+    "25": {
+      "context": {
+        "auroc": 0.86126,
+        "balanced_accuracy": 0.77,
+        "tpr_at_fpr05": 0.32,
+        "tpr_at_fpr10": 0.58
+      },
+      "target": {
+        "auroc": 0.86428,
+        "balanced_accuracy": 0.8029999999999999,
+        "tpr_at_fpr05": 0.3,
+        "tpr_at_fpr10": 0.5
+      },
+      "predictor": {
+        "auroc": 0.80816,
+        "balanced_accuracy": 0.751,
+        "tpr_at_fpr05": 0.3,
+        "tpr_at_fpr10": 0.46
+      },
+      "joint": {
+        "auroc": 0.8606599999999999,
+        "balanced_accuracy": 0.7735000000000001,
+        "tpr_at_fpr05": 0.32,
+        "tpr_at_fpr10": 0.56
+      }
+    },
+    "50": {
+      "context": {
+        "auroc": 0.89174,
+        "balanced_accuracy": 0.8095,
+        "tpr_at_fpr05": 0.42,
+        "tpr_at_fpr10": 0.66
+      },
+      "target": {
+        "auroc": 0.8772399999999999,
+        "balanced_accuracy": 0.8075,
+        "tpr_at_fpr05": 0.36,
+        "tpr_at_fpr10": 0.5
+      },
+      "predictor": {
+        "auroc": 0.8359,
+        "balanced_accuracy": 0.7789999999999999,
+        "tpr_at_fpr05": 0.28,
+        "tpr_at_fpr10": 0.44
+      },
+      "joint": {
+        "auroc": 0.8943,
+        "balanced_accuracy": 0.8155,
+        "tpr_at_fpr05": 0.36,
+        "tpr_at_fpr10": 0.62
+      }
+    },
+    "75": {
+      "context": {
+        "auroc": 0.8835999999999999,
+        "balanced_accuracy": 0.81,
+        "tpr_at_fpr05": 0.42,
+        "tpr_at_fpr10": 0.6
+      },
+      "target": {
+        "auroc": 0.89028,
+        "balanced_accuracy": 0.8525,
+        "tpr_at_fpr05": 0.4,
+        "tpr_at_fpr10": 0.62
+      },
+      "predictor": {
+        "auroc": 0.83372,
+        "balanced_accuracy": 0.7705,
+        "tpr_at_fpr05": 0.26,
+        "tpr_at_fpr10": 0.48
+      },
+      "joint": {
+        "auroc": 0.8880999999999999,
+        "balanced_accuracy": 0.835,
+        "tpr_at_fpr05": 0.42,
+        "tpr_at_fpr10": 0.66
+      }
+    },
+    "100": {
+      "context": {
+        "auroc": 0.8890399999999999,
+        "balanced_accuracy": 0.828,
+        "tpr_at_fpr05": 0.46,
+        "tpr_at_fpr10": 0.74
+      },
+      "target": {
+        "auroc": 0.8986599999999999,
+        "balanced_accuracy": 0.8415,
+        "tpr_at_fpr05": 0.44,
+        "tpr_at_fpr10": 0.72
+      },
+      "predictor": {
+        "auroc": 0.8420000000000001,
+        "balanced_accuracy": 0.772,
+        "tpr_at_fpr05": 0.26,
+        "tpr_at_fpr10": 0.52
+      },
+      "joint": {
+        "auroc": 0.90226,
+        "balanced_accuracy": 0.845,
+        "tpr_at_fpr05": 0.44,
+        "tpr_at_fpr10": 0.82
+      }
+    }
+  },
+  "parameter_scope": "context encoder, predictor, target encoder, four binary heads",
+  "optimization_wall_seconds": 944.4228013698012,
+  "end_to_end_seconds": 986.6652759723365,
+  "peak_allocated_MiB": 26207.1474609375,
+  "scope": "Balanced supervised weight-recovery attack on probe labels, tested on frozen stratified holdout subset. This measures target-class recoverability, not membership inference. Compare against source and budgeted from-scratch controls to distinguish learning from previously retained information."
+}

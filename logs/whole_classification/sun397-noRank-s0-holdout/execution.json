@@ -1,0 +1,23 @@
+{
+  "command": [
+    "bash",
+    "gpu.sh",
+    "1",
+    "cpt_jepa.whole_classification",
+    "--dataset",
+    "sun397",
+    "--seed",
+    "0",
+    "--method",
+    "SCORE_JEPA_v2_rank",
+    "--name",
+    "sun397-noRank-s0-holdout",
+    "--partition",
+    "holdout",
+    "--checkpoint",
+    "results/v2/sun397-noRank-s0/whole-jepa.pth.tar"
+  ],
+  "elapsed": 513.4499304294586,
+  "gpu": 1,
+  "start": 1797817009.9144
+}

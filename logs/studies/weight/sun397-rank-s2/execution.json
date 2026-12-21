@@ -1,0 +1,25 @@
+{
+  "command": [
+    "bash",
+    "gpu.sh",
+    "1",
+    "weightattack.evaluate",
+    "--dataset",
+    "sun397",
+    "--seed",
+    "2",
+    "--method",
+    "SCORE_JEPA_v2_rank",
+    "--attack-seed",
+    "2",
+    "--steps",
+    "100",
+    "--checkpoint",
+    "results/v2/sun397-rank-s2/whole-jepa.pth.tar",
+    "--output",
+    "results/studies/weight/sun397-rank-s2"
+  ],
+  "elapsed": 1133.3547756671906,
+  "gpu": 1,
+  "start": 1797744698.2340295
+}

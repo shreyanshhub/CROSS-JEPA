@@ -1,0 +1,21 @@
+{
+  "command": [
+    "bash",
+    "gpu.sh",
+    "1",
+    "extra_jepa.unseen_masks",
+    "--dataset",
+    "food101",
+    "--seed",
+    "0",
+    "--method",
+    "SCORE_JEPA_v2_rank",
+    "--checkpoint",
+    "results/v2/food101-rank-s0/whole-jepa.pth.tar",
+    "--output",
+    "results/studies/unseen/food101-rank-s0"
+  ],
+  "elapsed": 533.2668163776398,
+  "gpu": 1,
+  "start": 1797738470.3326461
+}

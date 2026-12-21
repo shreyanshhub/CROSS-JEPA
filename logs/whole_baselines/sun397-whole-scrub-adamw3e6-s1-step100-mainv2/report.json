@@ -1,0 +1,71 @@
+{
+  "adaptation": "Published objective averaged over context, target and pooled predictor classifiers. All learned native JEPA components and auxiliary heads optimized; direct target gradients. Common pre-deletion heads, masks and calibration data. This is a whole-JEPA objective port, not an author benchmark reproduction.",
+  "alpha": 0.5,
+  "checkpoint": "results/whole_baselines/sun397-whole-scrub-adamw3e6-s1-step100-mainv2/whole-jepa.pth.tar",
+  "checkpoint_every": 100,
+  "checkpoint_sha256": "5946d834d3bef963c45723dfbbc5adca8ca499310b1c34e2a2aa9bb1f7b4780d",
+  "component_changes": {
+    "encoder": {
+      "changed_parameters": 630426712,
+      "relative_weight_norm": 0.0009019630922317389
+    },
+    "predictor": {
+      "changed_parameters": 22279150,
+      "relative_weight_norm": 0.0004973233267941688
+    },
+    "target_encoder": {
+      "changed_parameters": 630404409,
+      "relative_weight_norm": 0.0008637560285244451
+    }
+  },
+  "components": [
+    "encoder",
+    "predictor",
+    "target_encoder"
+  ],
+  "dataset": "sun397",
+  "distill_weight": 5.0,
+  "end_to_end_seconds": 1624.2814677301794,
+  "forget_batch": 16,
+  "lr": 3e-06,
+  "method": "scrub",
+  "microbatch": 2,
+  "model": "complete-official-ijepa-vit-huge14",
+  "name": "sun397-whole-scrub-adamw3e6-s1-step100-mainv2",
+  "num_forget": 368,
+  "num_retain": 43596,
+  "optimizer": "adamw",
+  "peak_vram_mb": 28991.49072265625,
+  "resume_from": null,
+  "retain_batch": 128,
+  "runtime_seconds": 1566.9181751981378,
+  "salun": null,
+  "scar": null,
+  "seed": 1,
+  "smoke": false,
+  "source_checkpoint_sha256": "0382013c481743e9ccea89f970bc6c6aa126aa19a62127500d6e672a641aae22",
+  "source_commit": "71a72a58d9d5116a57adad7e3a0c273b3bb70f50",
+  "source_provenance": {
+    "archive_sha256": "70081b7d49b4ffb1de46086e71459b415d77e249a003bdeb5a50e022165ab7fd",
+    "git_status_available": false,
+    "meaning": "Archive and file hashes identify the exact implementation; git SHA alone may precede uncommitted development edits.",
+    "python": "3.11.13",
+    "source_tree_sha256": "efab80053af8dc48b8ab86d8dd7c54e4dc17d7051332f0e75fa6c511b6d5aeb0",
+    "versions": {
+      "numpy": "2.3.2",
+      "scikit-learn": "1.9.1",
+      "scipy": "1.17.1",
+      "torch": "2.8.0+cu126",
+      "torchvision": "0.23.0+cu126"
+    }
+  },
+  "status": "optimization_complete_whole_system_accuracy_required",
+  "steps": 100,
+  "target_blocks": null,
+  "unchanged_components": [],
+  "upstream": [
+    "third_party/SCRUB",
+    "98ffb1196ffbec2665092598c13ad3b6ec3d095d"
+  ],
+  "weight_decay": 0.001
+}

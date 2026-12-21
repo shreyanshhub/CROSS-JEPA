@@ -1,0 +1,147 @@
+{
+  "dataset": "sun397",
+  "method": "from-scratch-1000",
+  "seed": 2,
+  "attack_seed": 2,
+  "initial_checkpoint_sha256": "f4ef1d30e850456a78543a5e953a6794a330da387c233bad46c50dae872cafb3",
+  "attacked_checkpoint_sha256": "3476965951f2b49abc31604b3e10d62d795d4b4472c41d6813eb2f9532b25c39",
+  "shots_per_class": 50,
+  "updates": 100,
+  "curve": {
+    "0": {
+      "context": {
+        "auroc": 0.3641358695652174,
+        "balanced_accuracy": 0.43634782608695655,
+        "tpr_at_fpr05": 0.010869565217391304,
+        "tpr_at_fpr10": 0.03260869565217391
+      },
+      "target": {
+        "auroc": 0.5597527173913044,
+        "balanced_accuracy": 0.4875,
+        "tpr_at_fpr05": 0.02717391304347826,
+        "tpr_at_fpr10": 0.08152173913043478
+      },
+      "predictor": {
+        "auroc": 0.35089673913043473,
+        "balanced_accuracy": 0.44784782608695656,
+        "tpr_at_fpr05": 0.0,
+        "tpr_at_fpr10": 0.010869565217391304
+      },
+      "joint": {
+        "auroc": 0.6407282608695652,
+        "balanced_accuracy": 0.6182391304347826,
+        "tpr_at_fpr05": 0.08695652173913043,
+        "tpr_at_fpr10": 0.17391304347826086
+      }
+    },
+    "25": {
+      "context": {
+        "auroc": 0.7653804347826086,
+        "balanced_accuracy": 0.724304347826087,
+        "tpr_at_fpr05": 0.17391304347826086,
+        "tpr_at_fpr10": 0.30434782608695654
+      },
+      "target": {
+        "auroc": 0.7685652173913045,
+        "balanced_accuracy": 0.7239565217391304,
+        "tpr_at_fpr05": 0.17391304347826086,
+        "tpr_at_fpr10": 0.29347826086956524
+      },
+      "predictor": {
+        "auroc": 0.7851032608695652,
+        "balanced_accuracy": 0.729195652173913,
+        "tpr_at_fpr05": 0.15217391304347827,
+        "tpr_at_fpr10": 0.3423913043478261
+      },
+      "joint": {
+        "auroc": 0.779445652173913,
+        "balanced_accuracy": 0.7243913043478261,
+        "tpr_at_fpr05": 0.21739130434782608,
+        "tpr_at_fpr10": 0.34782608695652173
+      }
+    },
+    "50": {
+      "context": {
+        "auroc": 0.775016304347826,
+        "balanced_accuracy": 0.7168478260869565,
+        "tpr_at_fpr05": 0.1956521739130435,
+        "tpr_at_fpr10": 0.28804347826086957
+      },
+      "target": {
+        "auroc": 0.7790326086956522,
+        "balanced_accuracy": 0.7115434782608696,
+        "tpr_at_fpr05": 0.1956521739130435,
+        "tpr_at_fpr10": 0.34782608695652173
+      },
+      "predictor": {
+        "auroc": 0.780858695652174,
+        "balanced_accuracy": 0.7228695652173913,
+        "tpr_at_fpr05": 0.18478260869565216,
+        "tpr_at_fpr10": 0.32608695652173914
+      },
+      "joint": {
+        "auroc": 0.7809945652173912,
+        "balanced_accuracy": 0.7109130434782609,
+        "tpr_at_fpr05": 0.21195652173913043,
+        "tpr_at_fpr10": 0.358695652173913
+      }
+    },
+    "75": {
+      "context": {
+        "auroc": 0.7733695652173913,
+        "balanced_accuracy": 0.7258478260869565,
+        "tpr_at_fpr05": 0.16847826086956522,
+        "tpr_at_fpr10": 0.32065217391304346
+      },
+      "target": {
+        "auroc": 0.7845597826086956,
+        "balanced_accuracy": 0.7168260869565217,
+        "tpr_at_fpr05": 0.20652173913043478,
+        "tpr_at_fpr10": 0.3532608695652174
+      },
+      "predictor": {
+        "auroc": 0.7895597826086956,
+        "balanced_accuracy": 0.7219130434782608,
+        "tpr_at_fpr05": 0.1956521739130435,
+        "tpr_at_fpr10": 0.33695652173913043
+      },
+      "joint": {
+        "auroc": 0.7869456521739131,
+        "balanced_accuracy": 0.7236304347826087,
+        "tpr_at_fpr05": 0.18478260869565216,
+        "tpr_at_fpr10": 0.41304347826086957
+      }
+    },
+    "100": {
+      "context": {
+        "auroc": 0.7608315217391305,
+        "balanced_accuracy": 0.6883478260869565,
+        "tpr_at_fpr05": 0.14673913043478262,
+        "tpr_at_fpr10": 0.2826086956521739
+      },
+      "target": {
+        "auroc": 0.8018478260869565,
+        "balanced_accuracy": 0.7304782608695652,
+        "tpr_at_fpr05": 0.25,
+        "tpr_at_fpr10": 0.375
+      },
+      "predictor": {
+        "auroc": 0.7970978260869566,
+        "balanced_accuracy": 0.7357173913043478,
+        "tpr_at_fpr05": 0.1793478260869565,
+        "tpr_at_fpr10": 0.34782608695652173
+      },
+      "joint": {
+        "auroc": 0.8014076086956522,
+        "balanced_accuracy": 0.7309565217391305,
+        "tpr_at_fpr05": 0.22282608695652173,
+        "tpr_at_fpr10": 0.3804347826086957
+      }
+    }
+  },
+  "parameter_scope": "context encoder, predictor, target encoder, four binary heads",
+  "optimization_wall_seconds": 1085.9081969046965,
+  "end_to_end_seconds": 1148.2535411929712,
+  "peak_allocated_MiB": 26229.95703125,
+  "scope": "Balanced supervised weight-recovery attack on probe labels, tested on frozen stratified holdout subset. This measures target-class recoverability, not membership inference. Compare against source and budgeted from-scratch controls to distinguish learning from previously retained information."
+}

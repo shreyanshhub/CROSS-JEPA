@@ -1,0 +1,30 @@
+{
+  "index": 7,
+  "seed": 2,
+  "dataset": "sun397",
+  "metrics": {
+    "fresh_FA": 37.68115942028986,
+    "fresh_RA": 63.465969238433274,
+    "fresh_ERB": 62.6657232897339,
+    "deployed_FA": 0.0,
+    "deployed_RA": 63.06899557880317,
+    "deployed_ERB": 77.2668011614879,
+    "before_FA": 49.81884057971014,
+    "before_RA": 62.34665919422131,
+    "before_ERB": 55.335111748078326
+  },
+  "worst_ra_change": 0.2662058658696065,
+  "settings": {
+    "lr": 8e-06,
+    "steps": 160,
+    "rank": 2.0,
+    "ce": 0.32,
+    "margin": 0.015,
+    "kl": 0.05,
+    "match": 0.12,
+    "recover": 0.04,
+    "count": 12,
+    "retain": 48
+  },
+  "wall_seconds": 2309.0988640785217
+}

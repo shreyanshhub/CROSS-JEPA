@@ -1,0 +1,21 @@
+{
+  "command": [
+    "bash",
+    "gpu.sh",
+    "1",
+    "extra_jepa.unseen_masks",
+    "--dataset",
+    "sun397",
+    "--seed",
+    "1",
+    "--method",
+    "SCORE_JEPA_v2_rank",
+    "--checkpoint",
+    "results/v2/sun397-rank-s1/whole-jepa.pth.tar",
+    "--output",
+    "results/studies/unseen/sun397-rank-s1"
+  ],
+  "elapsed": 1251.746549129486,
+  "gpu": 1,
+  "start": 1797739011.4419198
+}

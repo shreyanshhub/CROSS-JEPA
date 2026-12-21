@@ -1,0 +1,30 @@
+{
+  "index": 8,
+  "seed": 0,
+  "dataset": "tinyimagenet",
+  "metrics": {
+    "fresh_FA": 39.333333333333336,
+    "fresh_RA": 68.9715242881072,
+    "fresh_ERB": 64.24680094491585,
+    "deployed_FA": 0.6666666666666667,
+    "deployed_RA": 68.95142378559463,
+    "deployed_ERB": 81.09161419614736,
+    "before_FA": 81.33333333333333,
+    "before_RA": 68.40871021775544,
+    "before_ERB": 28.201302717516725
+  },
+  "worst_ra_change": 0.150753768844214,
+  "settings": {
+    "lr": 1.2187500000000001e-05,
+    "steps": 200,
+    "rank": 1.3,
+    "ce": 0.04,
+    "margin": 0.008,
+    "kl": 0.3,
+    "match": 0.12,
+    "recover": 0.04,
+    "count": 12,
+    "retain": 40
+  },
+  "wall_seconds": 2290.8808703422546
+}

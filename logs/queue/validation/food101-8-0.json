@@ -1,0 +1,30 @@
+{
+  "index": 8,
+  "seed": 0,
+  "dataset": "food101",
+  "metrics": {
+    "fresh_FA": 22.666666666666668,
+    "fresh_RA": 54.400000000000006,
+    "fresh_ERB": 63.070015827565115,
+    "deployed_FA": 0.0,
+    "deployed_RA": 55.413333333333334,
+    "deployed_ERB": 71.16797515583502,
+    "before_FA": 66.66666666666666,
+    "before_RA": 51.12,
+    "before_ERB": 38.912838732141466
+  },
+  "worst_ra_change": 2.880000000000005,
+  "settings": {
+    "lr": 7.500000000000001e-06,
+    "steps": 200,
+    "rank": 2.6,
+    "ce": 0.28,
+    "margin": 0.008,
+    "kl": 0.08,
+    "match": 0.12,
+    "recover": 0.04,
+    "count": 12,
+    "retain": 24
+  },
+  "wall_seconds": 1589.917319536209
+}

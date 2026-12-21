@@ -1,0 +1,27 @@
+{
+  "command": [
+    "bash",
+    "gpu.sh",
+    "1",
+    "multiforget.evaluate",
+    "--dataset",
+    "tinyimagenet",
+    "--seed",
+    "1",
+    "--method",
+    "SCORE_JEPA_v2_rank",
+    "--stage",
+    "2",
+    "--forget-classes",
+    "0,1",
+    "--checkpoint",
+    "results/studies/sequential/tinyimagenet-sequential-s1-stage2/whole-jepa.pth.tar",
+    "--partition",
+    "holdout",
+    "--output",
+    "results/studies/sequential/tinyimagenet-sequential-s1-stage2/holdout"
+  ],
+  "elapsed": 167.78060269355774,
+  "gpu": 1,
+  "start": 1797785876.8097386
+}

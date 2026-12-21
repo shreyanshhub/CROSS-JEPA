@@ -1,0 +1,25 @@
+{
+  "command": [
+    "bash",
+    "gpu.sh",
+    "1",
+    "attack_jepa.evaluate",
+    "--dataset",
+    "food101",
+    "--seed",
+    "0",
+    "--method",
+    "SCORE_JEPA_v2_rank",
+    "--probe",
+    "results/studies/unseen/food101-rank-s0/cache-probe",
+    "--holdout",
+    "results/studies/unseen/food101-rank-s0/cache-holdout",
+    "--receipt",
+    "results/studies/unseen/food101-rank-s0/report.json",
+    "--output",
+    "results/studies/nonlinear/food101-rank-s0"
+  ],
+  "elapsed": 7.6167988777160645,
+  "gpu": 1,
+  "start": 1797739003.626294
+}

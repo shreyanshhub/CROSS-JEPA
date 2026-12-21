@@ -1,0 +1,27 @@
+{
+  "command": [
+    "bash",
+    "gpu.sh",
+    "0",
+    "altsource.evaluate",
+    "--dataset",
+    "tinyimagenet",
+    "--seed",
+    "0",
+    "--method",
+    "SCORE_JEPA_v2_rank",
+    "--checkpoint",
+    "results/studies/alternate/tinyimagenet-alt-s0/whole-jepa.pth.tar",
+    "--source-checkpoint",
+    "/alt/checkpoints/IN22K-vit.h.14-900e.pth.tar",
+    "--source-dir",
+    "/alt/results/source-tinyimagenet",
+    "--output",
+    "results/studies/alternate/tinyimagenet-alt-s0",
+    "--partition",
+    "validation"
+  ],
+  "elapsed": 354.20630717277527,
+  "gpu": 0,
+  "start": 1797757335.8258915
+}

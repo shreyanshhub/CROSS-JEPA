@@ -1,0 +1,23 @@
+{
+  "command": [
+    "bash",
+    "gpu.sh",
+    "1",
+    "cpt_jepa.whole_classification",
+    "--dataset",
+    "food101",
+    "--seed",
+    "0",
+    "--method",
+    "SCORE_JEPA_v2_rank",
+    "--name",
+    "food101-noRank-s0-holdout",
+    "--partition",
+    "holdout",
+    "--checkpoint",
+    "results/v2/food101-noRank-s0/whole-jepa.pth.tar"
+  ],
+  "elapsed": 411.2992720603943,
+  "gpu": 1,
+  "start": 1797819807.7968621
+}

@@ -1,0 +1,98 @@
+{
+  "ce": 0.32,
+  "checkpoint": "results/studies/sequential/tinyimagenet-sequential-s1-stage8/whole-jepa.pth.tar",
+  "checkpoint_every": 0,
+  "checkpoint_sha256": "f6f03dc284d4aa81d8e9744620a998e0ab0b0c3241d9f943b25ad397e94dcec7",
+  "component_changes": {
+    "encoder": {
+      "changed_parameters": 630433198,
+      "relative_weight_norm": 0.004128211589856565
+    },
+    "predictor": {
+      "changed_parameters": 22279348,
+      "relative_weight_norm": 0.0020060568539555963
+    },
+    "target_encoder": {
+      "changed_parameters": 630433025,
+      "relative_weight_norm": 0.00402219516022563
+    }
+  },
+  "components": [
+    "encoder",
+    "predictor",
+    "target_encoder"
+  ],
+  "dataset": "tinyimagenet",
+  "end_to_end_seconds": 1317.7380763711408,
+  "exclude_classes": "0,1,2,3,4,5,6,7",
+  "excluded_retain_classes": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "forget_classes": [
+    7
+  ],
+  "hard_attacks": false,
+  "initial_checkpoint": "results/studies/sequential/tinyimagenet-sequential-s1-stage7/whole-jepa.pth.tar",
+  "last_component_gradient_norms": {
+    "encoder": 7.531350135803223,
+    "predictor": 6.495565414428711,
+    "target_encoder": 2.693018913269043
+  },
+  "lr": 1.6250000000000002e-05,
+  "margin": 0.015,
+  "match": 0.12,
+  "microbatch": 2,
+  "name": "tinyimagenet-sequential-s1-stage8",
+  "novelty": "unverified",
+  "num_forget": 400,
+  "num_retain": 76800,
+  "optimization_runtime_seconds": 1267.3086494971067,
+  "optimizer": "AdamW foreach=False; fp32 trainable weights and states",
+  "output": "results/studies/sequential/tinyimagenet-sequential-s1-stage8",
+  "peak_vram_mb": 28004.8095703125,
+  "query_forget": 12,
+  "query_retain": 48,
+  "rank_weight": 2.0,
+  "recover": 0.04,
+  "reference": "Frozen source triplet used only during training; bf16 linear/conv storage with fp32 normalization/positions matches bf16-autocast reference",
+  "released_components": "Edited context encoder, edited latent predictor, independently edited target encoder; no original teacher/encoder in release",
+  "resume_from": null,
+  "retain_logit_weight": 0.05,
+  "retain_weight": 10.0,
+  "scientific_scope": "Transfer concept erasure from official ImageNet-pretrained I-JEPA; no target-dataset encoder training-data deletion claim",
+  "seed": 1,
+  "smoke": false,
+  "source_checkpoint_sha256": "0d33151c27ed3f0a2b2a36b25f134a1bedcccfd8592aee604a15e86d53be9aa2",
+  "source_classifier_access": "Common pre-deletion classifiers, fitted only on source-probe data, available to all methods",
+  "source_commit": "778f79fef09df1fb8d97e34ca03af43f2367436b",
+  "source_heads": null,
+  "source_provenance": {
+    "archive_sha256": "b6f5e5c091dc8893f00ae20d8242863438f288bd6d388b073b5611b0697307d2",
+    "git_status_available": false,
+    "meaning": "Archive and file hashes identify the exact implementation; git SHA alone may precede uncommitted development edits.",
+    "python": "3.11.13",
+    "source_tree_sha256": "e558d79b896792af20406b95a4e0628d320d429b35a82b15e4aeab72c1d3fbb9",
+    "versions": {
+      "numpy": "2.3.2",
+      "scikit-learn": "1.9.1",
+      "scipy": "1.17.1",
+      "torch": "2.8.0+cu126",
+      "torchvision": "0.23.0+cu126"
+    }
+  },
+  "stage_initialization": "results/studies/sequential/tinyimagenet-sequential-s1-stage7/whole-jepa.pth.tar",
+  "stage_initialization_sha256": "0d33151c27ed3f0a2b2a36b25f134a1bedcccfd8592aee604a15e86d53be9aa2",
+  "status": "complete_optimization_whole_system_accuracy_required",
+  "steps": 100,
+  "support_forget": 12,
+  "support_retain": 48,
+  "target_blocks": null,
+  "wide_attacks": false
+}

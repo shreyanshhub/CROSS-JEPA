@@ -1,0 +1,119 @@
+{
+  "sun397": {
+    "index": 7,
+    "settings": {
+      "lr": 8e-06,
+      "steps": 160,
+      "rank": 2.0,
+      "ce": 0.32,
+      "margin": 0.015,
+      "kl": 0.05,
+      "match": 0.12,
+      "recover": 0.04,
+      "count": 12,
+      "retain": 48
+    },
+    "metrics": {
+      "fresh_FA": 38.28502415458937,
+      "fresh_RA": 63.46129896008468,
+      "fresh_ERB": 62.285553976678344,
+      "deployed_FA": 0.06038647342995169,
+      "deployed_RA": 63.279158104489696,
+      "deployed_ERB": 77.40297097133535,
+      "before_FA": 49.81884057971014,
+      "before_RA": 62.34665919422131,
+      "before_ERB": 55.335111748078326
+    },
+    "rank": [
+      false,
+      true,
+      -0.08020554935506169,
+      -2300.977478583654
+    ],
+    "goals": {
+      "fresh_ERB": 58.22825504731275,
+      "deployed_ERB": 78.83797178125181
+    },
+    "meets": false,
+    "minimum_RA_change": 0.2662058658696065,
+    "tag": "rank"
+  },
+  "tinyimagenet": {
+    "index": 7,
+    "settings": {
+      "lr": 1.6250000000000002e-05,
+      "steps": 160,
+      "rank": 2.0,
+      "ce": 0.32,
+      "margin": 0.015,
+      "kl": 0.05,
+      "match": 0.12,
+      "recover": 0.04,
+      "count": 12,
+      "retain": 48
+    },
+    "metrics": {
+      "fresh_FA": 37.333333333333336,
+      "fresh_RA": 71.39921831379118,
+      "fresh_ERB": 66.05096315759516,
+      "deployed_FA": 1.777777777777778,
+      "deployed_RA": 71.93634840871022,
+      "deployed_ERB": 82.75707404589474,
+      "before_FA": 81.33333333333333,
+      "before_RA": 68.40871021775544,
+      "before_ERB": 28.201302717516725
+    },
+    "rank": [
+      false,
+      true,
+      -2.1666152056059222,
+      -2127.0600361824036
+    ],
+    "goals": {
+      "fresh_ERB": 65.25751907951033,
+      "deployed_ERB": 87.51880699864192
+    },
+    "meets": false,
+    "minimum_RA_change": 2.1507537688442158,
+    "tag": "rank"
+  },
+  "food101": {
+    "index": 7,
+    "settings": {
+      "lr": 1e-05,
+      "steps": 160,
+      "rank": 2.0,
+      "ce": 0.32,
+      "margin": 0.015,
+      "kl": 0.05,
+      "match": 0.12,
+      "recover": 0.04,
+      "count": 12,
+      "retain": 48
+    },
+    "metrics": {
+      "fresh_FA": 16.22222222222222,
+      "fresh_RA": 56.059999999999995,
+      "fresh_ERB": 66.72419784991337,
+      "deployed_FA": 0.0,
+      "deployed_RA": 58.013333333333335,
+      "deployed_ERB": 73.27657496655716,
+      "before_FA": 66.66666666666666,
+      "before_RA": 51.12,
+      "before_ERB": 38.912838732141466
+    },
+    "rank": [
+      false,
+      true,
+      -2.01861599631356,
+      -2128.421820084254
+    ],
+    "goals": {
+      "fresh_ERB": 54.295360814262985,
+      "deployed_ERB": 81.36603653251782
+    },
+    "meets": false,
+    "minimum_RA_change": 4.2200000000000015,
+    "tag": "rank"
+  }
+}

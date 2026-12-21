@@ -1,0 +1,71 @@
+{
+  "adaptation": "Published objective averaged over context, target and pooled predictor classifiers. All learned native JEPA components and auxiliary heads optimized; direct target gradients. Common pre-deletion heads, masks and calibration data. This is a whole-JEPA objective port, not an author benchmark reproduction.",
+  "alpha": 0.5,
+  "checkpoint": "results/whole_baselines/sun397-whole-salun-adamw3e5-s2-step250-mainv2/whole-jepa.pth.tar",
+  "checkpoint_every": 100,
+  "checkpoint_sha256": "e63cf62879ecf1e530c8939fc2ea0c66a433d06b340a9832fbeabf4825e735a9",
+  "component_changes": {
+    "encoder": {
+      "changed_parameters": 334975261,
+      "relative_weight_norm": 0.010196237114834864
+    },
+    "predictor": {
+      "changed_parameters": 21604181,
+      "relative_weight_norm": 0.005747628828218695
+    },
+    "target_encoder": {
+      "changed_parameters": 285605967,
+      "relative_weight_norm": 0.009497648521494727
+    }
+  },
+  "components": [
+    "encoder",
+    "predictor",
+    "target_encoder"
+  ],
+  "dataset": "sun397",
+  "distill_weight": 5.0,
+  "end_to_end_seconds": 5215.2523777056485,
+  "forget_batch": 16,
+  "lr": 3e-05,
+  "method": "salun",
+  "microbatch": 2,
+  "model": "complete-official-ijepa-vit-huge14",
+  "name": "sun397-whole-salun-adamw3e5-s2-step250-mainv2",
+  "num_forget": 368,
+  "num_retain": 43596,
+  "optimizer": "adamw",
+  "peak_vram_mb": 30262.9677734375,
+  "resume_from": null,
+  "retain_batch": 128,
+  "runtime_seconds": 5108.781080035958,
+  "salun": "Exact global top-half accumulated absolute forget-gradient mask over all learned components and heads; inactive weights restored from exact fp32 source, including optimizer states; fixed random replacement labels",
+  "scar": null,
+  "seed": 2,
+  "smoke": false,
+  "source_checkpoint_sha256": "0382013c481743e9ccea89f970bc6c6aa126aa19a62127500d6e672a641aae22",
+  "source_commit": "71a72a58d9d5116a57adad7e3a0c273b3bb70f50",
+  "source_provenance": {
+    "archive_sha256": "cf8f56920f5d572d7cbfdaa615c827d34ffdbfcaef079fd68ce0967ed715f6da",
+    "git_status_available": false,
+    "meaning": "Archive and file hashes identify the exact implementation; git SHA alone may precede uncommitted development edits.",
+    "python": "3.11.13",
+    "source_tree_sha256": "efab80053af8dc48b8ab86d8dd7c54e4dc17d7051332f0e75fa6c511b6d5aeb0",
+    "versions": {
+      "numpy": "2.3.2",
+      "scikit-learn": "1.9.1",
+      "scipy": "1.17.1",
+      "torch": "2.8.0+cu126",
+      "torchvision": "0.23.0+cu126"
+    }
+  },
+  "status": "optimization_complete_whole_system_accuracy_required",
+  "steps": 250,
+  "target_blocks": null,
+  "unchanged_components": [],
+  "upstream": [
+    "third_party/SalUn",
+    "a6e89fd17ff737c24c6aa16c9574469a234ffd91"
+  ],
+  "weight_decay": 0.001
+}

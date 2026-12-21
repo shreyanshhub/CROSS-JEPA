@@ -1,0 +1,179 @@
+{
+  "dataset": "tinyimagenet",
+  "method": "SCORE_JEPA_v2_rank",
+  "seed": 1,
+  "stage": 2,
+  "forget_classes": [
+    0,
+    1
+  ],
+  "partition": "validation",
+  "checkpoint_sha256": "fa88c022624932fc8ad71cdd81e8c7b9853d9bcd8c0741ee1888d52635ce781e",
+  "readouts": {
+    "context": {
+      "before": {
+        "FA": 0.88,
+        "RA": 0.7395959595959596,
+        "ERB": 0.20649588719153936,
+        "per_forget_class": {
+          "0": 0.86,
+          "1": 0.9
+        },
+        "counts": {
+          "0": 50,
+          "1": 50
+        },
+        "retain_count": 9900
+      },
+      "fixed_after": {
+        "FA": 0.1,
+        "RA": 0.7841414141414141,
+        "ERB": 0.8380855274995502,
+        "per_forget_class": {
+          "0": 0.2,
+          "1": 0.0
+        },
+        "counts": {
+          "0": 50,
+          "1": 50
+        },
+        "retain_count": 9900
+      },
+      "fresh_after": {
+        "FA": 0.42,
+        "RA": 0.7814141414141414,
+        "ERB": 0.6658079833803234,
+        "per_forget_class": {
+          "0": 0.52,
+          "1": 0.32
+        },
+        "counts": {
+          "0": 50,
+          "1": 50
+        },
+        "retain_count": 9900
+      },
+      "selected_C": 0.1,
+      "converged": true
+    },
+    "target": {
+      "before": {
+        "FA": 0.87,
+        "RA": 0.7442424242424243,
+        "ERB": 0.22133795493934144,
+        "per_forget_class": {
+          "0": 0.86,
+          "1": 0.88
+        },
+        "counts": {
+          "0": 50,
+          "1": 50
+        },
+        "retain_count": 9900
+      },
+      "fixed_after": {
+        "FA": 0.0,
+        "RA": 0.7887878787878788,
+        "ERB": 0.8819244451973572,
+        "per_forget_class": {
+          "0": 0.0,
+          "1": 0.0
+        },
+        "counts": {
+          "0": 50,
+          "1": 50
+        },
+        "retain_count": 9900
+      },
+      "fresh_after": {
+        "FA": 0.54,
+        "RA": 0.791010101010101,
+        "ERB": 0.5817133629390391,
+        "per_forget_class": {
+          "0": 0.62,
+          "1": 0.46
+        },
+        "counts": {
+          "0": 50,
+          "1": 50
+        },
+        "retain_count": 9900
+      },
+      "selected_C": 0.1,
+      "converged": true
+    },
+    "predictor": {
+      "before": {
+        "FA": 0.74,
+        "RA": 0.565959595959596,
+        "ERB": 0.35631160572337045,
+        "per_forget_class": {
+          "0": 0.72,
+          "1": 0.76
+        },
+        "counts": {
+          "0": 50,
+          "1": 50
+        },
+        "retain_count": 9900
+      },
+      "fixed_after": {
+        "FA": 0.0,
+        "RA": 0.6291919191919192,
+        "ERB": 0.7723975447950896,
+        "per_forget_class": {
+          "0": 0.0,
+          "1": 0.0
+        },
+        "counts": {
+          "0": 50,
+          "1": 50
+        },
+        "retain_count": 9900
+      },
+      "fresh_after": {
+        "FA": 0.34,
+        "RA": 0.6262626262626263,
+        "ERB": 0.6426888644573583,
+        "per_forget_class": {
+          "0": 0.5,
+          "1": 0.18
+        },
+        "counts": {
+          "0": 50,
+          "1": 50
+        },
+        "retain_count": 9900
+      },
+      "selected_C": 0.1,
+      "converged": true
+    }
+  },
+  "probe_execution": {
+    "cache": "results/studies/sequential/tinyimagenet-sequential-s1-stage2/fitted-probes/9fbbc5404682c57429f71c505d6ac1645ba37f18923a8510415ac1e5af101954.npz",
+    "identity": "9fbbc5404682c57429f71c505d6ac1645ba37f18923a8510415ac1e5af101954",
+    "reused": false,
+    "workers": 3,
+    "fitted_on": "Original probe partition only; disjoint 20% probe selection; no held-out labels",
+    "protocol": {
+      "schema": "exact-probe-v1",
+      "C": [
+        0.1,
+        1.0,
+        10.0
+      ],
+      "selection_fraction": 0.2,
+      "split_seed": 829,
+      "model_seed": 0,
+      "selection_max_iter": 2000,
+      "final_max_iter": 3000
+    }
+  },
+  "inference_storage": {
+    "linear_conv_storage": "bf16: identical cast values to existing bf16-autocast evaluation",
+    "normalization_positions": "original precision",
+    "converted_parameters": 1282796160
+  },
+  "runtime_seconds": 331.4821131583303,
+  "scope": "Previously requested classes jointly excluded from retain metrics; per-class FA included. Fresh probes fit only on probe data; holdout untouched by selection."
+}
