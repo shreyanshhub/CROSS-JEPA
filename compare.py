@@ -4,7 +4,7 @@ import collections,csv,statistics as st,json,fcntl
 def read(p):return json.loads(P(p).read_text())
 def metrics(report):
  data={}
- for kind,head in [('fresh_after','fresh'),('fixed_after','deployed'),('deployed_after','deployed'),('fresh','fresh'),('before','before')]:
+ for kind,head in [('fresh_after','fresh'),('fixed_after','fixed'),('deployed_after','deployed'),('fresh','fresh'),('before','before')]:
   vals=[]
   for branch in report['readouts'].values():
    if kind not in branch:continue

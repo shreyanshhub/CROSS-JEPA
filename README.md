@@ -4,13 +4,21 @@ Code and structured experiment logs for *What Remains in a Masked Prediction? Cl
 
 The training entry point is [score_v2.py](cpt_jepa/score_v2.py). The function `crossfit` fits a reader on one fold and scores the other. `score_v2` combines its loss with the retention and forgetting terms. The original logs identify CROSS-JEPA as `SCORE_JEPA_v2_rank`. The `noRank` ablation sets the rank weight to zero. The [baseline module](cpt_jepa/whole_baselines.py) adapts seven objectives to I-JEPA.
 
-## Inspect the published runs
+## Revision study
 
-Run `python3 verify.py` from the repository root with Python 3.10 or newer. It pairs 72 holdout evaluations with training records by checkpoint hash, recomputes FA, RA and ERB per branch and prints seed means and sample deviations. No model download is needed. With NumPy and Matplotlib installed, `python3 plots.py` recreates the penalty, training, branch and sequential plots.
+The original comparison used different tuning rules. Treat it as historical. [The frozen protocol](review/PROTOCOL.md) and [class draw](review/plan.json) define the new comparison. [Source probe checks](review/evidence/source) support the wider grid. [Box coverage](review/evidence/coverage.json) gives counts before any hidden-object classification. The [corrected historical results](review/archive.txt) separate fixed source classifiers from deployed classifiers and include No edit.
+
+Run `python3 review/configure.py` to generate isolated training modules. The container wrapper expects a prepared original workspace at `$HOME/cpt-jepa` with the original caches and image data. Create review_run, run review.probes for each dataset followed by review.source and review.boxes via `bash review/container.sh cpu MODULE [DATASET]`. Run review.leace once per dataset. Run `python3 -m review.worker GPU_ID` per GPU. Touch review_run/pause_workers to pause after the current task. Inspect review_run/state for failures. Run `python3 -m review.summarize` for complete seed groups, class intervals and plots. Empty groups are pending. A failed retention constraint is reported as infeasible. Checkpoints and feature caches are retired after evaluation.
+
+The SURE adaptation follows [Sepahvand et al.](https://proceedings.iclr.cc/paper_files/paper/2025/hash/26c233f48fb05bbd52a520e4bb9e3760-Abstract-Conference.html). No official implementation was identified. Reserve one fifth of calibration (seed 829) as the independent domain, with no validation or test images. Each update uses 24 forget, 24 independent and 72 retained samples. Three 256-hidden-unit ReLU discriminators receive a reversed feature gradient of unit strength. Combine balanced domain BCE with retained CE. LEACE uses a binary rank-one covariance projection fitted on calibration per output, with no weight change. A weight attacker can simply discard this transform. The weight attack starts with new random heads, so step zero differs from the fresh multiclass probe. The object study uses only eligible annotated images. Fidelity includes all requested images and 1,000 retained images drawn with seed 829.
+
+## Inspect the archived runs
+
+Run `python3 verify.py` from the repository root with Python 3.10 or newer. It pairs the archived holdout evaluations with training records by checkpoint hash, recomputes FA, RA and ERB per branch and prints seed means and sample deviations. No model download is needed. With NumPy and Matplotlib installed, `python3 plots.py` recreates the penalty, training, branch and sequential plots.
 
 - [Training](logs/v2) and [baseline training](logs/whole_baselines) contain per-step losses and run reports. The [classification logs](logs/whole_classification) contain branch metrics. Use folders ending in `-holdout` for evaluation.
 - [Selection](logs/queue/selection.json) records the validation choices. [Search logs](logs/queue/validation) record candidate configurations.
-- [Additional evaluations](logs/studies) cover mask changes, nonlinear probes, weight recovery, alternate pretraining, ten sequential requests and joint removal. For Figure 7 use `logs/studies/sequential/*/holdout/report.json` and the `per_forget_class` entries. The joint comparison is under `simultaneous`.
+- [Additional evaluations](logs/studies) cover mask changes, nonlinear probes, weight recovery, alternate pretraining, ten sequential requests and joint removal. For the sequential figure use `logs/studies/sequential/*/holdout/report.json` and the `per_forget_class` entries. The joint comparison is under `simultaneous`.
 - [Scratch training](logs/retain-reference), [recovery controls](logs/weightattack), [nonlinear controls](logs/nonlinear) and [timing records](logs/costs.json) accompany the main experiments.
 
 These are structured logs. Machine-specific provenance and recovery example index lists have been omitted. Paths and hashes identify the original runs. Datasets, model parameters, classifier files and optimizer states are excluded.

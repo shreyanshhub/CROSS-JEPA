@@ -31,10 +31,10 @@ def fit_probe(features,labels):
     fit,selection=train_test_split(np.arange(len(labels)),test_size=.2,stratify=labels,random_state=829)
     scaler=StandardScaler().fit(features[fit]);xf=scaler.transform(features[fit]);xs=scaler.transform(features[selection])
     scores=[]
-    for c in (.1,1.,10.):
+    for c in PROTOCOL['C']:
         model=LogisticRegression(C=c,max_iter=2000,random_state=0).fit(xf,labels[fit])
         scores.append(float((model.predict(xs)==labels[selection]).mean()))
-    selected=(.1,1.,10.)[int(np.argmax(scores))]
+    selected=PROTOCOL['C'][int(np.argmax(scores))]
     scaler=StandardScaler().fit(features)
     model=LogisticRegression(C=selected,max_iter=3000,random_state=0).fit(scaler.transform(features),labels)
     result=dict(selected_C=selected,selection_scores=scores,converged=bool(model.n_iter_.max()<3000))
