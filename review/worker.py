@@ -24,6 +24,7 @@ def queue():
         i=lock(d,'cross')
         if i is not None and i>=0:
             for v in ['context','predictor','target']:yield d,'cross',0,0,i,v
+        for s in plan['original_seeds']:yield d,'historical',0,s,0,'repeat'
         for c in list(classes)[1:]:
             for m in methods[:5]:
                 i=lock(d,m)
@@ -47,6 +48,7 @@ def run(g):
         for task in queue():
             d,m,c,s,i,v=task;n=key(*task);part='validation' if v=='full' else 'holdout'
             receipt=report(n,part);bad=state/(n+'.failed')
+            if m=='historical':receipt=root/'sensitivity'/(d+'-rank-s'+str(s))/'report.json'
             if bad.exists() or (receipt.exists() and (c!=0 or v!='locked' or m=='source' or (root/'attacks'/n/'weights'/'report.json').exists())):continue
             with (state/(n+'.lock')).open('a') as f:
                 try:fcntl.flock(f,fcntl.LOCK_EX|fcntl.LOCK_NB)
@@ -54,6 +56,11 @@ def run(g):
                 if bad.exists() or (receipt.exists() and (c!=0 or v!='locked' or m=='source' or (root/'attacks'/n/'weights'/'report.json').exists())):continue
                 print(time.ctime(),n,'start',flush=True)
                 try:
+                    if m=='historical':
+                        with (state/(n+'.log')).open('a') as log:
+                            subprocess.run(['bash','review/container.sh',str(g),'review.archive_cross',d,str(s)],stdout=log,stderr=subprocess.STDOUT,check=True)
+                        assert receipt.exists()
+                        break
                     if m!='source':train(g,*task)
                     if not receipt.exists():
                         with (state/(n+'.log')).open('a') as log:

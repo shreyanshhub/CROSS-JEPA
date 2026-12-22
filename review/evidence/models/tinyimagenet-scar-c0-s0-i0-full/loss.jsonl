@@ -1,0 +1,5 @@
+{"step": 1, "loss": 0.6652405858039856, "gradient_norm": 5.556807994842529, "component_gradient_norms": {"encoder": 4.546743869781494, "predictor": 2.291151285171509, "target_encoder": 2.2232611179351807}}
+{"step": 2, "loss": 0.5237280130386353, "gradient_norm": 11.57715892791748, "component_gradient_norms": {"encoder": 10.445131301879883, "predictor": 4.629639625549316, "target_encoder": 1.8587206602096558}}
+{"step": 3, "loss": 0.43812116980552673, "gradient_norm": 9.415407180786133, "component_gradient_norms": {"encoder": 6.075765609741211, "predictor": 6.9638991355896, "target_encoder": 1.7769728899002075}}
+{"step": 4, "loss": 0.45460277795791626, "gradient_norm": 13.766183853149414, "component_gradient_norms": {"encoder": 4.846960544586182, "predictor": 12.797000885009766, "target_encoder": 1.4260965585708618}}
+{"step": 5, "loss": 0.34503471851348877, "gradient_norm": 9.046637535095215, "component_gradient_norms": {"encoder": 5.736711025238037, "predictor": 6.361527919769287, "target_encoder": 2.8943088054656982}}
