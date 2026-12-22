@@ -39,3 +39,8 @@ change('baselines',[
             return derive(source,ids,np.asarray(ds.targets)[ids],FCLASS)
         bank=MaskBank(families=(0,1));x=embeddings(reference,ds,ids,out/'cache-calibration',PRISTINE_HASH,bank);y=np.array(ds.targets)[ids]""")])
 change('baselines',[(f"stats['{k}'][i,{j}]",f"stats['{k}'][i][{j}]") for k,j in [('assignments','chosen'),('means','assignment'),('precision','assignment')]])
+# Bad Teacher keeps a second frozen network in VRAM. Split only the forward/backward work.
+change('baselines',[('def _run(args):',"""def _run(args):
+    if args.method=='bad_teacher':
+        args.microbatch=min(args.microbatch,3)
+        print('Bad Teacher microbatch',args.microbatch,flush=True)""")])
