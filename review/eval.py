@@ -5,7 +5,8 @@ import torch
 import torch.nn.functional as F
 import numpy as np
 from .train import root,plan
-from cpt_jepa.whole_classification import BRANCHES,embeddings
+from cpt_jepa.whole_classification import BRANCHES
+from .prefetch import embeddings
 from cpt_jepa.whole_jepa import load_system,prepare_inference_storage
 from cpt_jepa.benchmark_runtime import load_benchmark,clean_batch
 from cpt_jepa.foundation_profiles import MaskBank
@@ -61,6 +62,14 @@ def hidden(model,ds,c,out,digest):
                     scores.append(model.predictor(model.encoder(x,cx),cx,tg).mean(1))
                 batches.append(torch.stack(scores,1).float().cpu().numpy())
         pairs.append((np.concatenate(batches),labels,ids))
+    for k,(x,y,idx) in zip(['probe','holdout'],pairs):
+        np.savez(out/('object-'+k+'.npz'),features=x,labels=y,ids=idx,checkpoint_sha256=digest)
+def read_hidden(out,digest,c):
+    pairs=[]
+    for k in ['probe','holdout']:
+        z=np.load(out/('object-'+k+'.npz'))
+        assert z['checkpoint_sha256'].item()==digest
+        pairs.append((z['features'],z['labels'],z['ids']))
     (tx,y,ids),(vx,vy,_)=pairs
     # Four examples in the smallest class. Stratification keeps every class in the fit.
     fits,_=pr.fitted_readouts(tx,y,vx,ids,digest,out/'object-fit')
@@ -80,7 +89,29 @@ def evaluate(n,d,c,part,spatial=False):
     bank=MaskBank(families=(0,1))
     def features(k):
         return embeddings(model,ds,split[k],out/('cache-'+k),digest,bank)
-    tx=features('probe');vx=features(part)
+    features("probe");features(part)
+    state=dict(name=n,dataset=d,request=c,partition=part,checkpoint_sha256=digest,spatial=spatial)
+    if spatial:
+        assert part=='holdout'
+        state['fidelity']=fidelity(model,ds,split[part],c,original)
+        if d=='tinyimagenet':hidden(model,ds,c,out,digest)
+    if part=='validation':
+        from .reuse import retain
+        try:retain(out)
+        except OSError as exc:print('Optional cache skipped',exc)
+    save(out/'features.json',state)
+    if len(sys.argv)<7:finish(out/'features.json')
+
+def finish(manifest):
+    from attack_jepa.evaluate import features
+    state=json.loads(manifest.read_text())
+    n,d,c,part,digest,spatial=[state[k] for k in ['name','dataset','request','partition','checkpoint_sha256','spatial']]
+    out=manifest.parent;modeldir=root/'models'/n;source=root/'source'/d
+    assert out==root/'eval'/n/part
+    pr.PROTOCOL['C']=json.loads((source/'check.json').read_text())['grid']
+    ds,_,p=load_benchmark(d);split=p['splits']
+    tx=features(out/'cache-probe',split['probe'],digest)
+    vx=features(out/('cache-'+part),split[part],digest)
     labels=np.asarray(ds.targets);y=labels[split['probe']];vy=labels[split[part]]
     src=np.load(source/(part+'.npz'));assert list(src['ids'])==split[part] and np.array_equal(src['labels'],vy)
     head=np.load(source/'heads.npz')
@@ -96,10 +127,15 @@ def evaluate(n,d,c,part,spatial=False):
         drop=max(x['before']['RA']-x['fresh']['RA'] for x in rows.values()))
     if spatial:
         assert part=='holdout'
-        report['fidelity']=fidelity(model,ds,split[part],c,original)
+        report['fidelity']=state['fidelity']
         # Retained-only multiclass transfer, without the requested label at fit or test.
         fit,sc,lr=pr.fit_probe(tx[y!=c,2],y[y!=c])
         report['retained_predictor']=dict(accuracy=100*float(lr.score(sc.transform(vx[vy!=c,2]),vy[vy!=c])),**fit)
-        if d=='tinyimagenet':report['object']=hidden(model,ds,c,out,digest)
+        if d=='tinyimagenet':report['object']=read_hidden(out,digest,c)
     save(out/'report.json',report)
-if __name__=='__main__':evaluate(sys.argv[1],sys.argv[2],int(sys.argv[3]),sys.argv[4],sys.argv[5]=='1')
+    if part=='validation':
+        from .reuse import prune
+        try:prune(out)
+        except OSError as exc:print('Optional cache cleanup skipped',exc)
+if __name__=='__main__' and sys.argv[1]=='finish':finish(P(sys.argv[2]))
+elif __name__=='__main__':evaluate(sys.argv[1],sys.argv[2],int(sys.argv[3]),sys.argv[4],sys.argv[5]=='1')

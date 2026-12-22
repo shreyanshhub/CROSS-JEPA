@@ -1,5 +1,6 @@
 """Repeat the archived CROSS-JEPA probe comparison under the wider grid."""
 from .eval import *
+from cpt_jepa.whole_classification import embeddings
 import shutil
 def main(d,s):
     n=d+'-rank-s'+str(s);base=P('/archive/results/v2')/n
