@@ -7,7 +7,8 @@ import numpy as np
 from .train import root,plan
 from cpt_jepa.whole_classification import BRANCHES
 from .prefetch import embeddings
-from cpt_jepa.whole_jepa import load_system,prepare_inference_storage
+from cpt_jepa.whole_jepa import prepare_inference_storage
+from .strict_load import load_system
 from cpt_jepa.benchmark_runtime import load_benchmark,clean_batch
 from cpt_jepa.foundation_profiles import MaskBank
 from cpt_jepa import probe_runtime as pr

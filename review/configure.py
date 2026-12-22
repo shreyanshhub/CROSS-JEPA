@@ -66,3 +66,4 @@ attack=Path('weightattack/evaluate.py').read_text().replace('(step+1)%25==0','(s
 attack='\n'.join(line for line in attack.splitlines() if not line.strip().startswith(('temp=path.with_suffix','result_checkpoint=')))
 Path('review/recover.py').write_text(attack.replace('attacked_checkpoint_sha256=sha256_file(result_checkpoint)','attacked_checkpoint_sha256=None')+'\n')
 exec(compile(Path("review/speed.py").read_text(),"review/speed.py","exec"))
+exec(compile(Path("review/accelerate.py").read_text(),"review/accelerate.py","exec"))
