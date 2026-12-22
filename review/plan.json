@@ -1,0 +1,81 @@
+{
+  "classes": {
+    "tinyimagenet": {
+      "0": "n01443537",
+      "127": "n03891332",
+      "49": "n02403003",
+      "24": "n02085620",
+      "133": "n03977966",
+      "56": "n02486410",
+      "123": "n03814639",
+      "134": "n03980874",
+      "140": "n04070727",
+      "39": "n02226429",
+      "165": "n04486054"
+    },
+    "food101": {
+      "0": "pizza",
+      "50": "grilled_cheese_sandwich",
+      "13": "cannoli",
+      "85": "samosa",
+      "22": "chocolate_cake",
+      "44": "fried_calamari",
+      "78": "poutine",
+      "100": "waffles",
+      "21": "chicken_wings",
+      "62": "lobster_roll_sandwich",
+      "30": "cup_cakes"
+    },
+    "sun397": {
+      "0": "church/outdoor",
+      "358": "tower",
+      "48": "beauty_salon",
+      "24": "auto_factory",
+      "220": "lecture_room",
+      "51": "biology_laboratory",
+      "118": "covered_bridge/exterior",
+      "315": "server_room",
+      "90": "cheese_factory",
+      "61": "bowling_alley",
+      "376": "vineyard"
+    }
+  },
+  "draw_seed": 20261222,
+  "original_seeds": [
+    0,
+    1,
+    2
+  ],
+  "new_seeds": [
+    0
+  ],
+  "methods": [
+    "salun",
+    "scrub",
+    "scar",
+    "retain_ft",
+    "cross",
+    "neggrad_plus",
+    "bad_teacher",
+    "gradient_ascent",
+    "sure",
+    "leace"
+  ],
+  "steps": [
+    40,
+    100,
+    160
+  ],
+  "lr": [
+    3e-06,
+    1e-05,
+    3e-05
+  ],
+  "batch": [
+    24,
+    96
+  ],
+  "max_drop_pp": 3,
+  "bootstrap_seed": 829,
+  "replicates": 20000
+}
