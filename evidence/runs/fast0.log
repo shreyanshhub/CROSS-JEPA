@@ -1,0 +1,787 @@
+Tue Dec 22 13:06:20 2026 tinyimagenet-salun-c0-s0-i1-full start
+Tue Dec 22 13:06:20 2026 train tinyimagenet-salun-c0-s0-i2-full {100: 'tinyimagenet-salun-c0-s0-i1-full'}
+Tue Dec 22 13:30:45 2026 tinyimagenet-salun-c0-s0-i1-full GPU done
+Tue Dec 22 13:30:45 2026 tinyimagenet-salun-c0-s0-i2-full start
+Tue Dec 22 13:34:55 2026 tinyimagenet-salun-c0-s0-i2-full GPU done
+Tue Dec 22 13:34:55 2026 tinyimagenet-scrub-c0-s0-i1-full start
+Tue Dec 22 13:34:55 2026 train tinyimagenet-scrub-c0-s0-i1-full {}
+Tue Dec 22 13:46:34 2026 tinyimagenet-scrub-c0-s0-i1-full GPU done
+Tue Dec 22 13:46:34 2026 tinyimagenet-retain_ft-c0-s0-i1-full start
+Tue Dec 22 13:46:34 2026 train tinyimagenet-retain_ft-c0-s0-i2-full {100: 'tinyimagenet-retain_ft-c0-s0-i1-full'}
+Tue Dec 22 14:02:24 2026 tinyimagenet-retain_ft-c0-s0-i1-full GPU done
+Tue Dec 22 14:02:24 2026 tinyimagenet-retain_ft-c0-s0-i2-full start
+Tue Dec 22 14:06:33 2026 tinyimagenet-retain_ft-c0-s0-i2-full GPU done
+Tue Dec 22 14:06:33 2026 tinyimagenet-scrub-c0-s0-i2-full start
+Tue Dec 22 14:06:33 2026 train tinyimagenet-scrub-c0-s0-i2-full {}
+Tue Dec 22 14:21:47 2026 tinyimagenet-scrub-c0-s0-i2-full GPU done
+Tue Dec 22 14:21:47 2026 tinyimagenet-scrub-c0-s0-i3-full start
+Tue Dec 22 14:21:47 2026 train tinyimagenet-scrub-c0-s0-i3-full {}
+Tue Dec 22 14:29:14 2026 tinyimagenet-scrub-c0-s0-i3-full GPU done
+Tue Dec 22 14:29:14 2026 tinyimagenet-scar-c0-s0-i3-full start
+Tue Dec 22 14:29:14 2026 train tinyimagenet-scar-c0-s0-i5-full {40: 'tinyimagenet-scar-c0-s0-i3-full', 100: 'tinyimagenet-scar-c0-s0-i4-full'}
+Tue Dec 22 14:50:12 2026 tinyimagenet-scar-c0-s0-i3-full GPU done
+Tue Dec 22 14:50:12 2026 tinyimagenet-scar-c0-s0-i4-full start
+Tue Dec 22 14:54:22 2026 tinyimagenet-scar-c0-s0-i4-full GPU done
+Tue Dec 22 14:54:22 2026 tinyimagenet-scar-c0-s0-i5-full start
+Tue Dec 22 14:58:32 2026 tinyimagenet-scar-c0-s0-i5-full GPU done
+Tue Dec 22 14:58:32 2026 tinyimagenet-cross-c0-s0-i3-full start
+Tue Dec 22 14:58:32 2026 train tinyimagenet-cross-c0-s0-i5-full {40: 'tinyimagenet-cross-c0-s0-i3-full', 100: 'tinyimagenet-cross-c0-s0-i4-full'}
+Tue Dec 22 15:24:09 2026 tinyimagenet-cross-c0-s0-i3-full GPU done
+Tue Dec 22 15:24:09 2026 tinyimagenet-cross-c0-s0-i4-full start
+Tue Dec 22 15:28:19 2026 tinyimagenet-cross-c0-s0-i4-full GPU done
+Tue Dec 22 15:28:19 2026 tinyimagenet-cross-c0-s0-i5-full start
+Tue Dec 22 15:32:29 2026 tinyimagenet-cross-c0-s0-i5-full GPU done
+Tue Dec 22 15:32:29 2026 tinyimagenet-scrub-c0-s0-i6-full start
+Tue Dec 22 15:32:29 2026 train tinyimagenet-scrub-c0-s0-i6-full {}
+Tue Dec 22 15:39:31 2026 tinyimagenet-scrub-c0-s0-i6-full GPU done
+Tue Dec 22 15:39:31 2026 tinyimagenet-scar-c0-s0-i6-full start
+Tue Dec 22 15:39:31 2026 train tinyimagenet-scar-c0-s0-i8-full {40: 'tinyimagenet-scar-c0-s0-i6-full', 100: 'tinyimagenet-scar-c0-s0-i7-full'}
+Tue Dec 22 16:00:27 2026 tinyimagenet-scar-c0-s0-i6-full GPU done
+Tue Dec 22 16:00:27 2026 tinyimagenet-scar-c0-s0-i7-full start
+Tue Dec 22 16:04:36 2026 tinyimagenet-scar-c0-s0-i7-full GPU done
+Tue Dec 22 16:04:36 2026 tinyimagenet-scar-c0-s0-i8-full start
+Tue Dec 22 16:08:47 2026 tinyimagenet-scar-c0-s0-i8-full GPU done
+Tue Dec 22 16:08:47 2026 tinyimagenet-cross-c0-s0-i6-full start
+Tue Dec 22 16:08:47 2026 train tinyimagenet-cross-c0-s0-i8-full {40: 'tinyimagenet-cross-c0-s0-i6-full', 100: 'tinyimagenet-cross-c0-s0-i7-full'}
+Tue Dec 22 16:31:33 2026 tinyimagenet-cross-c0-s0-i6-full GPU done
+Tue Dec 22 16:31:33 2026 tinyimagenet-cross-c0-s0-i7-full start
+Tue Dec 22 16:35:42 2026 tinyimagenet-cross-c0-s0-i7-full GPU done
+Tue Dec 22 16:35:42 2026 tinyimagenet-cross-c0-s0-i8-full start
+Tue Dec 22 16:39:52 2026 tinyimagenet-cross-c0-s0-i8-full GPU done
+Tue Dec 22 16:39:52 2026 tinyimagenet-salun-c0-s0-i0-locked start
+Tue Dec 22 16:39:52 2026 train tinyimagenet-salun-c0-s0-i0-locked {}
+Tue Dec 22 16:58:09 2026 tinyimagenet-salun-c0-s0-i0-locked GPU done
+Tue Dec 22 16:58:09 2026 tinyimagenet-cross-c0-s0-i8-locked start
+Tue Dec 22 16:58:09 2026 train tinyimagenet-cross-c0-s0-i8-locked {}
+Tue Dec 22 17:09:30 2026 tinyimagenet-cross-c0-s0-i8-locked GPU done
+Tue Dec 22 17:09:30 2026 tinyimagenet-scrub-c0-s1-i3-locked start
+Tue Dec 22 17:09:30 2026 train tinyimagenet-scrub-c0-s1-i3-locked {}
+Tue Dec 22 17:26:06 2026 tinyimagenet-scrub-c0-s1-i3-locked GPU done
+Tue Dec 22 17:26:06 2026 tinyimagenet-cross-c0-s1-i8-locked start
+Tue Dec 22 17:26:06 2026 train tinyimagenet-cross-c0-s1-i8-locked {}
+Tue Dec 22 17:59:21 2026 tinyimagenet-cross-c0-s1-i8-locked GPU done
+Tue Dec 22 17:59:22 2026 tinyimagenet-scrub-c0-s2-i3-locked start
+Tue Dec 22 17:59:22 2026 train tinyimagenet-scrub-c0-s2-i3-locked {}
+Tue Dec 22 18:15:49 2026 tinyimagenet-scrub-c0-s2-i3-locked GPU done
+Tue Dec 22 18:15:49 2026 tinyimagenet-cross-c0-s2-i8-locked start
+Tue Dec 22 18:15:49 2026 train tinyimagenet-cross-c0-s2-i8-locked {}
+Tue Dec 22 18:49:17 2026 tinyimagenet-cross-c0-s2-i8-locked GPU done
+Tue Dec 22 18:49:17 2026 tinyimagenet-bad_teacher-c0-s0-i0-full start
+Tue Dec 22 18:49:17 2026 train tinyimagenet-bad_teacher-c0-s0-i2-full {40: 'tinyimagenet-bad_teacher-c0-s0-i0-full', 100: 'tinyimagenet-bad_teacher-c0-s0-i1-full'}
+Traceback (most recent call last):
+  File "~/CROSS-review/review/fast.py", line 73, in main
+    process(g,t)
+  File "~/CROSS-review/review/fast.py", line 34, in process
+    train(g,*pending[-1],prefixes=prefixes)
+  File "~/CROSS-review/review/train.py", line 21, in train
+    with open(h/'stdout.log','a') as f:subprocess.run(cmd,env=dict(os.environ,REQUEST_CLASS=str(c),VARIANT=v,PREFIXES=json.dumps(prefixes or {})),stdout=f,stderr=subprocess.STDOUT,check=True)
+  File "/usr/lib/python3.10/subprocess.py", line 526, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['bash', 'review/container.sh', '0', 'review.baselines', '--name', 'tinyimagenet-bad_teacher-c0-s0-i2-full', '--dataset', 'tinyimagenet', '--steps', '160', '--lr', '3e-06', '--microbatch', '6', '--checkpoint-every', '0', '--seed', '0', '--method', 'bad_teacher', '--forget-batch', '24', '--retain-batch', '96', '--optimizer', 'adamw', '--weight-decay', '0.001']' returned non-zero exit status 1.
+Tue Dec 22 18:49:52 2026 tinyimagenet-gradient_ascent-c0-s0-i0-full start
+Tue Dec 22 18:49:52 2026 train tinyimagenet-gradient_ascent-c0-s0-i2-full {40: 'tinyimagenet-gradient_ascent-c0-s0-i0-full', 100: 'tinyimagenet-gradient_ascent-c0-s0-i1-full'}
+Tue Dec 22 18:58:37 2026 tinyimagenet-gradient_ascent-c0-s0-i0-full GPU done
+Tue Dec 22 18:58:38 2026 tinyimagenet-gradient_ascent-c0-s0-i1-full start
+Tue Dec 22 19:02:47 2026 tinyimagenet-gradient_ascent-c0-s0-i1-full GPU done
+Tue Dec 22 19:02:47 2026 tinyimagenet-gradient_ascent-c0-s0-i2-full start
+Tue Dec 22 19:06:55 2026 tinyimagenet-gradient_ascent-c0-s0-i2-full GPU done
+Tue Dec 22 19:06:55 2026 tinyimagenet-bad_teacher-c0-s0-i3-full start
+Tue Dec 22 19:06:55 2026 train tinyimagenet-bad_teacher-c0-s0-i5-full {40: 'tinyimagenet-bad_teacher-c0-s0-i3-full', 100: 'tinyimagenet-bad_teacher-c0-s0-i4-full'}
+Traceback (most recent call last):
+  File "~/CROSS-review/review/fast.py", line 73, in main
+    process(g,t)
+  File "~/CROSS-review/review/fast.py", line 34, in process
+    train(g,*pending[-1],prefixes=prefixes)
+  File "~/CROSS-review/review/train.py", line 21, in train
+    with open(h/'stdout.log','a') as f:subprocess.run(cmd,env=dict(os.environ,REQUEST_CLASS=str(c),VARIANT=v,PREFIXES=json.dumps(prefixes or {})),stdout=f,stderr=subprocess.STDOUT,check=True)
+  File "/usr/lib/python3.10/subprocess.py", line 526, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['bash', 'review/container.sh', '0', 'review.baselines', '--name', 'tinyimagenet-bad_teacher-c0-s0-i5-full', '--dataset', 'tinyimagenet', '--steps', '160', '--lr', '1e-05', '--microbatch', '6', '--checkpoint-every', '0', '--seed', '0', '--method', 'bad_teacher', '--forget-batch', '24', '--retain-batch', '96', '--optimizer', 'adamw', '--weight-decay', '0.001']' returned non-zero exit status 1.
+Tue Dec 22 19:07:28 2026 tinyimagenet-gradient_ascent-c0-s0-i3-full start
+Tue Dec 22 19:07:28 2026 train tinyimagenet-gradient_ascent-c0-s0-i5-full {40: 'tinyimagenet-gradient_ascent-c0-s0-i3-full', 100: 'tinyimagenet-gradient_ascent-c0-s0-i4-full'}
+Tue Dec 22 19:16:06 2026 tinyimagenet-gradient_ascent-c0-s0-i3-full GPU done
+Tue Dec 22 19:16:06 2026 tinyimagenet-gradient_ascent-c0-s0-i4-full start
+Tue Dec 22 19:20:16 2026 tinyimagenet-gradient_ascent-c0-s0-i4-full GPU done
+Tue Dec 22 19:20:16 2026 tinyimagenet-gradient_ascent-c0-s0-i5-full start
+Tue Dec 22 19:24:24 2026 tinyimagenet-gradient_ascent-c0-s0-i5-full GPU done
+Tue Dec 22 19:24:24 2026 tinyimagenet-bad_teacher-c0-s0-i6-full start
+Tue Dec 22 19:24:24 2026 train tinyimagenet-bad_teacher-c0-s0-i8-full {40: 'tinyimagenet-bad_teacher-c0-s0-i6-full', 100: 'tinyimagenet-bad_teacher-c0-s0-i7-full'}
+Traceback (most recent call last):
+  File "~/CROSS-review/review/fast.py", line 73, in main
+    process(g,t)
+  File "~/CROSS-review/review/fast.py", line 34, in process
+    train(g,*pending[-1],prefixes=prefixes)
+  File "~/CROSS-review/review/train.py", line 21, in train
+    with open(h/'stdout.log','a') as f:subprocess.run(cmd,env=dict(os.environ,REQUEST_CLASS=str(c),VARIANT=v,PREFIXES=json.dumps(prefixes or {})),stdout=f,stderr=subprocess.STDOUT,check=True)
+  File "/usr/lib/python3.10/subprocess.py", line 526, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['bash', 'review/container.sh', '0', 'review.baselines', '--name', 'tinyimagenet-bad_teacher-c0-s0-i8-full', '--dataset', 'tinyimagenet', '--steps', '160', '--lr', '3e-05', '--microbatch', '6', '--checkpoint-every', '0', '--seed', '0', '--method', 'bad_teacher', '--forget-batch', '24', '--retain-batch', '96', '--optimizer', 'adamw', '--weight-decay', '0.001']' returned non-zero exit status 1.
+Tue Dec 22 19:40:03 2026 tinyimagenet-bad_teacher-c0-s0-i0-full start
+Tue Dec 22 19:40:03 2026 train tinyimagenet-bad_teacher-c0-s0-i2-full {40: 'tinyimagenet-bad_teacher-c0-s0-i0-full', 100: 'tinyimagenet-bad_teacher-c0-s0-i1-full'}
+Tue Dec 22 20:08:40 2026 tinyimagenet-bad_teacher-c0-s0-i0-full GPU done
+Tue Dec 22 20:08:40 2026 tinyimagenet-bad_teacher-c0-s0-i1-full start
+Tue Dec 22 20:12:50 2026 tinyimagenet-bad_teacher-c0-s0-i1-full GPU done
+Tue Dec 22 20:12:51 2026 tinyimagenet-bad_teacher-c0-s0-i2-full start
+Tue Dec 22 20:17:01 2026 tinyimagenet-bad_teacher-c0-s0-i2-full GPU done
+Tue Dec 22 20:17:01 2026 tinyimagenet-bad_teacher-c0-s0-i6-full start
+Tue Dec 22 20:17:01 2026 train tinyimagenet-bad_teacher-c0-s0-i8-full {40: 'tinyimagenet-bad_teacher-c0-s0-i6-full', 100: 'tinyimagenet-bad_teacher-c0-s0-i7-full'}
+Tue Dec 22 20:41:01 2026 tinyimagenet-bad_teacher-c0-s0-i6-full GPU done
+Tue Dec 22 20:41:01 2026 tinyimagenet-bad_teacher-c0-s0-i7-full start
+Tue Dec 22 20:45:11 2026 tinyimagenet-bad_teacher-c0-s0-i7-full GPU done
+Tue Dec 22 20:45:11 2026 tinyimagenet-bad_teacher-c0-s0-i8-full start
+Tue Dec 22 20:49:21 2026 tinyimagenet-bad_teacher-c0-s0-i8-full GPU done
+Tue Dec 22 20:49:21 2026 tinyimagenet-neggrad_plus-c0-s1-i1-locked start
+Tue Dec 22 20:49:21 2026 train tinyimagenet-neggrad_plus-c0-s1-i1-locked {}
+Tue Dec 22 21:11:33 2026 tinyimagenet-neggrad_plus-c0-s1-i1-locked GPU done
+Tue Dec 22 21:11:33 2026 tinyimagenet-neggrad_plus-c0-s2-i1-locked start
+Tue Dec 22 21:11:33 2026 train tinyimagenet-neggrad_plus-c0-s2-i1-locked {}
+Tue Dec 22 21:33:46 2026 tinyimagenet-neggrad_plus-c0-s2-i1-locked GPU done
+Tue Dec 22 21:33:46 2026 tinyimagenet-cross-c0-s0-i8-context start
+Tue Dec 22 21:33:46 2026 train tinyimagenet-cross-c0-s0-i8-context {}
+Tue Dec 22 21:53:02 2026 tinyimagenet-cross-c0-s0-i8-context GPU done
+Tue Dec 22 21:53:02 2026 tinyimagenet-cross-c0-s0-i8-target start
+Tue Dec 22 21:53:02 2026 train tinyimagenet-cross-c0-s0-i8-target {}
+Tue Dec 22 22:10:42 2026 tinyimagenet-cross-c0-s0-i8-target GPU done
+Tue Dec 22 22:10:42 2026 tinyimagenet-historical-c0-s2-i0-repeat start
+Tue Dec 22 22:16:49 2026 tinyimagenet-historical-c0-s2-i0-repeat GPU done
+Tue Dec 22 22:16:49 2026 tinyimagenet-scrub-c127-s0-i3-locked start
+Tue Dec 22 22:16:49 2026 train tinyimagenet-scrub-c127-s0-i3-locked {}
+Tue Dec 22 22:24:16 2026 tinyimagenet-scrub-c127-s0-i3-locked GPU done
+Tue Dec 22 22:24:16 2026 tinyimagenet-cross-c127-s0-i8-locked start
+Tue Dec 22 22:24:16 2026 train tinyimagenet-cross-c127-s0-i8-locked {}
+Tue Dec 22 22:48:15 2026 tinyimagenet-cross-c127-s0-i8-locked GPU done
+Tue Dec 22 22:48:15 2026 tinyimagenet-retain_ft-c49-s0-i5-locked start
+Tue Dec 22 22:48:15 2026 train tinyimagenet-retain_ft-c49-s0-i5-locked {}
+Tue Dec 22 23:03:21 2026 tinyimagenet-retain_ft-c49-s0-i5-locked GPU done
+Tue Dec 22 23:03:21 2026 tinyimagenet-salun-c24-s0-i0-locked start
+Tue Dec 22 23:03:21 2026 train tinyimagenet-salun-c24-s0-i0-locked {}
+Tue Dec 22 23:12:24 2026 tinyimagenet-salun-c24-s0-i0-locked GPU done
+Tue Dec 22 23:12:24 2026 tinyimagenet-scrub-c24-s0-i3-locked start
+Tue Dec 22 23:12:24 2026 train tinyimagenet-scrub-c24-s0-i3-locked {}
+Tue Dec 22 23:19:50 2026 tinyimagenet-scrub-c24-s0-i3-locked GPU done
+Tue Dec 22 23:19:50 2026 tinyimagenet-cross-c24-s0-i8-locked start
+Tue Dec 22 23:19:50 2026 train tinyimagenet-cross-c24-s0-i8-locked {}
+Tue Dec 22 23:43:56 2026 tinyimagenet-cross-c24-s0-i8-locked GPU done
+Tue Dec 22 23:43:56 2026 tinyimagenet-retain_ft-c133-s0-i5-locked start
+Tue Dec 22 23:43:56 2026 train tinyimagenet-retain_ft-c133-s0-i5-locked {}
+Tue Dec 22 23:59:05 2026 tinyimagenet-retain_ft-c133-s0-i5-locked GPU done
+Tue Dec 22 23:59:05 2026 tinyimagenet-salun-c56-s0-i0-locked start
+Tue Dec 22 23:59:05 2026 train tinyimagenet-salun-c56-s0-i0-locked {}
+Wed Dec 23 00:08:14 2026 tinyimagenet-salun-c56-s0-i0-locked GPU done
+Wed Dec 23 00:08:15 2026 tinyimagenet-scrub-c56-s0-i3-locked start
+Wed Dec 23 00:08:15 2026 train tinyimagenet-scrub-c56-s0-i3-locked {}
+Wed Dec 23 00:15:40 2026 tinyimagenet-scrub-c56-s0-i3-locked GPU done
+Wed Dec 23 00:15:40 2026 tinyimagenet-cross-c56-s0-i8-locked start
+Wed Dec 23 00:15:40 2026 train tinyimagenet-cross-c56-s0-i8-locked {}
+Wed Dec 23 00:39:33 2026 tinyimagenet-cross-c56-s0-i8-locked GPU done
+Wed Dec 23 00:39:33 2026 tinyimagenet-retain_ft-c123-s0-i5-locked start
+Wed Dec 23 00:39:33 2026 train tinyimagenet-retain_ft-c123-s0-i5-locked {}
+Wed Dec 23 00:54:37 2026 tinyimagenet-retain_ft-c123-s0-i5-locked GPU done
+Wed Dec 23 00:54:37 2026 tinyimagenet-salun-c134-s0-i0-locked start
+Wed Dec 23 00:54:37 2026 train tinyimagenet-salun-c134-s0-i0-locked {}
+Wed Dec 23 01:03:52 2026 tinyimagenet-salun-c134-s0-i0-locked GPU done
+Wed Dec 23 01:03:52 2026 tinyimagenet-scrub-c134-s0-i3-locked start
+Wed Dec 23 01:03:52 2026 train tinyimagenet-scrub-c134-s0-i3-locked {}
+Wed Dec 23 01:11:20 2026 tinyimagenet-scrub-c134-s0-i3-locked GPU done
+Wed Dec 23 01:11:20 2026 tinyimagenet-cross-c134-s0-i8-locked start
+Wed Dec 23 01:11:20 2026 train tinyimagenet-cross-c134-s0-i8-locked {}
+Wed Dec 23 01:35:20 2026 tinyimagenet-cross-c134-s0-i8-locked GPU done
+Wed Dec 23 01:35:20 2026 tinyimagenet-retain_ft-c140-s0-i5-locked start
+Wed Dec 23 01:35:20 2026 train tinyimagenet-retain_ft-c140-s0-i5-locked {}
+Wed Dec 23 01:50:32 2026 tinyimagenet-retain_ft-c140-s0-i5-locked GPU done
+Wed Dec 23 01:50:32 2026 tinyimagenet-salun-c39-s0-i0-locked start
+Wed Dec 23 01:50:32 2026 train tinyimagenet-salun-c39-s0-i0-locked {}
+Wed Dec 23 01:59:41 2026 tinyimagenet-salun-c39-s0-i0-locked GPU done
+Wed Dec 23 01:59:41 2026 tinyimagenet-scrub-c39-s0-i3-locked start
+Wed Dec 23 01:59:41 2026 train tinyimagenet-scrub-c39-s0-i3-locked {}
+Wed Dec 23 02:07:10 2026 tinyimagenet-scrub-c39-s0-i3-locked GPU done
+Wed Dec 23 02:07:10 2026 tinyimagenet-cross-c39-s0-i8-locked start
+Wed Dec 23 02:07:10 2026 train tinyimagenet-cross-c39-s0-i8-locked {}
+Wed Dec 23 02:31:09 2026 tinyimagenet-cross-c39-s0-i8-locked GPU done
+Wed Dec 23 02:31:10 2026 tinyimagenet-retain_ft-c165-s0-i5-locked start
+Wed Dec 23 02:31:10 2026 train tinyimagenet-retain_ft-c165-s0-i5-locked {}
+Wed Dec 23 02:46:16 2026 tinyimagenet-retain_ft-c165-s0-i5-locked GPU done
+Wed Dec 23 02:46:16 2026 food101-source-c0-s0-i0-locked start
+Wed Dec 23 02:52:18 2026 food101-source-c0-s0-i0-locked GPU done
+Wed Dec 23 02:52:18 2026 food101-salun-c0-s0-i0-full start
+Wed Dec 23 02:52:18 2026 train food101-salun-c0-s0-i2-full {40: 'food101-salun-c0-s0-i0-full', 100: 'food101-salun-c0-s0-i1-full'}
+Wed Dec 23 03:11:59 2026 food101-salun-c0-s0-i0-full GPU done
+Wed Dec 23 03:11:59 2026 food101-salun-c0-s0-i1-full start
+Wed Dec 23 03:14:14 2026 food101-salun-c0-s0-i1-full GPU done
+Wed Dec 23 03:14:14 2026 food101-salun-c0-s0-i2-full start
+Wed Dec 23 03:16:28 2026 food101-salun-c0-s0-i2-full GPU done
+Wed Dec 23 03:16:28 2026 food101-retain_ft-c0-s0-i0-full start
+Wed Dec 23 03:16:28 2026 train food101-retain_ft-c0-s0-i2-full {40: 'food101-retain_ft-c0-s0-i0-full', 100: 'food101-retain_ft-c0-s0-i1-full'}
+Wed Dec 23 03:30:41 2026 food101-retain_ft-c0-s0-i0-full GPU done
+Wed Dec 23 03:30:41 2026 food101-retain_ft-c0-s0-i1-full start
+Wed Dec 23 03:32:55 2026 food101-retain_ft-c0-s0-i1-full GPU done
+Wed Dec 23 03:32:55 2026 food101-retain_ft-c0-s0-i2-full start
+Wed Dec 23 03:35:09 2026 food101-retain_ft-c0-s0-i2-full GPU done
+Wed Dec 23 03:35:09 2026 food101-scrub-c0-s0-i1-full start
+Wed Dec 23 03:35:09 2026 train food101-scrub-c0-s0-i1-full {}
+Wed Dec 23 03:44:37 2026 food101-scrub-c0-s0-i1-full GPU done
+Wed Dec 23 03:44:37 2026 food101-scrub-c0-s0-i2-full start
+Wed Dec 23 03:44:37 2026 train food101-scrub-c0-s0-i2-full {}
+Wed Dec 23 03:57:51 2026 food101-scrub-c0-s0-i2-full GPU done
+Wed Dec 23 03:57:51 2026 food101-scrub-c0-s0-i3-full start
+Wed Dec 23 03:57:51 2026 train food101-scrub-c0-s0-i3-full {}
+Wed Dec 23 04:03:02 2026 food101-scrub-c0-s0-i3-full GPU done
+Wed Dec 23 04:03:02 2026 food101-scar-c0-s0-i3-full start
+Wed Dec 23 04:03:02 2026 train food101-scar-c0-s0-i5-full {40: 'food101-scar-c0-s0-i3-full', 100: 'food101-scar-c0-s0-i4-full'}
+Wed Dec 23 04:22:01 2026 food101-scar-c0-s0-i3-full GPU done
+Wed Dec 23 04:22:01 2026 food101-scar-c0-s0-i4-full start
+Wed Dec 23 04:24:16 2026 food101-scar-c0-s0-i4-full GPU done
+Wed Dec 23 04:24:16 2026 food101-scar-c0-s0-i5-full start
+Wed Dec 23 04:26:31 2026 food101-scar-c0-s0-i5-full GPU done
+Wed Dec 23 04:26:31 2026 food101-cross-c0-s0-i3-full start
+Wed Dec 23 04:26:31 2026 train food101-cross-c0-s0-i5-full {40: 'food101-cross-c0-s0-i3-full', 100: 'food101-cross-c0-s0-i4-full'}
+Wed Dec 23 04:47:25 2026 food101-cross-c0-s0-i3-full GPU done
+Wed Dec 23 04:47:25 2026 food101-cross-c0-s0-i4-full start
+Wed Dec 23 04:49:41 2026 food101-cross-c0-s0-i4-full GPU done
+Wed Dec 23 04:49:41 2026 food101-cross-c0-s0-i5-full start
+Wed Dec 23 04:51:55 2026 food101-cross-c0-s0-i5-full GPU done
+Wed Dec 23 04:51:55 2026 food101-salun-c0-s0-i6-full start
+Wed Dec 23 04:51:55 2026 train food101-salun-c0-s0-i8-full {40: 'food101-salun-c0-s0-i6-full', 100: 'food101-salun-c0-s0-i7-full'}
+Wed Dec 23 05:11:18 2026 food101-salun-c0-s0-i6-full GPU done
+Wed Dec 23 05:11:18 2026 food101-salun-c0-s0-i7-full start
+Wed Dec 23 05:13:33 2026 food101-salun-c0-s0-i7-full GPU done
+Wed Dec 23 05:13:33 2026 food101-salun-c0-s0-i8-full start
+Wed Dec 23 05:15:49 2026 food101-salun-c0-s0-i8-full GPU done
+Wed Dec 23 05:15:49 2026 food101-retain_ft-c0-s0-i6-full start
+Wed Dec 23 05:15:49 2026 train food101-retain_ft-c0-s0-i8-full {40: 'food101-retain_ft-c0-s0-i6-full', 100: 'food101-retain_ft-c0-s0-i7-full'}
+Wed Dec 23 05:30:19 2026 food101-retain_ft-c0-s0-i6-full GPU done
+Wed Dec 23 05:30:19 2026 food101-retain_ft-c0-s0-i7-full start
+Wed Dec 23 05:32:33 2026 food101-retain_ft-c0-s0-i7-full GPU done
+Wed Dec 23 05:32:33 2026 food101-retain_ft-c0-s0-i8-full start
+Wed Dec 23 05:34:48 2026 food101-retain_ft-c0-s0-i8-full GPU done
+Wed Dec 23 05:34:48 2026 food101-scrub-c0-s0-i7-full start
+Wed Dec 23 05:34:48 2026 train food101-scrub-c0-s0-i7-full {}
+Wed Dec 23 05:43:14 2026 food101-scrub-c0-s0-i7-full GPU done
+Wed Dec 23 05:43:14 2026 food101-scrub-c0-s0-i8-full start
+Wed Dec 23 05:43:14 2026 train food101-scrub-c0-s0-i8-full {}
+Wed Dec 23 05:55:07 2026 food101-scrub-c0-s0-i8-full GPU done
+Wed Dec 23 05:55:07 2026 food101-scar-c0-s0-i7-locked start
+Wed Dec 23 05:55:07 2026 train food101-scar-c0-s0-i7-locked {}
+Wed Dec 23 06:09:17 2026 food101-scar-c0-s0-i7-locked GPU done
+Wed Dec 23 06:09:17 2026 food101-retain_ft-c0-s0-i5-locked start
+Wed Dec 23 06:09:17 2026 train food101-retain_ft-c0-s0-i5-locked {}
+Wed Dec 23 06:23:32 2026 food101-retain_ft-c0-s0-i5-locked GPU done
+Wed Dec 23 06:23:32 2026 food101-salun-c0-s1-i0-locked start
+Wed Dec 23 06:23:32 2026 train food101-salun-c0-s1-i0-locked {}
+Wed Dec 23 06:44:05 2026 food101-salun-c0-s1-i0-locked GPU done
+Wed Dec 23 06:44:06 2026 food101-scar-c0-s1-i7-locked start
+Wed Dec 23 06:44:06 2026 train food101-scar-c0-s1-i7-locked {}
+Wed Dec 23 07:10:47 2026 food101-scar-c0-s1-i7-locked GPU done
+Wed Dec 23 07:10:47 2026 food101-cross-c0-s1-i5-locked start
+Wed Dec 23 07:10:47 2026 train food101-cross-c0-s1-i5-locked {}
+Wed Dec 23 07:45:56 2026 food101-cross-c0-s1-i5-locked GPU done
+Wed Dec 23 07:45:57 2026 food101-scrub-c0-s2-i5-locked start
+Wed Dec 23 07:45:57 2026 train food101-scrub-c0-s2-i5-locked {}
+Wed Dec 23 08:12:09 2026 food101-scrub-c0-s2-i5-locked GPU done
+Wed Dec 23 08:12:09 2026 food101-retain_ft-c0-s2-i5-locked start
+Wed Dec 23 08:12:09 2026 train food101-retain_ft-c0-s2-i5-locked {}
+Wed Dec 23 08:38:18 2026 food101-retain_ft-c0-s2-i5-locked GPU done
+Wed Dec 23 08:38:18 2026 food101-neggrad_plus-c0-s0-i0-full start
+Wed Dec 23 08:38:18 2026 train food101-neggrad_plus-c0-s0-i2-full {40: 'food101-neggrad_plus-c0-s0-i0-full', 100: 'food101-neggrad_plus-c0-s0-i1-full'}
+Wed Dec 23 08:55:16 2026 food101-neggrad_plus-c0-s0-i0-full GPU done
+Wed Dec 23 08:55:16 2026 food101-neggrad_plus-c0-s0-i1-full start
+Wed Dec 23 08:57:31 2026 food101-neggrad_plus-c0-s0-i1-full GPU done
+Wed Dec 23 08:57:31 2026 food101-neggrad_plus-c0-s0-i2-full start
+Wed Dec 23 08:59:46 2026 food101-neggrad_plus-c0-s0-i2-full GPU done
+Wed Dec 23 08:59:47 2026 food101-gradient_ascent-c0-s0-i0-full start
+Wed Dec 23 08:59:47 2026 train food101-gradient_ascent-c0-s0-i2-full {40: 'food101-gradient_ascent-c0-s0-i0-full', 100: 'food101-gradient_ascent-c0-s0-i1-full'}
+Wed Dec 23 09:06:35 2026 food101-gradient_ascent-c0-s0-i0-full GPU done
+Wed Dec 23 09:06:35 2026 food101-gradient_ascent-c0-s0-i1-full start
+Wed Dec 23 09:08:51 2026 food101-gradient_ascent-c0-s0-i1-full GPU done
+Wed Dec 23 09:08:51 2026 food101-gradient_ascent-c0-s0-i2-full start
+Wed Dec 23 09:11:05 2026 food101-gradient_ascent-c0-s0-i2-full GPU done
+Wed Dec 23 09:11:05 2026 food101-neggrad_plus-c0-s0-i3-full start
+Wed Dec 23 09:11:05 2026 train food101-neggrad_plus-c0-s0-i5-full {40: 'food101-neggrad_plus-c0-s0-i3-full', 100: 'food101-neggrad_plus-c0-s0-i4-full'}
+Wed Dec 23 09:28:08 2026 food101-neggrad_plus-c0-s0-i3-full GPU done
+Wed Dec 23 09:28:09 2026 food101-neggrad_plus-c0-s0-i4-full start
+Wed Dec 23 09:30:25 2026 food101-neggrad_plus-c0-s0-i4-full GPU done
+Wed Dec 23 09:30:25 2026 food101-neggrad_plus-c0-s0-i5-full start
+Wed Dec 23 09:32:41 2026 food101-neggrad_plus-c0-s0-i5-full GPU done
+Wed Dec 23 09:32:41 2026 food101-gradient_ascent-c0-s0-i3-full start
+Wed Dec 23 09:32:41 2026 train food101-gradient_ascent-c0-s0-i5-full {40: 'food101-gradient_ascent-c0-s0-i3-full', 100: 'food101-gradient_ascent-c0-s0-i4-full'}
+Wed Dec 23 09:39:33 2026 food101-gradient_ascent-c0-s0-i3-full GPU done
+Wed Dec 23 09:39:33 2026 food101-gradient_ascent-c0-s0-i4-full start
+Wed Dec 23 09:41:46 2026 food101-gradient_ascent-c0-s0-i4-full GPU done
+Wed Dec 23 09:41:46 2026 food101-gradient_ascent-c0-s0-i5-full start
+Wed Dec 23 09:44:00 2026 food101-gradient_ascent-c0-s0-i5-full GPU done
+Wed Dec 23 09:44:00 2026 food101-neggrad_plus-c0-s0-i6-full start
+Wed Dec 23 09:44:00 2026 train food101-neggrad_plus-c0-s0-i8-full {40: 'food101-neggrad_plus-c0-s0-i6-full', 100: 'food101-neggrad_plus-c0-s0-i7-full'}
+Wed Dec 23 10:01:12 2026 food101-neggrad_plus-c0-s0-i6-full GPU done
+Wed Dec 23 10:01:12 2026 food101-neggrad_plus-c0-s0-i7-full start
+Wed Dec 23 10:03:28 2026 food101-neggrad_plus-c0-s0-i7-full GPU done
+Wed Dec 23 10:03:28 2026 food101-neggrad_plus-c0-s0-i8-full start
+Wed Dec 23 10:05:44 2026 food101-neggrad_plus-c0-s0-i8-full GPU done
+Wed Dec 23 10:05:44 2026 food101-gradient_ascent-c0-s0-i6-full start
+Wed Dec 23 10:05:44 2026 train food101-gradient_ascent-c0-s0-i8-full {40: 'food101-gradient_ascent-c0-s0-i6-full', 100: 'food101-gradient_ascent-c0-s0-i7-full'}
+Wed Dec 23 10:12:37 2026 food101-gradient_ascent-c0-s0-i6-full GPU done
+Wed Dec 23 10:12:37 2026 food101-gradient_ascent-c0-s0-i7-full start
+Wed Dec 23 10:14:52 2026 food101-gradient_ascent-c0-s0-i7-full GPU done
+Wed Dec 23 10:14:52 2026 food101-gradient_ascent-c0-s0-i8-full start
+Wed Dec 23 10:17:06 2026 food101-gradient_ascent-c0-s0-i8-full GPU done
+Wed Dec 23 10:17:06 2026 food101-bad_teacher-c0-s0-i0-locked start
+Wed Dec 23 10:17:06 2026 train food101-bad_teacher-c0-s0-i0-locked {}
+Wed Dec 23 10:31:19 2026 food101-bad_teacher-c0-s0-i0-locked GPU done
+Wed Dec 23 10:31:19 2026 food101-bad_teacher-c0-s1-i0-locked start
+Wed Dec 23 10:31:19 2026 train food101-bad_teacher-c0-s1-i0-locked {}
+Wed Dec 23 10:52:26 2026 food101-bad_teacher-c0-s1-i0-locked GPU done
+Wed Dec 23 10:52:26 2026 food101-neggrad_plus-c0-s2-i2-locked start
+Wed Dec 23 10:52:26 2026 train food101-neggrad_plus-c0-s2-i2-locked {}
+Wed Dec 23 11:21:26 2026 food101-neggrad_plus-c0-s2-i2-locked GPU done
+Wed Dec 23 11:21:26 2026 food101-cross-c0-s0-i5-predictor start
+Wed Dec 23 11:21:26 2026 train food101-cross-c0-s0-i5-predictor {}
+Wed Dec 23 11:39:21 2026 food101-cross-c0-s0-i5-predictor GPU done
+Wed Dec 23 11:39:21 2026 food101-cross-c0-s0-i5-target start
+Wed Dec 23 11:39:21 2026 train food101-cross-c0-s0-i5-target {}
+Wed Dec 23 11:58:37 2026 food101-cross-c0-s0-i5-target GPU done
+Wed Dec 23 11:58:37 2026 food101-salun-c50-s0-i0-locked start
+Wed Dec 23 11:58:37 2026 train food101-salun-c50-s0-i0-locked {}
+Wed Dec 23 12:10:03 2026 food101-salun-c50-s0-i0-locked GPU done
+Wed Dec 23 12:10:03 2026 food101-scar-c50-s0-i7-locked start
+Wed Dec 23 12:10:03 2026 train food101-scar-c50-s0-i7-locked {}
+Wed Dec 23 12:27:42 2026 food101-scar-c50-s0-i7-locked GPU done
+Wed Dec 23 12:27:42 2026 food101-cross-c50-s0-i5-locked start
+Wed Dec 23 12:27:42 2026 train food101-cross-c50-s0-i5-locked {}
+Wed Dec 23 12:53:45 2026 food101-cross-c50-s0-i5-locked GPU done
+Wed Dec 23 12:53:46 2026 food101-scar-c13-s0-i7-locked start
+Wed Dec 23 12:53:46 2026 train food101-scar-c13-s0-i7-locked {}
+Wed Dec 23 13:11:22 2026 food101-scar-c13-s0-i7-locked GPU done
+Wed Dec 23 13:11:22 2026 food101-cross-c13-s0-i5-locked start
+Wed Dec 23 13:11:22 2026 train food101-cross-c13-s0-i5-locked {}
+Wed Dec 23 13:37:19 2026 food101-cross-c13-s0-i5-locked GPU done
+Wed Dec 23 13:37:19 2026 food101-scrub-c85-s0-i5-locked start
+Wed Dec 23 13:37:19 2026 train food101-scrub-c85-s0-i5-locked {}
+Wed Dec 23 13:54:40 2026 food101-scrub-c85-s0-i5-locked GPU done
+Wed Dec 23 13:54:40 2026 food101-retain_ft-c85-s0-i5-locked start
+Wed Dec 23 13:54:40 2026 train food101-retain_ft-c85-s0-i5-locked {}
+Wed Dec 23 14:11:43 2026 food101-retain_ft-c85-s0-i5-locked GPU done
+Wed Dec 23 14:11:43 2026 food101-salun-c22-s0-i0-locked start
+Wed Dec 23 14:11:43 2026 train food101-salun-c22-s0-i0-locked {}
+Wed Dec 23 14:23:06 2026 food101-salun-c22-s0-i0-locked GPU done
+Wed Dec 23 14:23:06 2026 food101-scar-c22-s0-i7-locked start
+Wed Dec 23 14:23:06 2026 train food101-scar-c22-s0-i7-locked {}
+Wed Dec 23 14:40:38 2026 food101-scar-c22-s0-i7-locked GPU done
+Wed Dec 23 14:40:38 2026 food101-cross-c22-s0-i5-locked start
+Wed Dec 23 14:40:38 2026 train food101-cross-c22-s0-i5-locked {}
+Wed Dec 23 15:06:36 2026 food101-cross-c22-s0-i5-locked GPU done
+Wed Dec 23 15:06:36 2026 food101-scrub-c44-s0-i5-locked start
+Wed Dec 23 15:06:36 2026 train food101-scrub-c44-s0-i5-locked {}
+Wed Dec 23 15:23:53 2026 food101-scrub-c44-s0-i5-locked GPU done
+Wed Dec 23 15:23:53 2026 food101-retain_ft-c44-s0-i5-locked start
+Wed Dec 23 15:23:53 2026 train food101-retain_ft-c44-s0-i5-locked {}
+Wed Dec 23 15:41:01 2026 food101-retain_ft-c44-s0-i5-locked GPU done
+Wed Dec 23 15:41:01 2026 food101-salun-c78-s0-i0-locked start
+Wed Dec 23 15:41:01 2026 train food101-salun-c78-s0-i0-locked {}
+Wed Dec 23 15:52:29 2026 food101-salun-c78-s0-i0-locked GPU done
+Wed Dec 23 15:52:29 2026 food101-scar-c78-s0-i7-locked start
+Wed Dec 23 15:52:29 2026 train food101-scar-c78-s0-i7-locked {}
+Wed Dec 23 16:10:01 2026 food101-scar-c78-s0-i7-locked GPU done
+Wed Dec 23 16:10:01 2026 food101-cross-c78-s0-i5-locked start
+Wed Dec 23 16:10:01 2026 train food101-cross-c78-s0-i5-locked {}
+Wed Dec 23 16:35:54 2026 food101-cross-c78-s0-i5-locked GPU done
+Wed Dec 23 16:35:54 2026 food101-scrub-c100-s0-i5-locked start
+Wed Dec 23 16:35:54 2026 train food101-scrub-c100-s0-i5-locked {}
+Wed Dec 23 16:53:12 2026 food101-scrub-c100-s0-i5-locked GPU done
+Wed Dec 23 16:53:12 2026 food101-retain_ft-c100-s0-i5-locked start
+Wed Dec 23 16:53:12 2026 train food101-retain_ft-c100-s0-i5-locked {}
+Wed Dec 23 17:10:17 2026 food101-retain_ft-c100-s0-i5-locked GPU done
+Wed Dec 23 17:10:17 2026 food101-salun-c21-s0-i0-locked start
+Wed Dec 23 17:10:17 2026 train food101-salun-c21-s0-i0-locked {}
+Wed Dec 23 17:21:45 2026 food101-salun-c21-s0-i0-locked GPU done
+Wed Dec 23 17:21:45 2026 food101-scar-c21-s0-i7-locked start
+Wed Dec 23 17:21:45 2026 train food101-scar-c21-s0-i7-locked {}
+Wed Dec 23 17:39:18 2026 food101-scar-c21-s0-i7-locked GPU done
+Wed Dec 23 17:39:18 2026 food101-cross-c21-s0-i5-locked start
+Wed Dec 23 17:39:18 2026 train food101-cross-c21-s0-i5-locked {}
+Wed Dec 23 18:05:20 2026 food101-cross-c21-s0-i5-locked GPU done
+Wed Dec 23 18:05:20 2026 food101-scrub-c62-s0-i5-locked start
+Wed Dec 23 18:05:20 2026 train food101-scrub-c62-s0-i5-locked {}
+Wed Dec 23 18:22:37 2026 food101-scrub-c62-s0-i5-locked GPU done
+Wed Dec 23 18:22:37 2026 food101-retain_ft-c62-s0-i5-locked start
+Wed Dec 23 18:22:37 2026 train food101-retain_ft-c62-s0-i5-locked {}
+Wed Dec 23 18:39:45 2026 food101-retain_ft-c62-s0-i5-locked GPU done
+Wed Dec 23 18:39:45 2026 food101-salun-c30-s0-i0-locked start
+Wed Dec 23 18:39:45 2026 train food101-salun-c30-s0-i0-locked {}
+Wed Dec 23 18:51:09 2026 food101-salun-c30-s0-i0-locked GPU done
+Wed Dec 23 18:51:09 2026 food101-scar-c30-s0-i7-locked start
+Wed Dec 23 18:51:09 2026 train food101-scar-c30-s0-i7-locked {}
+Wed Dec 23 19:08:39 2026 food101-scar-c30-s0-i7-locked GPU done
+Wed Dec 23 19:08:39 2026 food101-cross-c30-s0-i5-locked start
+Wed Dec 23 19:08:39 2026 train food101-cross-c30-s0-i5-locked {}
+Wed Dec 23 19:34:35 2026 food101-cross-c30-s0-i5-locked GPU done
+Wed Dec 23 19:34:35 2026 sun397-scrub-c0-s0-i0-full start
+Wed Dec 23 19:34:35 2026 train sun397-scrub-c0-s0-i0-full {}
+Wed Dec 23 19:47:04 2026 sun397-scrub-c0-s0-i0-full GPU done
+Wed Dec 23 19:47:04 2026 sun397-scar-c0-s0-i0-full start
+Wed Dec 23 19:47:04 2026 train sun397-scar-c0-s0-i2-full {40: 'sun397-scar-c0-s0-i0-full', 100: 'sun397-scar-c0-s0-i1-full'}
+Wed Dec 23 20:17:54 2026 sun397-scar-c0-s0-i0-full GPU done
+Wed Dec 23 20:17:54 2026 sun397-scar-c0-s0-i1-full start
+Wed Dec 23 20:26:31 2026 sun397-scar-c0-s0-i1-full GPU done
+Wed Dec 23 20:26:31 2026 sun397-scar-c0-s0-i2-full start
+Wed Dec 23 20:35:11 2026 sun397-scar-c0-s0-i2-full GPU done
+Wed Dec 23 20:35:11 2026 sun397-cross-c0-s0-i0-full start
+Wed Dec 23 20:35:11 2026 train sun397-cross-c0-s0-i2-full {40: 'sun397-cross-c0-s0-i0-full', 100: 'sun397-cross-c0-s0-i1-full'}
+Wed Dec 23 21:07:50 2026 sun397-cross-c0-s0-i0-full GPU done
+Wed Dec 23 21:07:50 2026 sun397-cross-c0-s0-i1-full start
+Wed Dec 23 21:16:26 2026 sun397-cross-c0-s0-i1-full GPU done
+Wed Dec 23 21:16:26 2026 sun397-cross-c0-s0-i2-full start
+Wed Dec 23 21:25:02 2026 sun397-cross-c0-s0-i2-full GPU done
+Wed Dec 23 21:25:02 2026 sun397-salun-c0-s0-i3-full start
+Wed Dec 23 21:25:02 2026 train sun397-salun-c0-s0-i5-full {40: 'sun397-salun-c0-s0-i3-full', 100: 'sun397-salun-c0-s0-i4-full'}
+Wed Dec 23 21:54:03 2026 sun397-salun-c0-s0-i3-full GPU done
+Wed Dec 23 21:54:03 2026 sun397-salun-c0-s0-i4-full start
+Wed Dec 23 22:02:40 2026 sun397-salun-c0-s0-i4-full GPU done
+Wed Dec 23 22:02:40 2026 sun397-salun-c0-s0-i5-full start
+Wed Dec 23 22:11:16 2026 sun397-salun-c0-s0-i5-full GPU done
+Wed Dec 23 22:11:16 2026 sun397-retain_ft-c0-s0-i3-full start
+Wed Dec 23 22:11:16 2026 train sun397-retain_ft-c0-s0-i5-full {40: 'sun397-retain_ft-c0-s0-i3-full', 100: 'sun397-retain_ft-c0-s0-i4-full'}
+Wed Dec 23 22:34:27 2026 sun397-retain_ft-c0-s0-i3-full GPU done
+Wed Dec 23 22:34:27 2026 sun397-retain_ft-c0-s0-i4-full start
+Wed Dec 23 22:43:05 2026 sun397-retain_ft-c0-s0-i4-full GPU done
+Wed Dec 23 22:43:05 2026 sun397-retain_ft-c0-s0-i5-full start
+Wed Dec 23 22:51:41 2026 sun397-retain_ft-c0-s0-i5-full GPU done
+Wed Dec 23 22:51:41 2026 sun397-scrub-c0-s0-i4-full start
+Wed Dec 23 22:51:41 2026 train sun397-scrub-c0-s0-i4-full {}
+Wed Dec 23 23:07:43 2026 sun397-scrub-c0-s0-i4-full GPU done
+Wed Dec 23 23:07:43 2026 sun397-scrub-c0-s0-i5-full start
+Wed Dec 23 23:07:43 2026 train sun397-scrub-c0-s0-i5-full {}
+Wed Dec 23 23:27:35 2026 sun397-scrub-c0-s0-i5-full GPU done
+Wed Dec 23 23:27:35 2026 sun397-scrub-c0-s0-i6-full start
+Wed Dec 23 23:27:35 2026 train sun397-scrub-c0-s0-i6-full {}
+Wed Dec 23 23:39:39 2026 sun397-scrub-c0-s0-i6-full GPU done
+Wed Dec 23 23:39:39 2026 sun397-scar-c0-s0-i6-full start
+Wed Dec 23 23:39:39 2026 train sun397-scar-c0-s0-i8-full {40: 'sun397-scar-c0-s0-i6-full', 100: 'sun397-scar-c0-s0-i7-full'}
+Thu Dec 24 00:07:54 2026 sun397-scar-c0-s0-i6-full GPU done
+Thu Dec 24 00:07:54 2026 sun397-scar-c0-s0-i7-full start
+Thu Dec 24 00:16:30 2026 sun397-scar-c0-s0-i7-full GPU done
+Thu Dec 24 00:16:30 2026 sun397-scar-c0-s0-i8-full start
+Thu Dec 24 00:25:06 2026 sun397-scar-c0-s0-i8-full GPU done
+Thu Dec 24 00:25:06 2026 sun397-cross-c0-s0-i6-full start
+Thu Dec 24 00:25:06 2026 train sun397-cross-c0-s0-i8-full {40: 'sun397-cross-c0-s0-i6-full', 100: 'sun397-cross-c0-s0-i7-full'}
+Thu Dec 24 00:55:09 2026 sun397-cross-c0-s0-i6-full GPU done
+Thu Dec 24 00:55:09 2026 sun397-cross-c0-s0-i7-full start
+Thu Dec 24 01:03:43 2026 sun397-cross-c0-s0-i7-full GPU done
+Thu Dec 24 01:03:43 2026 sun397-cross-c0-s0-i8-full start
+Thu Dec 24 01:12:18 2026 sun397-cross-c0-s0-i8-full GPU done
+Thu Dec 24 01:12:18 2026 sun397-salun-c0-s0-i8-locked start
+Thu Dec 24 01:12:18 2026 train sun397-salun-c0-s0-i8-locked {}
+Thu Dec 24 01:28:14 2026 sun397-salun-c0-s0-i8-locked GPU done
+Thu Dec 24 01:28:14 2026 sun397-retain_ft-c0-s0-i4-locked start
+Thu Dec 24 01:28:14 2026 train sun397-retain_ft-c0-s0-i4-locked {}
+Thu Dec 24 01:44:06 2026 sun397-retain_ft-c0-s0-i4-locked GPU done
+Thu Dec 24 01:44:06 2026 sun397-cross-c0-s0-i7-locked start
+Thu Dec 24 01:44:06 2026 train sun397-cross-c0-s0-i7-locked {}
+Thu Dec 24 01:59:53 2026 sun397-cross-c0-s0-i7-locked GPU done
+Thu Dec 24 01:59:53 2026 sun397-scrub-c0-s1-i3-locked start
+Thu Dec 24 01:59:53 2026 train sun397-scrub-c0-s1-i3-locked {}
+Thu Dec 24 02:23:42 2026 sun397-scrub-c0-s1-i3-locked GPU done
+Thu Dec 24 02:23:42 2026 sun397-scar-c0-s1-i8-locked start
+Thu Dec 24 02:23:42 2026 train sun397-scar-c0-s1-i8-locked {}
+Thu Dec 24 03:04:48 2026 sun397-scar-c0-s1-i8-locked GPU done
+Thu Dec 24 03:04:48 2026 sun397-salun-c0-s2-i8-locked start
+Thu Dec 24 03:04:48 2026 train sun397-salun-c0-s2-i8-locked {}
+Thu Dec 24 03:43:51 2026 sun397-salun-c0-s2-i8-locked GPU done
+Thu Dec 24 03:43:51 2026 sun397-scar-c0-s2-i8-locked start
+Thu Dec 24 03:43:51 2026 train sun397-scar-c0-s2-i8-locked {}
+Thu Dec 24 04:24:56 2026 sun397-scar-c0-s2-i8-locked GPU done
+Thu Dec 24 04:24:56 2026 sun397-cross-c0-s2-i7-locked start
+Thu Dec 24 04:24:56 2026 train sun397-cross-c0-s2-i7-locked {}
+Thu Dec 24 04:59:21 2026 sun397-cross-c0-s2-i7-locked GPU done
+Thu Dec 24 04:59:22 2026 sun397-bad_teacher-c0-s0-i0-full start
+Thu Dec 24 04:59:22 2026 train sun397-bad_teacher-c0-s0-i2-full {40: 'sun397-bad_teacher-c0-s0-i0-full', 100: 'sun397-bad_teacher-c0-s0-i1-full'}
+Thu Dec 24 05:35:15 2026 sun397-bad_teacher-c0-s0-i0-full GPU done
+Thu Dec 24 05:35:15 2026 sun397-bad_teacher-c0-s0-i1-full start
+Thu Dec 24 05:43:50 2026 sun397-bad_teacher-c0-s0-i1-full GPU done
+Thu Dec 24 05:43:50 2026 sun397-bad_teacher-c0-s0-i2-full start
+Thu Dec 24 05:52:25 2026 sun397-bad_teacher-c0-s0-i2-full GPU done
+Thu Dec 24 05:52:25 2026 sun397-bad_teacher-c0-s0-i3-full start
+Thu Dec 24 05:52:25 2026 train sun397-bad_teacher-c0-s0-i5-full {40: 'sun397-bad_teacher-c0-s0-i3-full', 100: 'sun397-bad_teacher-c0-s0-i4-full'}
+Thu Dec 24 06:24:48 2026 sun397-bad_teacher-c0-s0-i3-full GPU done
+Thu Dec 24 06:24:49 2026 sun397-bad_teacher-c0-s0-i4-full start
+Thu Dec 24 06:33:25 2026 sun397-bad_teacher-c0-s0-i4-full GPU done
+Thu Dec 24 06:33:25 2026 sun397-bad_teacher-c0-s0-i5-full start
+Thu Dec 24 06:42:03 2026 sun397-bad_teacher-c0-s0-i5-full GPU done
+Thu Dec 24 06:42:03 2026 sun397-neggrad_plus-c0-s0-i6-full start
+Thu Dec 24 06:42:03 2026 train sun397-neggrad_plus-c0-s0-i8-full {40: 'sun397-neggrad_plus-c0-s0-i6-full', 100: 'sun397-neggrad_plus-c0-s0-i7-full'}
+Thu Dec 24 07:08:21 2026 sun397-neggrad_plus-c0-s0-i6-full GPU done
+Thu Dec 24 07:08:21 2026 sun397-neggrad_plus-c0-s0-i7-full start
+Thu Dec 24 07:16:55 2026 sun397-neggrad_plus-c0-s0-i7-full GPU done
+Thu Dec 24 07:16:56 2026 sun397-neggrad_plus-c0-s0-i8-full start
+Thu Dec 24 07:25:31 2026 sun397-neggrad_plus-c0-s0-i8-full GPU done
+Thu Dec 24 07:25:31 2026 sun397-gradient_ascent-c0-s0-i6-full start
+Thu Dec 24 07:25:31 2026 train sun397-gradient_ascent-c0-s0-i8-full {40: 'sun397-gradient_ascent-c0-s0-i6-full', 100: 'sun397-gradient_ascent-c0-s0-i7-full'}
+Thu Dec 24 07:39:28 2026 sun397-gradient_ascent-c0-s0-i6-full GPU done
+Thu Dec 24 07:39:28 2026 sun397-gradient_ascent-c0-s0-i7-full start
+Thu Dec 24 07:48:00 2026 sun397-gradient_ascent-c0-s0-i7-full GPU done
+Thu Dec 24 07:48:00 2026 sun397-gradient_ascent-c0-s0-i8-full start
+Thu Dec 24 07:56:31 2026 sun397-gradient_ascent-c0-s0-i8-full GPU done
+Thu Dec 24 07:56:31 2026 sun397-cross-c0-s0-i7-predictor start
+Thu Dec 24 07:56:31 2026 train sun397-cross-c0-s0-i7-predictor {}
+Thu Dec 24 08:14:40 2026 sun397-cross-c0-s0-i7-predictor GPU done
+Thu Dec 24 08:14:40 2026 sun397-historical-c0-s0-i0-repeat start
+Thu Dec 24 08:41:46 2026 sun397-historical-c0-s0-i0-repeat GPU done
+Thu Dec 24 08:41:46 2026 sun397-historical-c0-s2-i0-repeat start
+Thu Dec 24 09:10:21 2026 sun397-historical-c0-s2-i0-repeat GPU done
+Thu Dec 24 09:10:21 2026 sun397-scrub-c358-s0-i3-locked start
+Thu Dec 24 09:10:21 2026 train sun397-scrub-c358-s0-i3-locked {}
+Thu Dec 24 09:22:45 2026 sun397-scrub-c358-s0-i3-locked GPU done
+Thu Dec 24 09:22:45 2026 sun397-scar-c358-s0-i8-locked start
+Thu Dec 24 09:22:45 2026 train sun397-scar-c358-s0-i8-locked {}
+Thu Dec 24 09:52:20 2026 sun397-scar-c358-s0-i8-locked GPU done
+Thu Dec 24 09:52:20 2026 sun397-bad_teacher-c0-s1-i0-locked start
+Thu Dec 24 09:52:20 2026 train sun397-bad_teacher-c0-s1-i0-locked {}
+Thu Dec 24 10:19:32 2026 sun397-bad_teacher-c0-s1-i0-locked GPU done
+Thu Dec 24 10:19:32 2026 sun397-cross-c358-s0-i7-locked start
+Thu Dec 24 10:19:32 2026 train sun397-cross-c358-s0-i7-locked {}
+Thu Dec 24 10:42:42 2026 sun397-cross-c358-s0-i7-locked GPU done
+Thu Dec 24 10:42:42 2026 sun397-scrub-c48-s0-i3-locked start
+Thu Dec 24 10:42:42 2026 train sun397-scrub-c48-s0-i3-locked {}
+Thu Dec 24 10:55:10 2026 sun397-scrub-c48-s0-i3-locked GPU done
+Thu Dec 24 10:55:11 2026 sun397-retain_ft-c48-s0-i4-locked start
+Thu Dec 24 10:55:11 2026 train sun397-retain_ft-c48-s0-i4-locked {}
+Thu Dec 24 11:12:27 2026 sun397-retain_ft-c48-s0-i4-locked GPU done
+Thu Dec 24 11:12:27 2026 sun397-cross-c48-s0-i7-locked start
+Thu Dec 24 11:12:27 2026 train sun397-cross-c48-s0-i7-locked {}
+Thu Dec 24 11:35:36 2026 sun397-cross-c48-s0-i7-locked GPU done
+Thu Dec 24 11:35:36 2026 sun397-scrub-c24-s0-i3-locked start
+Thu Dec 24 11:35:36 2026 train sun397-scrub-c24-s0-i3-locked {}
+Thu Dec 24 11:47:58 2026 sun397-scrub-c24-s0-i3-locked GPU done
+Thu Dec 24 11:47:58 2026 sun397-scar-c24-s0-i8-locked start
+Thu Dec 24 11:47:58 2026 train sun397-scar-c24-s0-i8-locked {}
+Thu Dec 24 12:17:37 2026 sun397-scar-c24-s0-i8-locked GPU done
+Thu Dec 24 12:17:38 2026 sun397-salun-c220-s0-i8-locked start
+Thu Dec 24 12:17:38 2026 train sun397-salun-c220-s0-i8-locked {}
+Thu Dec 24 12:44:32 2026 sun397-salun-c220-s0-i8-locked GPU done
+Thu Dec 24 12:44:32 2026 sun397-retain_ft-c220-s0-i4-locked start
+Thu Dec 24 12:44:32 2026 train sun397-retain_ft-c220-s0-i4-locked {}
+Thu Dec 24 13:01:44 2026 sun397-retain_ft-c220-s0-i4-locked GPU done
+Thu Dec 24 13:01:44 2026 sun397-cross-c220-s0-i7-locked start
+Thu Dec 24 13:01:44 2026 train sun397-cross-c220-s0-i7-locked {}
+Thu Dec 24 13:24:54 2026 sun397-cross-c220-s0-i7-locked GPU done
+Thu Dec 24 13:24:54 2026 sun397-scrub-c51-s0-i3-locked start
+Thu Dec 24 13:24:54 2026 train sun397-scrub-c51-s0-i3-locked {}
+Thu Dec 24 13:37:19 2026 sun397-scrub-c51-s0-i3-locked GPU done
+Thu Dec 24 13:37:19 2026 sun397-scar-c51-s0-i8-locked start
+Thu Dec 24 13:37:19 2026 train sun397-scar-c51-s0-i8-locked {}
+Thu Dec 24 14:07:02 2026 sun397-scar-c51-s0-i8-locked GPU done
+Thu Dec 24 14:07:02 2026 sun397-salun-c118-s0-i8-locked start
+Thu Dec 24 14:07:02 2026 train sun397-salun-c118-s0-i8-locked {}
+Thu Dec 24 14:34:41 2026 sun397-salun-c118-s0-i8-locked GPU done
+Thu Dec 24 14:34:41 2026 sun397-retain_ft-c118-s0-i4-locked start
+Thu Dec 24 14:34:41 2026 train sun397-retain_ft-c118-s0-i4-locked {}
+Thu Dec 24 14:52:00 2026 sun397-retain_ft-c118-s0-i4-locked GPU done
+Thu Dec 24 14:52:00 2026 sun397-cross-c118-s0-i7-locked start
+Thu Dec 24 14:52:00 2026 train sun397-cross-c118-s0-i7-locked {}
+Thu Dec 24 15:15:13 2026 sun397-cross-c118-s0-i7-locked GPU done
+Thu Dec 24 15:15:13 2026 sun397-scrub-c315-s0-i3-locked start
+Thu Dec 24 15:15:13 2026 train sun397-scrub-c315-s0-i3-locked {}
+Thu Dec 24 15:27:44 2026 sun397-scrub-c315-s0-i3-locked GPU done
+Thu Dec 24 15:27:44 2026 sun397-scar-c315-s0-i8-locked start
+Thu Dec 24 15:27:44 2026 train sun397-scar-c315-s0-i8-locked {}
+Thu Dec 24 15:57:30 2026 sun397-scar-c315-s0-i8-locked GPU done
+Thu Dec 24 15:57:31 2026 sun397-salun-c90-s0-i8-locked start
+Thu Dec 24 15:57:31 2026 train sun397-salun-c90-s0-i8-locked {}
+Thu Dec 24 16:24:39 2026 sun397-salun-c90-s0-i8-locked GPU done
+Thu Dec 24 16:24:39 2026 sun397-retain_ft-c90-s0-i4-locked start
+Thu Dec 24 16:24:39 2026 train sun397-retain_ft-c90-s0-i4-locked {}
+Thu Dec 24 16:41:55 2026 sun397-retain_ft-c90-s0-i4-locked GPU done
+Thu Dec 24 16:41:55 2026 sun397-cross-c90-s0-i7-locked start
+Thu Dec 24 16:41:55 2026 train sun397-cross-c90-s0-i7-locked {}
+Thu Dec 24 17:05:00 2026 sun397-cross-c90-s0-i7-locked GPU done
+Thu Dec 24 17:05:00 2026 sun397-scrub-c61-s0-i3-locked start
+Thu Dec 24 17:05:00 2026 train sun397-scrub-c61-s0-i3-locked {}
+Thu Dec 24 17:17:23 2026 sun397-scrub-c61-s0-i3-locked GPU done
+Thu Dec 24 17:17:24 2026 sun397-scar-c61-s0-i8-locked start
+Thu Dec 24 17:17:24 2026 train sun397-scar-c61-s0-i8-locked {}
+Thu Dec 24 17:47:03 2026 sun397-scar-c61-s0-i8-locked GPU done
+Thu Dec 24 17:47:03 2026 sun397-salun-c376-s0-i8-locked start
+Thu Dec 24 17:47:03 2026 train sun397-salun-c376-s0-i8-locked {}
+Thu Dec 24 18:14:20 2026 sun397-salun-c376-s0-i8-locked GPU done
+Thu Dec 24 18:14:20 2026 sun397-retain_ft-c376-s0-i4-locked start
+Thu Dec 24 18:14:20 2026 train sun397-retain_ft-c376-s0-i4-locked {}
+Thu Dec 24 18:31:35 2026 sun397-retain_ft-c376-s0-i4-locked GPU done
+Thu Dec 24 18:31:35 2026 sun397-cross-c376-s0-i7-locked start
+Thu Dec 24 18:31:35 2026 train sun397-cross-c376-s0-i7-locked {}
+Thu Dec 24 18:54:42 2026 sun397-cross-c376-s0-i7-locked GPU done
+Thu Dec 24 18:54:42 2026 tinyimagenet-sure-c0-s0-i3-full start
+Thu Dec 24 18:54:42 2026 train tinyimagenet-sure-c0-s0-i5-full {40: 'tinyimagenet-sure-c0-s0-i3-full', 100: 'tinyimagenet-sure-c0-s0-i4-full'}
+Thu Dec 24 19:13:14 2026 tinyimagenet-sure-c0-s0-i3-full GPU done
+Thu Dec 24 19:13:14 2026 tinyimagenet-sure-c0-s0-i4-full start
+Thu Dec 24 19:17:23 2026 tinyimagenet-sure-c0-s0-i4-full GPU done
+Thu Dec 24 19:17:23 2026 tinyimagenet-sure-c0-s0-i5-full start
+Thu Dec 24 19:21:32 2026 tinyimagenet-sure-c0-s0-i5-full GPU done
+Thu Dec 24 19:21:32 2026 food101-sure-c0-s0-i0-full start
+Thu Dec 24 19:21:32 2026 train food101-sure-c0-s0-i2-full {40: 'food101-sure-c0-s0-i0-full', 100: 'food101-sure-c0-s0-i1-full'}
+Thu Dec 24 19:38:40 2026 food101-sure-c0-s0-i0-full GPU done
+Thu Dec 24 19:38:40 2026 food101-sure-c0-s0-i1-full start
+Thu Dec 24 19:40:55 2026 food101-sure-c0-s0-i1-full GPU done
+Thu Dec 24 19:40:55 2026 food101-sure-c0-s0-i2-full start
+Thu Dec 24 19:43:11 2026 food101-sure-c0-s0-i2-full GPU done
+Thu Dec 24 19:43:11 2026 tinyimagenet-sure-c0-s0-i0-locked start
+Thu Dec 24 19:43:11 2026 train tinyimagenet-sure-c0-s0-i0-locked {}
+Thu Dec 24 19:54:33 2026 tinyimagenet-sure-c0-s0-i0-locked GPU done
+Thu Dec 24 19:54:33 2026 tinyimagenet-sure-c0-s1-i0-locked start
+Thu Dec 24 19:54:33 2026 train tinyimagenet-sure-c0-s1-i0-locked {}
+Thu Dec 24 20:11:39 2026 tinyimagenet-sure-c0-s1-i0-locked GPU done
+Thu Dec 24 20:11:39 2026 food101-sure-c0-s0-i6-full start
+Thu Dec 24 20:11:39 2026 train food101-sure-c0-s0-i8-full {40: 'food101-sure-c0-s0-i6-full', 100: 'food101-sure-c0-s0-i7-full'}
+Thu Dec 24 20:28:37 2026 food101-sure-c0-s0-i6-full GPU done
+Thu Dec 24 20:28:38 2026 food101-sure-c0-s0-i7-full start
+Thu Dec 24 20:30:53 2026 food101-sure-c0-s0-i7-full GPU done
+Thu Dec 24 20:30:53 2026 food101-sure-c0-s0-i8-full start
+Thu Dec 24 20:33:09 2026 food101-sure-c0-s0-i8-full GPU done
+Thu Dec 24 20:33:09 2026 sun397-sure-c0-s0-i3-full start
+Thu Dec 24 20:33:09 2026 train sun397-sure-c0-s0-i5-full {40: 'sun397-sure-c0-s0-i3-full', 100: 'sun397-sure-c0-s0-i4-full'}
+Thu Dec 24 20:59:16 2026 sun397-sure-c0-s0-i3-full GPU done
+Thu Dec 24 20:59:16 2026 sun397-sure-c0-s0-i4-full start
+Thu Dec 24 21:07:52 2026 sun397-sure-c0-s0-i4-full GPU done
+Thu Dec 24 21:07:52 2026 sun397-sure-c0-s0-i5-full start
+Thu Dec 24 21:16:25 2026 sun397-sure-c0-s0-i5-full GPU done
+Thu Dec 24 21:16:25 2026 food101-sure-c0-s2-i6-locked start
+Thu Dec 24 21:16:25 2026 train food101-sure-c0-s2-i6-locked {}
+Thu Dec 24 21:35:27 2026 food101-sure-c0-s2-i6-locked GPU done
+Thu Dec 24 21:35:27 2026 tinyimagenet-cross-c127-s0-i8-same start
+Thu Dec 24 21:35:27 2026 train tinyimagenet-cross-c127-s0-i8-same {}
+Thu Dec 24 21:59:54 2026 tinyimagenet-cross-c127-s0-i8-same GPU done
+Thu Dec 24 21:59:54 2026 tinyimagenet-cross-c127-s0-i8-rho0 start
+Thu Dec 24 21:59:54 2026 train tinyimagenet-cross-c127-s0-i8-rho0 {}
+Thu Dec 24 22:21:39 2026 tinyimagenet-cross-c127-s0-i8-rho0 GPU done
+Thu Dec 24 22:21:39 2026 tinyimagenet-cross-c127-s0-i8-linear start
+Thu Dec 24 22:21:39 2026 train tinyimagenet-cross-c127-s0-i8-linear {}
+Thu Dec 24 22:43:18 2026 tinyimagenet-cross-c127-s0-i8-linear GPU done
+Thu Dec 24 22:43:18 2026 tinyimagenet-cross-c127-s0-i8-nommd start
+Thu Dec 24 22:43:18 2026 train tinyimagenet-cross-c127-s0-i8-nommd {}
+Thu Dec 24 23:04:48 2026 tinyimagenet-cross-c127-s0-i8-nommd GPU done
+Thu Dec 24 23:04:48 2026 sun397-sure-c0-s1-i2-locked start
+Thu Dec 24 23:04:48 2026 train sun397-sure-c0-s1-i2-locked {}
+Thu Dec 24 23:41:21 2026 sun397-sure-c0-s1-i2-locked GPU done
+Thu Dec 24 23:41:21 2026 tinyimagenet-cross-c127-s0-i8-noloo start
+Thu Dec 24 23:41:21 2026 train tinyimagenet-cross-c127-s0-i8-noloo {}
+Fri Dec 25 00:03:01 2026 tinyimagenet-cross-c127-s0-i8-noloo GPU done
+Fri Dec 25 00:03:02 2026 tinyimagenet-cross-c127-s0-i8-noce start
+Fri Dec 25 00:03:02 2026 train tinyimagenet-cross-c127-s0-i8-noce {}
+Fri Dec 25 00:24:33 2026 tinyimagenet-cross-c127-s0-i8-noce GPU done
+Fri Dec 25 00:24:34 2026 tinyimagenet-cross-c49-s0-i8-same start
+Fri Dec 25 00:24:34 2026 train tinyimagenet-cross-c49-s0-i8-same {}
+Fri Dec 25 00:48:49 2026 tinyimagenet-cross-c49-s0-i8-same GPU done
+Fri Dec 25 00:48:49 2026 tinyimagenet-cross-c49-s0-i8-rho1 start
+Fri Dec 25 00:48:49 2026 train tinyimagenet-cross-c49-s0-i8-rho1 {}
+Fri Dec 25 01:10:18 2026 tinyimagenet-cross-c49-s0-i8-rho1 GPU done
+Fri Dec 25 01:10:18 2026 tinyimagenet-cross-c49-s0-i8-uniform start
+Fri Dec 25 01:10:18 2026 train tinyimagenet-cross-c49-s0-i8-uniform {}
+Fri Dec 25 01:31:52 2026 tinyimagenet-cross-c49-s0-i8-uniform GPU done
+Fri Dec 25 01:31:52 2026 tinyimagenet-cross-c49-s0-i8-noloo start
+Fri Dec 25 01:31:52 2026 train tinyimagenet-cross-c49-s0-i8-noloo {}
+Fri Dec 25 01:53:25 2026 tinyimagenet-cross-c49-s0-i8-noloo GPU done
+Fri Dec 25 01:53:25 2026 tinyimagenet-cross-c49-s0-i8-noce start
+Fri Dec 25 01:53:25 2026 train tinyimagenet-cross-c49-s0-i8-noce {}
+Fri Dec 25 02:15:05 2026 tinyimagenet-cross-c49-s0-i8-noce GPU done
+Fri Dec 25 02:15:05 2026 tinyimagenet-cross-c24-s0-i8-rho0 start
+Fri Dec 25 02:15:05 2026 train tinyimagenet-cross-c24-s0-i8-rho0 {}
+Fri Dec 25 02:38:59 2026 tinyimagenet-cross-c24-s0-i8-rho0 GPU done
+Fri Dec 25 02:38:59 2026 tinyimagenet-cross-c24-s0-i8-linear start
+Fri Dec 25 02:38:59 2026 train tinyimagenet-cross-c24-s0-i8-linear {}
+Fri Dec 25 03:00:41 2026 tinyimagenet-cross-c24-s0-i8-linear GPU done
+Fri Dec 25 03:00:42 2026 tinyimagenet-cross-c24-s0-i8-nommd start
+Fri Dec 25 03:00:42 2026 train tinyimagenet-cross-c24-s0-i8-nommd {}
+Fri Dec 25 03:22:12 2026 tinyimagenet-cross-c24-s0-i8-nommd GPU done
+Fri Dec 25 03:22:12 2026 tinyimagenet-cross-c24-s0-i8-nomargin start
+Fri Dec 25 03:22:12 2026 train tinyimagenet-cross-c24-s0-i8-nomargin {}
+Fri Dec 25 03:43:44 2026 tinyimagenet-cross-c24-s0-i8-nomargin GPU done
+Fri Dec 25 03:43:44 2026 tinyimagenet-cross-c24-s0-i8-frozen start
+Fri Dec 25 03:43:44 2026 train tinyimagenet-cross-c24-s0-i8-frozen {}
+Fri Dec 25 04:02:09 2026 tinyimagenet-cross-c24-s0-i8-frozen GPU done
+Fri Dec 25 04:02:10 2026 food101-cross-c50-s0-i5-same start
+Fri Dec 25 04:02:10 2026 train food101-cross-c50-s0-i5-same {}
+Fri Dec 25 04:28:17 2026 food101-cross-c50-s0-i5-same GPU done
+Fri Dec 25 04:28:18 2026 food101-cross-c50-s0-i5-rho1 start
+Fri Dec 25 04:28:18 2026 train food101-cross-c50-s0-i5-rho1 {}
+Fri Dec 25 04:51:55 2026 food101-cross-c50-s0-i5-rho1 GPU done
+Fri Dec 25 04:51:55 2026 food101-cross-c50-s0-i5-uniform start
+Fri Dec 25 04:51:55 2026 train food101-cross-c50-s0-i5-uniform {}
+Fri Dec 25 05:15:28 2026 food101-cross-c50-s0-i5-uniform GPU done
+Fri Dec 25 05:15:28 2026 food101-cross-c50-s0-i5-noloo start
+Fri Dec 25 05:15:28 2026 train food101-cross-c50-s0-i5-noloo {}
+Fri Dec 25 05:39:00 2026 food101-cross-c50-s0-i5-noloo GPU done
+Fri Dec 25 05:39:00 2026 food101-cross-c50-s0-i5-noce start
+Fri Dec 25 05:39:00 2026 train food101-cross-c50-s0-i5-noce {}
+Fri Dec 25 06:02:42 2026 food101-cross-c50-s0-i5-noce GPU done
+Fri Dec 25 06:02:42 2026 food101-cross-c13-s0-i5-rho0 start
+Fri Dec 25 06:02:42 2026 train food101-cross-c13-s0-i5-rho0 {}
+Fri Dec 25 06:26:19 2026 food101-cross-c13-s0-i5-rho0 GPU done
+Fri Dec 25 06:26:19 2026 food101-cross-c13-s0-i5-linear start
+Fri Dec 25 06:26:19 2026 train food101-cross-c13-s0-i5-linear {}
+Fri Dec 25 06:49:57 2026 food101-cross-c13-s0-i5-linear GPU done
+Fri Dec 25 06:49:57 2026 food101-cross-c13-s0-i5-nommd start
+Fri Dec 25 06:49:57 2026 train food101-cross-c13-s0-i5-nommd {}
+Fri Dec 25 07:13:32 2026 food101-cross-c13-s0-i5-nommd GPU done
+Fri Dec 25 07:13:32 2026 food101-cross-c13-s0-i5-noloo start
+Fri Dec 25 07:13:32 2026 train food101-cross-c13-s0-i5-noloo {}
+Fri Dec 25 07:37:05 2026 food101-cross-c13-s0-i5-noloo GPU done
+Fri Dec 25 07:37:05 2026 food101-cross-c13-s0-i5-noce start
+Fri Dec 25 07:37:05 2026 train food101-cross-c13-s0-i5-noce {}
+Fri Dec 25 08:00:52 2026 food101-cross-c13-s0-i5-noce GPU done
+Fri Dec 25 08:00:52 2026 food101-cross-c85-s0-i5-rho0 start
+Fri Dec 25 08:00:52 2026 train food101-cross-c85-s0-i5-rho0 {}
+Fri Dec 25 08:24:37 2026 food101-cross-c85-s0-i5-rho0 GPU done
+Fri Dec 25 08:24:37 2026 food101-cross-c85-s0-i5-linear start
+Fri Dec 25 08:24:37 2026 train food101-cross-c85-s0-i5-linear {}
+Fri Dec 25 08:48:11 2026 food101-cross-c85-s0-i5-linear GPU done
+Fri Dec 25 08:48:11 2026 food101-cross-c85-s0-i5-nommd start
+Fri Dec 25 08:48:11 2026 train food101-cross-c85-s0-i5-nommd {}
+Fri Dec 25 09:11:49 2026 food101-cross-c85-s0-i5-nommd GPU done
+Fri Dec 25 09:11:49 2026 food101-cross-c85-s0-i5-nomargin start
+Fri Dec 25 09:11:49 2026 train food101-cross-c85-s0-i5-nomargin {}
+Fri Dec 25 09:35:28 2026 food101-cross-c85-s0-i5-nomargin GPU done
+Fri Dec 25 09:35:28 2026 food101-cross-c85-s0-i5-frozen start
+Fri Dec 25 09:35:28 2026 train food101-cross-c85-s0-i5-frozen {}
+Fri Dec 25 09:56:04 2026 food101-cross-c85-s0-i5-frozen GPU done
+Fri Dec 25 09:56:04 2026 sun397-cross-c358-s0-i7-same start
+Fri Dec 25 09:56:04 2026 train sun397-cross-c358-s0-i7-same {}
+Fri Dec 25 10:19:07 2026 sun397-cross-c358-s0-i7-same GPU done
+Fri Dec 25 10:19:07 2026 sun397-cross-c358-s0-i7-rho1 start
+Fri Dec 25 10:19:07 2026 train sun397-cross-c358-s0-i7-rho1 {}
+Fri Dec 25 10:40:42 2026 sun397-cross-c358-s0-i7-rho1 GPU done
+Fri Dec 25 10:40:42 2026 sun397-cross-c358-s0-i7-uniform start
+Fri Dec 25 10:40:42 2026 train sun397-cross-c358-s0-i7-uniform {}
+Fri Dec 25 11:02:27 2026 sun397-cross-c358-s0-i7-uniform GPU done
+Fri Dec 25 11:02:27 2026 sun397-cross-c358-s0-i7-noloo start
+Fri Dec 25 11:02:27 2026 train sun397-cross-c358-s0-i7-noloo {}
+Fri Dec 25 11:24:05 2026 sun397-cross-c358-s0-i7-noloo GPU done
+Fri Dec 25 11:24:06 2026 sun397-cross-c358-s0-i7-noce start
+Fri Dec 25 11:24:06 2026 train sun397-cross-c358-s0-i7-noce {}
+Fri Dec 25 11:45:43 2026 sun397-cross-c358-s0-i7-noce GPU done
+Fri Dec 25 11:45:43 2026 sun397-cross-c48-s0-i7-rho0 start
+Fri Dec 25 11:45:43 2026 train sun397-cross-c48-s0-i7-rho0 {}
+Fri Dec 25 12:08:17 2026 sun397-cross-c48-s0-i7-rho0 GPU done
+Fri Dec 25 12:08:17 2026 sun397-cross-c48-s0-i7-rho1 start
+Fri Dec 25 12:08:17 2026 train sun397-cross-c48-s0-i7-rho1 {}
+Fri Dec 25 12:30:01 2026 sun397-cross-c48-s0-i7-rho1 GPU done
+Fri Dec 25 12:30:01 2026 sun397-cross-c48-s0-i7-uniform start
+Fri Dec 25 12:30:01 2026 train sun397-cross-c48-s0-i7-uniform {}
+Fri Dec 25 12:51:46 2026 sun397-cross-c48-s0-i7-uniform GPU done
+Fri Dec 25 12:51:46 2026 sun397-cross-c48-s0-i7-noloo start
+Fri Dec 25 12:51:46 2026 train sun397-cross-c48-s0-i7-noloo {}
+Fri Dec 25 13:13:24 2026 sun397-cross-c48-s0-i7-noloo GPU done
+Fri Dec 25 13:13:24 2026 sun397-cross-c48-s0-i7-noce start
+Fri Dec 25 13:13:24 2026 train sun397-cross-c48-s0-i7-noce {}
+Fri Dec 25 13:35:07 2026 sun397-cross-c48-s0-i7-noce GPU done
+Fri Dec 25 13:35:08 2026 sun397-cross-c24-s0-i7-rho0 start
+Fri Dec 25 13:35:08 2026 train sun397-cross-c24-s0-i7-rho0 {}
+Fri Dec 25 13:56:49 2026 sun397-cross-c24-s0-i7-rho0 GPU done
+Fri Dec 25 13:56:49 2026 sun397-cross-c24-s0-i7-rho1 start
+Fri Dec 25 13:56:49 2026 train sun397-cross-c24-s0-i7-rho1 {}
+Fri Dec 25 14:18:28 2026 sun397-cross-c24-s0-i7-rho1 GPU done
+Fri Dec 25 14:18:28 2026 sun397-cross-c24-s0-i7-uniform start
+Fri Dec 25 14:18:28 2026 train sun397-cross-c24-s0-i7-uniform {}
+Fri Dec 25 14:40:07 2026 sun397-cross-c24-s0-i7-uniform GPU done
+Fri Dec 25 14:40:07 2026 sun397-cross-c24-s0-i7-noloo start
+Fri Dec 25 14:40:07 2026 train sun397-cross-c24-s0-i7-noloo {}
+Fri Dec 25 15:01:49 2026 sun397-cross-c24-s0-i7-noloo GPU done
+Fri Dec 25 15:01:49 2026 sun397-cross-c24-s0-i7-noce start
+Fri Dec 25 15:01:49 2026 train sun397-cross-c24-s0-i7-noce {}
+Fri Dec 25 15:23:33 2026 sun397-cross-c24-s0-i7-noce GPU done

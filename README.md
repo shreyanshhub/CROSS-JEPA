@@ -2,19 +2,43 @@
 
 Code and structured experiment logs for *What Remains in a Masked Prediction? Class Unlearning in I-JEPA*.
 
-The training entry point is [score_v2.py](cpt_jepa/score_v2.py). The function `crossfit` fits a reader on one fold and scores the other. `score_v2` combines its loss with the retention and forgetting terms. The original logs identify CROSS-JEPA as `SCORE_JEPA_v2_rank`. The `noRank` ablation sets the rank weight to zero. The [baseline module](cpt_jepa/whole_baselines.py) adapts seven objectives to I-JEPA.
+CROSS-JEPA asks whether a class distinction learned on one half of a batch transfers to the other half. The objective edits the context encoder, predictor and target encoder. See [the implementation](review/cross.py), [training arguments](review/train.py), [baseline adaptations](review/baselines.py) and [evaluation](review/eval.py).
 
-## Revision study
+## Reproduce the analysis
 
-The original comparison used different tuning rules. Treat it as historical. [The frozen protocol](review/PROTOCOL.md) and [class draw](review/plan.json) define the new comparison. [Source probe checks](review/evidence/source) support the wider grid. [Box coverage](review/evidence/coverage.json) gives counts before any hidden-object classification. The [corrected historical results](review/archive.txt) separate fixed source classifiers from deployed classifiers and include No edit.
+From the repository root with Python 3.10+, NumPy and Matplotlib installed, run
 
-Run `python3 review/configure.py` to generate isolated training modules. The container wrapper expects a prepared original workspace at `$HOME/cpt-jepa` with the original caches and image data. Create review_run, run review.probes for each dataset followed by review.source and review.boxes via `bash review/container.sh cpu MODULE [DATASET]`. Run review.leace once per dataset. Launch the [accelerated GPU and CPU workers](review/THROUGHPUT.md). Touch review_run/pause_fast to pause new GPU dispatch after the current task. Inspect review_run/state for failures. Run `bash review/container.sh cpu review.summarize` for complete seed groups, class intervals and plots. Empty groups are pending. A failed retention constraint is reported as infeasible. Temporary checkpoints and features are retired after use, with a bounded cache for possible validation winners.
+```sh
+python3 verify.py
+python3 study_plots.py
+python3 -m unittest review.test_review
+```
+
+The analysis uses only [the released reports](evidence/runs). No model download or GPU is needed. The verifier checks class sampling, all 243 validation candidates, branch scores, training hashes, selected schedules and attack checkpoint identities. It writes [CSV tables](evidence/statistics). The plotting script creates [four vector figures](evidence/study.pdf). The reports contain aggregate predictions, so verification starts at the reported branch accuracies. A clean reproduction of image-level predictions requires data and weights.
+
+| Initial request | Fresh ERB | FA | RA | Additional classes, ERB |
+|---|---:|---:|---:|---:|
+| Tiny ImageNet, goldfish | 67.53 | 33.78 | 72.05 | 69.29 |
+| Food-101, pizza | 70.93 | 16.04 | 61.89 | 70.57 |
+| SUN397, outdoor church | 60.69 | 41.30 | 63.70 | 63.35 |
+
+Initial requests average three seeds after selection. The additional column averages ten separate classes per dataset at seed zero. Fresh ERB is the harmonic mean of 100 minus FA and RA, computed per branch before averaging. Fixed uses source heads. Deployed uses returned heads. Fresh fits a new probe. LEACE operates on features only and scores 61.31 on the initial SUN397 request. Full weight recovery reaches mean joint AUROC 0.973 after 100 updates. The evidence does not establish deletion or privacy.
+
+- [Plan](review/plan.json), [protocol](review/PROTOCOL.md), [validation grid](evidence/statistics/grid.csv) and [selection](evidence/statistics/selection.csv). The method must pass the three-point fresh retention bound on every branch. Empty selected indices mean no eligible setting.
+- [Seed means](evidence/statistics/means.csv), [sample deviations](evidence/statistics/sd.csv) and [individual seeds](evidence/statistics/seeds.csv) include three readouts, source and edited token fidelity, retained-only prediction and the Tiny ImageNet object controls. Missing cells indicate an inapplicable or unmeasured outcome.
+- [Individual requests](evidence/statistics/classes.csv), [class summaries](evidence/statistics/class_summary.csv) and [paired differences](evidence/statistics/paired.csv). Confidence intervals use 20,000 paired bootstrap samples. Two-sided sign-flip tests use the absolute mean, with Holm correction over 11 eligible comparisons. SCAR did not qualify on Tiny ImageNet.
+- [Component edits](evidence/statistics/components.csv), [loss variants](evidence/statistics/ablations.csv) and [ablation effects](evidence/statistics/ablation_effects.csv). Intervals resample three requests per dataset. The ten ablation tests form a separate Holm family.
+- [Recovery by output](evidence/statistics/recovery.csv) includes the frozen nonlinear probe and five weight-attack measurements. [Probe sensitivity](evidence/statistics/sensitivity.csv) uses separate fixed checkpoints and must not be pooled with the matched study.
+
+## Training and evaluation
+
+The three training modules are included. The optional generator `python3 review/configure.py` rebuilds them from the base sources. The container wrapper expects a prepared original workspace at `$HOME/cpt-jepa` with the original caches and image data. Create review_run, run review.probes for each dataset followed by review.source and review.boxes via `bash review/container.sh cpu MODULE [DATASET]`. Run review.leace once per dataset. Launch the [accelerated GPU and CPU workers](review/THROUGHPUT.md). Touch review_run/pause_fast to pause new GPU dispatch after the current task. Inspect review_run/state for failures. Run `bash review/container.sh cpu review.summarize` for complete seed groups, class intervals and plots. Empty groups are pending. A failed retention constraint is reported as infeasible. Temporary checkpoints and features are retired after use, with a bounded cache for possible validation winners.
 
 The SURE adaptation follows [Sepahvand et al.](https://proceedings.iclr.cc/paper_files/paper/2025/hash/26c233f48fb05bbd52a520e4bb9e3760-Abstract-Conference.html). No official implementation was identified. Reserve one fifth of calibration (seed 829) as the independent domain, with no validation or test images. Each update uses 24 forget, 24 independent and 72 retained samples. Three 256-hidden-unit ReLU discriminators receive a reversed feature gradient of unit strength. Combine balanced domain BCE with retained CE. LEACE uses a binary rank-one covariance projection fitted on calibration per output, with no weight change. A weight attacker can simply discard this transform. The weight attack starts with new random heads, so step zero differs from the fresh multiclass probe. The object study uses only eligible annotated images. Fidelity includes all requested images and 1,000 retained images drawn with seed 829.
 
 ## Inspect the archived runs
 
-Run `python3 verify.py` from the repository root with Python 3.10 or newer. It pairs the archived holdout evaluations with training records by checkpoint hash, recomputes FA, RA and ERB per branch and prints seed means and sample deviations. No model download is needed. With NumPy and Matplotlib installed, `python3 plots.py` recreates the penalty, training, branch and sequential plots.
+Run `python3 verify_archive.py` from the repository root with Python 3.10 or newer. It pairs the archived holdout evaluations with training records by checkpoint hash, recomputes FA, RA and ERB per branch and prints seed means and sample deviations. No model download is needed. With NumPy and Matplotlib installed, `python3 plots.py` recreates the penalty, training, branch and sequential plots.
 
 - [Training](logs/v2) and [baseline training](logs/whole_baselines) contain per-step losses and run reports. The [classification logs](logs/whole_classification) contain branch metrics. Use folders ending in `-holdout` for evaluation.
 - [Selection](logs/queue/selection.json) records the validation choices. [Search logs](logs/queue/validation) record candidate configurations.
@@ -49,4 +73,4 @@ SCAR requires the ImageNet-R calibration split. Generate the external manifest w
 
 The measurements concern access to a class through the model's features. Recovery with weight updates remains possible. The scratch model is a short benchmark-level control and cannot establish deletion from the original pretraining corpus.
 
-[Review status and changes to claims](review/STATUS.md) distinguish completed measurements from queue entries. Run `python3 -m unittest review.test_review` with NumPy for selection and evidence tests. The optional `python3 -m review.refresh` refreshes analysis after new reports. The separate sensitivity analysis uses `bash review/container.sh cpu review.reprobe` for archived baseline caches. The historical CROSS-JEPA sensitivity job reads the original weights from `$HOME/SCORE_JEPA_v2_rank` in read-only mode. These refits cannot change the configuration selected for a new run.
+[Evidence index and limitations](review/STATUS.md)

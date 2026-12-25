@@ -50,5 +50,9 @@ def main():
                 if m in plan['methods'][:5]:
                     x=[get(c,0) for c in classes]
                     if None not in x:values[m]=np.array(x)
-            if len(values)==5:paired(d,classes,plan['methods'][:5],values,dest)
+            decisions={m:lock(d,m) for m in plan['methods'][:5]}
+            if any(i is None for i in decisions.values()):continue
+            eligible=[m for m,i in decisions.items() if i>=0]
+            if 'cross' in eligible and len(eligible)>1 and set(values)==set(eligible):
+                paired(d,classes,eligible,values,dest)
 if __name__=='__main__':main()

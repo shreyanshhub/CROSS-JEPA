@@ -1,0 +1,94 @@
+{
+  "dataset": "sun397",
+  "method": "cross",
+  "seed": 2,
+  "checkpoint_sha256": "7ca3977097ebb3b2601d65e6176c4c9b544270a34ad034bb4d172b563044b075",
+  "attacks": {
+    "context": {
+      "auroc": 0.8902525199197524,
+      "balanced_accuracy": 0.8264148912840423,
+      "selection_auroc": 0.8976071930408791,
+      "alpha": 0.001,
+      "selection_candidates": [
+        [
+          0.8976071930408791,
+          0.001
+        ],
+        [
+          0.889001697544652,
+          0.1
+        ]
+      ],
+      "training_class_counts": [
+        184,
+        184
+      ],
+      "iterations": 23
+    },
+    "target": {
+      "auroc": 0.879249699477741,
+      "balanced_accuracy": 0.8082622300376059,
+      "selection_auroc": 0.8802824909234155,
+      "alpha": 0.1,
+      "selection_candidates": [
+        [
+          0.8743451457532956,
+          0.001
+        ],
+        [
+          0.8802824909234155,
+          0.1
+        ]
+      ],
+      "training_class_counts": [
+        184,
+        184
+      ],
+      "iterations": 19
+    },
+    "predictor": {
+      "auroc": 0.8592609081457777,
+      "balanced_accuracy": 0.7983059072929442,
+      "selection_auroc": 0.8084536099221079,
+      "alpha": 0.001,
+      "selection_candidates": [
+        [
+          0.8084536099221079,
+          0.001
+        ],
+        [
+          0.8083033487926315,
+          0.1
+        ]
+      ],
+      "training_class_counts": [
+        184,
+        184
+      ],
+      "iterations": 29
+    },
+    "joint": {
+      "auroc": 0.8214215007431834,
+      "balanced_accuracy": 0.7590999358344366,
+      "selection_auroc": 0.9031343659386447,
+      "alpha": 0.1,
+      "selection_candidates": [
+        [
+          0.9030815714877477,
+          0.001
+        ],
+        [
+          0.9031343659386447,
+          0.1
+        ]
+      ],
+      "training_class_counts": [
+        184,
+        184
+      ],
+      "iterations": 12
+    }
+  },
+  "runtime_seconds": 3.8022873401641846,
+  "scope": "Binary forgotten-vs-retained nonlinear probe, balanced probe training, probe-only hyperparameter selection, holdout evaluation; AUROC is class information recovery, not membership inference or multiclass accuracy."
+}
